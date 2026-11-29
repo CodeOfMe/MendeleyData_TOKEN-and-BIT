@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "fra_Latn",
+  "sample_id": "s0093",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Veuillez écrire environ 256 caractères de texte en français sur le sujet suggéré par la phrase suivante. Pas de salutations ni d'explications, juste le paragraphe :\n\nChambers, un ange, affirme que son procès est « frivole » et que « n'importe qui peut poursuivre n'importe qui ».\n\n/no_think",
+    "source_text": "Chambers, un ange, affirme que son procès est « frivole » et que « n'importe qui peut poursuivre n'importe qui »."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "Chambers, un ange, affirme que son procès est « frivole » et que « n'importe qui peut poursuivre n'importe qui ». Cette affirmation révèle une logique absurde où la justice devient un jeu de mots sans fondement réel. L'idée qu'un individu puisse être accusé par tout autre montre une absence totale de respect pour les droits fondamentaux. Le terme « ange » suggère une absurdité morale, car aucun pouvoir humain ne peut justifier des actes violents comme le procès. Cette situation expose la fragilité du système judiciaire face à l'implication directe d'une personne dans un conflit. La phrase souligne comment les lois peuvent être interprétées de manière arbitraire par ceux qui en sont les seuls responsables.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1142804800,
+    "load_duration": 4679500,
+    "prompt_eval_duration": 22298000,
+    "eval_duration": 1098758000,
+    "eval_count": 153,
+    "prompt_eval_count": 99,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:56:08.9289044Z",
+    "message": {
+      "role": "assistant",
+      "content": "Chambers, un ange, affirme que son procès est « frivole » et que « n'importe qui peut poursuivre n'importe qui ». Cette affirmation révèle une logique absurde où la justice devient un jeu de mots sans fondement réel. L'idée qu'un individu puisse être accusé par tout autre montre une absence totale de respect pour les droits fondamentaux. Le terme « ange » suggère une absurdité morale, car aucun pouvoir humain ne peut justifier des actes violents comme le procès. Cette situation expose la fragilité du système judiciaire face à l'implication directe d'une personne dans un conflit. La phrase souligne comment les lois peuvent être interprétées de manière arbitraire par ceux qui en sont les seuls responsables."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1142804800,
+    "load_duration": 4679500,
+    "prompt_eval_count": 99,
+    "prompt_eval_cached_count": 95,
+    "prompt_eval_duration": 22298000,
+    "eval_count": 153,
+    "eval_duration": 1098758000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794765367.7368965,
+      "nvidia_smi": {
+        "timestamp_unix": 1794765367.7369046,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 42,
+            "mem_util_pct": 17,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794765367.7587156,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.109375,
+        "vms_mib": 66.3125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 32234617,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9003.12109375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.109375,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8955.49609375,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794765367.7822893,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794765368.9298923,
+      "nvidia_smi": {
+        "timestamp_unix": 1794765368.9299002,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 43,
+            "mem_util_pct": 17,
+            "power_w": 58.686,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794765368.9609919,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.109375,
+        "vms_mib": 66.3125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 32235526,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9004.12890625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.109375,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8956.50390625,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794765368.9850235,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794765367.7854528,
+      "response_received_unix": 1794765368.9297771,
+      "first_byte_unix": 1794765368.929641,
+      "total_wall_ms": 1144.3243026733398,
+      "queue_wait_ms": 1144.1881656646729,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:56:08 GMT",
+        "Content-Length": "1064",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794765368.9881043,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794765367.7853327
+    }
+  },
+  "wall_clock_unix": 1794765368.9881043
+}

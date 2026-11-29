@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0007",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\n昆虫学者は、この昆虫群について昆虫という呼称を正式な意味で使用しています。\n\n/no_think",
+    "source_text": "昆虫学者は、この昆虫群について昆虫という呼称を正式な意味で使用しています。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "昆虫学者は、彼らの多様性と生態系における重要性を理解するために、昆虫という呼称を正式な意味で使用しています。この呼称は、単なる生物のカテゴリーを超えて、自然界の複雑な相互作用や進化の歴史を解明するための枠組みを提供します。例えば、特定の昆虫がどのように食物連鎖に影響を与えるか、あるいは気候変動がその生息域に及ぼす影響を分析する際、この呼称は不可欠です。また、昆虫の行動や進化の過程を研究する際にも、昆虫という名前の枠組みが適切な指標として機能します。日本では、昆虫学者が国内外の研究者と協力し、地域ごとの生態系の変化を追跡することで、持続可能な環境保全に貢献しています。このように、昆虫という呼称は、科学的な探究心と自然への敬意を同時に体現する重要な概念です。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 637793400,
+    "load_duration": 4536100,
+    "prompt_eval_duration": 11666000,
+    "eval_duration": 610793000,
+    "eval_count": 235,
+    "prompt_eval_count": 90,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:13:23.1145156Z",
+    "message": {
+      "role": "assistant",
+      "content": "昆虫学者は、彼らの多様性と生態系における重要性を理解するために、昆虫という呼称を正式な意味で使用しています。この呼称は、単なる生物のカテゴリーを超えて、自然界の複雑な相互作用や進化の歴史を解明するための枠組みを提供します。例えば、特定の昆虫がどのように食物連鎖に影響を与えるか、あるいは気候変動がその生息域に及ぼす影響を分析する際、この呼称は不可欠です。また、昆虫の行動や進化の過程を研究する際にも、昆虫という名前の枠組みが適切な指標として機能します。日本では、昆虫学者が国内外の研究者と協力し、地域ごとの生態系の変化を追跡することで、持続可能な環境保全に貢献しています。このように、昆虫という呼称は、科学的な探究心と自然への敬意を同時に体現する重要な概念です。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 637793400,
+    "load_duration": 4536100,
+    "prompt_eval_count": 90,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 11666000,
+    "eval_count": 235,
+    "eval_duration": 610793000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741202.4064481,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741202.406456,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 22,
+            "mem_util_pct": 9,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741202.432649,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.140625,
+        "vms_mib": 66.75390625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11184010,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1441.81640625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.140625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1394.1640625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741202.4561067,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741203.11544,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741203.1154473,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 67.615,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741203.134893,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.1875,
+        "vms_mib": 66.80078125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11185367,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1441.86328125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.1875,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1394.1640625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741203.1587691,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741202.4591718,
+      "response_received_unix": 1794741203.1153271,
+      "first_byte_unix": 1794741203.1151838,
+      "total_wall_ms": 656.1553478240967,
+      "queue_wait_ms": 656.0120582580566,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:13:23 GMT",
+        "Content-Length": "1331",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741203.162863,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741202.4590533
+    }
+  },
+  "wall_clock_unix": 1794741203.162863
+}

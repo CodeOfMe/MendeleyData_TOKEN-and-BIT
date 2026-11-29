@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "kor_Hang",
+  "sample_id": "s0002",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n몬테비데오는 아열대 지방입니다. 여름에는 보통 온도가 30°C 이상이죠.\n\n/no_think",
+    "source_text": "몬테비데오는 아열대 지방입니다. 여름에는 보통 온도가 30°C 이상이죠."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "몬테비데오는 아열대 지역으로, 여름철 기온이 평균 30°C 이상에 달합니다. 이는 고지대에서 일찍 온도를 즐기고, 밤에는 더욱 따뜻한 날씨를 경험하게 만드는 요리의 특징입니다. 또한, 몬테비데오는 아름다운 해변과 활기찬 문화 유적을 자랑하며, 여름에는 산책과 휴가에 이상적인 장소로 알려져 있습니다.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 336124800,
+    "load_duration": 4670300,
+    "prompt_eval_duration": 4698000,
+    "eval_duration": 313338000,
+    "eval_count": 119,
+    "prompt_eval_count": 105,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:22:37.2323328Z",
+    "message": {
+      "role": "assistant",
+      "content": "몬테비데오는 아열대 지역으로, 여름철 기온이 평균 30°C 이상에 달합니다. 이는 고지대에서 일찍 온도를 즐기고, 밤에는 더욱 따뜻한 날씨를 경험하게 만드는 요리의 특징입니다. 또한, 몬테비데오는 아름다운 해변과 활기찬 문화 유적을 자랑하며, 여름에는 산책과 휴가에 이상적인 장소로 알려져 있습니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 336124800,
+    "load_duration": 4670300,
+    "prompt_eval_count": 105,
+    "prompt_eval_cached_count": 101,
+    "prompt_eval_duration": 4698000,
+    "eval_count": 119,
+    "eval_duration": 313338000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741756.829108,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741756.8291163,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741756.8542225,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.31640625,
+        "vms_mib": 65.87890625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12067860,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2038.7109375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.31640625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1991.8828125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741756.877971,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741757.2332501,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741757.2332575,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 45,
+            "mem_util_pct": 19,
+            "power_w": 61.984,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741757.2596169,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.31640625,
+        "vms_mib": 65.87890625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12068551,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2038.7109375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.31640625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1991.8828125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741757.2840178,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741756.8811584,
+      "response_received_unix": 1794741757.233137,
+      "first_byte_unix": 1794741757.2329974,
+      "total_wall_ms": 351.9785404205322,
+      "queue_wait_ms": 351.8390655517578,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:22:37 GMT",
+        "Content-Length": "748",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741757.2873154,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741756.8810391
+    }
+  },
+  "wall_clock_unix": 1794741757.2873154
+}

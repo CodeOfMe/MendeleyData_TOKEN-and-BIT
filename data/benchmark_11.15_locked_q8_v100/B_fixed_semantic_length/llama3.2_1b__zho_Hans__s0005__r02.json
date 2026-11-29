@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0005",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n让亚文化变得与众不同的特质，可能是语言、美学、宗教、政治、性别、地理或多种因素的组合。\n\n/no_think",
+    "source_text": "让亚文化变得与众不同的特质，可能是语言、美学、宗教、政治、性别、地理或多种因素的组合。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "亚文化的独特特质在于其独特的语言、美学风格、宗教信仰、政治立场、性别观念和地理位置。这些因素可以在亚文化的发展中产生显著的影响，形成一个独特的文化格局。例如，某些亚文化可能会将语言作为其主要的文化标志，另一方面，某些亚文化可能会将宗教信仰作为其文化的核心。政治立场和性别观念也可能在亚文化的发展中发挥重要作用。地理位置也可能对亚文化的发展产生影响。例如，某些亚文化可能会在特定地区发展得更为繁荣，而某些亚文化可能会在其他地区发展得更为落后。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 546084700,
+    "load_duration": 4556000,
+    "prompt_eval_duration": 4371000,
+    "eval_duration": 529586000,
+    "eval_count": 171,
+    "prompt_eval_count": 108,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:36:22.5208284Z",
+    "message": {
+      "role": "assistant",
+      "content": "亚文化的独特特质在于其独特的语言、美学风格、宗教信仰、政治立场、性别观念和地理位置。这些因素可以在亚文化的发展中产生显著的影响，形成一个独特的文化格局。例如，某些亚文化可能会将语言作为其主要的文化标志，另一方面，某些亚文化可能会将宗教信仰作为其文化的核心。政治立场和性别观念也可能在亚文化的发展中发挥重要作用。地理位置也可能对亚文化的发展产生影响。例如，某些亚文化可能会在特定地区发展得更为繁荣，而某些亚文化可能会在其他地区发展得更为落后。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 546084700,
+    "load_duration": 4556000,
+    "prompt_eval_count": 108,
+    "prompt_eval_cached_count": 107,
+    "prompt_eval_duration": 4371000,
+    "eval_count": 171,
+    "eval_duration": 529586000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771381.9115899,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771381.9115977,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 59.996,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771381.930448,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.9609375,
+        "vms_mib": 67.35546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38967214,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1467.98046875,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.9609375,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1419.4609375,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.55859375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771381.9551105,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771382.5218892,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771382.521898,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 95.881,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771382.5402346,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.9765625,
+        "vms_mib": 67.35546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38968104,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1476.6875,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.9765625,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1428.15234375,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.55859375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771382.564254,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771381.9583821,
+      "response_received_unix": 1794771382.5217583,
+      "first_byte_unix": 1794771382.521601,
+      "total_wall_ms": 563.3761882781982,
+      "queue_wait_ms": 563.2188320159912,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:36:22 GMT",
+        "Content-Length": "984",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771382.5674593,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771381.9582675
+    }
+  },
+  "wall_clock_unix": 1794771382.5674593
+}

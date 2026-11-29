@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "rus_Cyrl",
+  "sample_id": "s0138",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Пожалуйста, напишите примерно 256 символов текста на русском языке по теме, подразумеваемой следующим предложением. Без приветствий и пояснений, только сам абзац:\n\nНадлежащее использование блогов может дать учащимся возможность стать более аналитичными и критичными. Путём активного отклика на интернет-материалы учащиеся могут определять свою позицию в контексте чужих работ, а также излагать свои собственные взгляды на конкретные вопросы (Оравек, 2002).\n\n/no_think",
+    "source_text": "Надлежащее использование блогов может дать учащимся возможность стать более аналитичными и критичными. Путём активного отклика на интернет-материалы учащиеся могут определять свою позицию в контексте чужих работ, а также излагать свои собственные взгляды на конкретные вопросы (Оравек, 2002)."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "Надлежащее использование блогов может дать учащимся возможность стать более аналитичными и критичными. Путём активного отклика на интернет-материалы учащиеся могут определять свою позицию в контексте чужих работ, а также излагать свои собственные взгляды на конкретные вопросы (Оравек, 2002).",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 600035400,
+    "load_duration": 4591600,
+    "prompt_eval_duration": 23856000,
+    "eval_duration": 566584000,
+    "eval_count": 78,
+    "prompt_eval_count": 146,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T18:17:54.7920805Z",
+    "message": {
+      "role": "assistant",
+      "content": "Надлежащее использование блогов может дать учащимся возможность стать более аналитичными и критичными. Путём активного отклика на интернет-материалы учащиеся могут определять свою позицию в контексте чужих работ, а также излагать свои собственные взгляды на конкретные вопросы (Оравек, 2002)."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 600035400,
+    "load_duration": 4591600,
+    "prompt_eval_count": 146,
+    "prompt_eval_cached_count": 142,
+    "prompt_eval_duration": 23856000,
+    "eval_count": 78,
+    "eval_duration": 566584000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794766674.1464925,
+      "nvidia_smi": {
+        "timestamp_unix": 1794766674.1465003,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1805.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 18,
+            "power_w": 54.428,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794766674.1640735,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.015625,
+        "vms_mib": 66.1953125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 33152012,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9020.25390625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.015625,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8972.72265625,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794766674.1876125,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794766674.7930832,
+      "nvidia_smi": {
+        "timestamp_unix": 1794766674.7930908,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1805.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 18,
+            "power_w": 73.329,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794766674.805087,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.015625,
+        "vms_mib": 66.1953125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 33152515,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9020.25390625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.015625,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8972.72265625,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794766674.829456,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794766674.1908865,
+      "response_received_unix": 1794766674.792973,
+      "first_byte_unix": 1794766674.7928371,
+      "total_wall_ms": 602.0865440368652,
+      "queue_wait_ms": 601.9506454467773,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:17:54 GMT",
+        "Content-Length": "862",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794766674.8325336,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794766674.1907585
+    }
+  },
+  "wall_clock_unix": 1794766674.8325336
+}

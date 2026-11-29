@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3:0.6b-q8",
+  "language": "zho_Hans",
+  "sample_id": "s0034",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n科学家表示，这种动物的羽毛顶部为栗棕色，底部为浅色或胡萝卜色。\n\n/no_think",
+    "source_text": "科学家表示，这种动物的羽毛顶部为栗棕色，底部为浅色或胡萝卜色。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "科学家表示，这种动物的羽毛顶部为栗棕色，底部为浅色或胡萝卜色，呈现出鲜明的色彩对比，为动物提供了良好的视觉伪装和保护功能。",
+  "ollama": {
+    "model": "qwen3:0.6b-q8",
+    "total_duration": 133109100,
+    "load_duration": 4319000,
+    "prompt_eval_duration": 3912000,
+    "eval_duration": 116722000,
+    "eval_count": 37,
+    "prompt_eval_count": 79,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3:0.6b-q8",
+    "created_at": "2026-11-15T12:44:52.8266154Z",
+    "message": {
+      "role": "assistant",
+      "content": "科学家表示，这种动物的羽毛顶部为栗棕色，底部为浅色或胡萝卜色，呈现出鲜明的色彩对比，为动物提供了良好的视觉伪装和保护功能。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 133109100,
+    "load_duration": 4319000,
+    "prompt_eval_count": 79,
+    "prompt_eval_cached_count": 78,
+    "prompt_eval_duration": 3912000,
+    "eval_count": 37,
+    "eval_duration": 116722000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794746692.6032362,
+      "nvidia_smi": {
+        "timestamp_unix": 1794746692.6032443,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1617.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 35,
+            "mem_util_pct": 12,
+            "power_w": 56.3,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794746692.6353464,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.68359375,
+        "vms_mib": 66.13671875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 18401469,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2675.56640625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.68359375,
+            "status": "running"
+          },
+          {
+            "pid": 3824,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 51212 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2628.4375,
+            "status": "running"
+          },
+          {
+            "pid": 13028,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4453125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794746692.659325,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794746692.8284876,
+      "nvidia_smi": {
+        "timestamp_unix": 1794746692.8284955,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1617.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 48,
+            "mem_util_pct": 18,
+            "power_w": 67.093,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794746692.8539658,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.68359375,
+        "vms_mib": 66.13671875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 18401768,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2675.56640625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.68359375,
+            "status": "running"
+          },
+          {
+            "pid": 3824,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 51212 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2628.4375,
+            "status": "running"
+          },
+          {
+            "pid": 13028,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4453125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794746692.8782122,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794746692.6624823,
+      "response_received_unix": 1794746692.828384,
+      "first_byte_unix": 1794746692.8282523,
+      "total_wall_ms": 165.90166091918945,
+      "queue_wait_ms": 165.7700538635254,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 12:44:52 GMT",
+        "Content-Length": "506",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794746692.8813372,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794746692.6623552
+    }
+  },
+  "wall_clock_unix": 1794746692.8813372
+}

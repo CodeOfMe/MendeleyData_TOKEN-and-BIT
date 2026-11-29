@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0020",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\nバチカン市国では、法律や公式通信でイタリア語を使用しています。\n\n/no_think",
+    "source_text": "バチカン市国では、法律や公式通信でイタリア語を使用しています。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "バチカン市国は、世界最大のキリスト教国家であり、その文化と歴史が深く根付いています。公式通信では、イタリア語を用いて「聖書の言葉」を通じて信仰を伝えることが求められます。特に、教皇の言葉や重要な宣言は、イタリア語で発信されることが一般的です。例えば、教皇の降臨に関する声明や、教会全体の意思決定は、多くの場合イタリア語で行われます。このように、バチカンは「聖なる言葉」を通じて世界にメッセージを届ける重要な拠点であり、その言語的伝統がその存在を支えています。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 433176900,
+    "load_duration": 4963700,
+    "prompt_eval_duration": 5167000,
+    "eval_duration": 411751000,
+    "eval_count": 156,
+    "prompt_eval_count": 85,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:14:06.064307Z",
+    "message": {
+      "role": "assistant",
+      "content": "バチカン市国は、世界最大のキリスト教国家であり、その文化と歴史が深く根付いています。公式通信では、イタリア語を用いて「聖書の言葉」を通じて信仰を伝えることが求められます。特に、教皇の言葉や重要な宣言は、イタリア語で発信されることが一般的です。例えば、教皇の降臨に関する声明や、教会全体の意思決定は、多くの場合イタリア語で行われます。このように、バチカンは「聖なる言葉」を通じて世界にメッセージを届ける重要な拠点であり、その言語的伝統がその存在を支えています。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 433176900,
+    "load_duration": 4963700,
+    "prompt_eval_count": 85,
+    "prompt_eval_cached_count": 81,
+    "prompt_eval_duration": 5167000,
+    "eval_count": 156,
+    "eval_duration": 411751000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741245.5929618,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741245.5929692,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741245.6039393,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.66796875,
+        "vms_mib": 66.22265625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11254218,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1489.12890625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.66796875,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1441.94921875,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741245.6273,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741246.0651891,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741246.0651963,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 64.801,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741246.087253,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.8203125,
+        "vms_mib": 66.37109375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11255205,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1489.28125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.8203125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1441.94921875,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741246.1114748,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741245.630475,
+      "response_received_unix": 1794741246.065079,
+      "first_byte_unix": 1794741246.0649495,
+      "total_wall_ms": 434.6039295196533,
+      "queue_wait_ms": 434.4744682312012,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:14:06 GMT",
+        "Content-Length": "1024",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741246.1145375,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741245.6303546
+    }
+  },
+  "wall_clock_unix": 1794741246.1145375
+}

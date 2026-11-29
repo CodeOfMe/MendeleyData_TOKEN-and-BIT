@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "spa_Latn",
+  "sample_id": "s0028",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Continúe la siguiente oración en español, en un párrafo corto:\n\nFrancia ocupa el puesto siete entre los miembros de la Unión Europea víctimas del virus, detrás de Austria, Alemania, Eslovenia, Bulgaria, Grecia e Italia.\n\n/no_think",
+    "source_text": "Francia ocupa el puesto siete entre los miembros de la Unión Europea víctimas del virus, detrás de Austria, Alemania, Eslovenia, Bulgaria, Grecia e Italia."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Parece que hay un pequeño error en la oración. Según los datos actualizados, Francia ocupa el puesto número 7 entre los países miembros de la Unión Europea que han sido afectados por el virus de COVID-19, detrás de Austria, Alemania, Eslovenia, Bulgaria, Grecia e Italia.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 244148100,
+    "load_duration": 4614200,
+    "prompt_eval_duration": 3877000,
+    "eval_duration": 232451000,
+    "eval_count": 75,
+    "prompt_eval_count": 97,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:05:12.0779988Z",
+    "message": {
+      "role": "assistant",
+      "content": "Parece que hay un pequeño error en la oración. Según los datos actualizados, Francia ocupa el puesto número 7 entre los países miembros de la Unión Europea que han sido afectados por el virus de COVID-19, detrás de Austria, Alemania, Eslovenia, Bulgaria, Grecia e Italia."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 244148100,
+    "load_duration": 4614200,
+    "prompt_eval_count": 97,
+    "prompt_eval_cached_count": 96,
+    "prompt_eval_duration": 3877000,
+    "eval_count": 75,
+    "eval_duration": 232451000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794769511.767319,
+      "nvidia_smi": {
+        "timestamp_unix": 1794769511.7673275,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 52,
+            "mem_util_pct": 39,
+            "power_w": 59.52,
+            "temp_c": 52,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794769511.8054986,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.37890625,
+        "vms_mib": 67.53515625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 36777010,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 7832.87109375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.37890625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7783.97265625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794769511.8299456,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794769512.0794892,
+      "nvidia_smi": {
+        "timestamp_unix": 1794769512.0794969,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 61,
+            "power_w": 83.827,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794769512.1023877,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.37890625,
+        "vms_mib": 67.53515625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 36777464,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 7832.87109375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.37890625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7783.97265625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794769512.1267548,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794769511.8331761,
+      "response_received_unix": 1794769512.079383,
+      "first_byte_unix": 1794769512.0792534,
+      "total_wall_ms": 246.20676040649414,
+      "queue_wait_ms": 246.077299118042,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:05:12 GMT",
+        "Content-Length": "599",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794769512.12993,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794769511.8330567
+    }
+  },
+  "wall_clock_unix": 1794769512.12993
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "spa_Latn",
+  "sample_id": "s0041",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Escriba aproximadamente 256 caracteres de texto en español sobre el tema implícito de la siguiente oración. No agregue saludos ni explicaciones, solo el párrafo:\n\nDesde ya, las super ganancias derivadas de la explotación prolongada del pueblo filipino constituirían las ganancias principales del imperialismo norteamericano.\n\n/no_think",
+    "source_text": "Desde ya, las super ganancias derivadas de la explotación prolongada del pueblo filipino constituirían las ganancias principales del imperialismo norteamericano."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "La frase sugiere que los beneficios masivos obtenidos por el gobierno estadounidense a través de la manipulación y extorsión en Filipinas representan su principal fuente de riqueza, lo cual refuerza la narrativa de un imperialismo estructurado donde la explotación prolongada se convierte en el motor económico dominante.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 499387500,
+    "load_duration": 4402900,
+    "prompt_eval_duration": 31037000,
+    "eval_duration": 453701000,
+    "eval_count": 62,
+    "prompt_eval_count": 103,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:40:12.3344028Z",
+    "message": {
+      "role": "assistant",
+      "content": "La frase sugiere que los beneficios masivos obtenidos por el gobierno estadounidense a través de la manipulación y extorsión en Filipinas representan su principal fuente de riqueza, lo cual refuerza la narrativa de un imperialismo estructurado donde la explotación prolongada se convierte en el motor económico dominante."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 499387500,
+    "load_duration": 4402900,
+    "prompt_eval_count": 103,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 31037000,
+    "eval_count": 62,
+    "eval_duration": 453701000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794764411.783137,
+      "nvidia_smi": {
+        "timestamp_unix": 1794764411.783146,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 21,
+            "mem_util_pct": 8,
+            "power_w": 54.906,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794764411.8067515,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.86328125,
+        "vms_mib": 67.0546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31575754,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8981.1015625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.86328125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8932.72265625,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794764411.8308423,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794764412.3359947,
+      "nvidia_smi": {
+        "timestamp_unix": 1794764412.3360019,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 43,
+            "mem_util_pct": 17,
+            "power_w": 65.234,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794764412.3532553,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.86328125,
+        "vms_mib": 67.0546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31576191,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9022.08203125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.86328125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8973.703125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794764412.3780103,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794764411.8342395,
+      "response_received_unix": 1794764412.3358946,
+      "first_byte_unix": 1794764412.3357613,
+      "total_wall_ms": 501.65510177612305,
+      "queue_wait_ms": 501.5218257904053,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:40:12 GMT",
+        "Content-Length": "649",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794764412.3813522,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794764411.8341146
+    }
+  },
+  "wall_clock_unix": 1794764412.3813522
+}

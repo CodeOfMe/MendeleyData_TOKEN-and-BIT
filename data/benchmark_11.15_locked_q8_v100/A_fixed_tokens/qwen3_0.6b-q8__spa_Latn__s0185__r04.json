@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3:0.6b-q8",
+  "language": "spa_Latn",
+  "sample_id": "s0185",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Continúe la siguiente oración en español, en un párrafo corto:\n\nLas proteínas presentes en las hojas y las legumbres hubiesen constituido la fuente de recursos vegetales de más sencillo acceso, pero no son fácilmente digeribles para primates como nosotros, excepto que se las cocine.\n\n/no_think",
+    "source_text": "Las proteínas presentes en las hojas y las legumbres hubiesen constituido la fuente de recursos vegetales de más sencillo acceso, pero no son fácilmente digeribles para primates como nosotros, excepto que se las cocine."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Las proteínas presentes en las hojas y las legumbres hubiesen constituido la fuente de recursos vegetales de más sencillo acceso, pero no son fácilmente digeribles para primates como nosotros, excepto que se las cocine. Esto se debe a que las proteínas son principalmente proteínas, y las proteínas son un tipo de hidroalcoólico que no se puede digerir por los humanos. Por lo tanto, se requiere un proceso de cocinación para que se convierta en una sustancia más digestible.",
+  "ollama": {
+    "model": "qwen3:0.6b-q8",
+    "total_duration": 421114800,
+    "load_duration": 4637100,
+    "prompt_eval_duration": 3918000,
+    "eval_duration": 397934000,
+    "eval_count": 125,
+    "prompt_eval_count": 100,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3:0.6b-q8",
+    "created_at": "2026-11-15T12:23:47.7087443Z",
+    "message": {
+      "role": "assistant",
+      "content": "Las proteínas presentes en las hojas y las legumbres hubiesen constituido la fuente de recursos vegetales de más sencillo acceso, pero no son fácilmente digeribles para primates como nosotros, excepto que se las cocine. Esto se debe a que las proteínas son principalmente proteínas, y las proteínas son un tipo de hidroalcoólico que no se puede digerir por los humanos. Por lo tanto, se requiere un proceso de cocinación para que se convierta en una sustancia más digestible."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 421114800,
+    "load_duration": 4637100,
+    "prompt_eval_count": 100,
+    "prompt_eval_cached_count": 99,
+    "prompt_eval_duration": 3918000,
+    "eval_count": 125,
+    "eval_duration": 397934000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794745427.2237039,
+      "nvidia_smi": {
+        "timestamp_unix": 1794745427.2237115,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 80,
+            "mem_util_pct": 30,
+            "power_w": 58.646,
+            "temp_c": 50,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794745427.2449665,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.859375,
+        "vms_mib": 66.35546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16972181,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8830.89453125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.859375,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8783.5234375,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794745427.2695768,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794745427.7095659,
+      "nvidia_smi": {
+        "timestamp_unix": 1794745427.7095742,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 30,
+            "power_w": 77.985,
+            "temp_c": 52,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794745427.7323225,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.859375,
+        "vms_mib": 66.35546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16972932,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8830.89453125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.859375,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8783.5234375,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794745427.7574532,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794745427.2729237,
+      "response_received_unix": 1794745427.7094598,
+      "first_byte_unix": 1794745427.7093241,
+      "total_wall_ms": 436.5360736846924,
+      "queue_wait_ms": 436.4004135131836,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 12:23:47 GMT",
+        "Content-Length": "809",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794745427.76048,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794745427.272799
+    }
+  },
+  "wall_clock_unix": 1794745427.76048
+}

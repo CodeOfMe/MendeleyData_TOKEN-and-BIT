@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "fra_Latn",
+  "sample_id": "s0080",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Veuillez écrire environ 256 caractères de texte en français sur le sujet suggéré par la phrase suivante. Pas de salutations ni d'explications, juste le paragraphe :\n\nDes éléments comme le calcium et le potassium sont considérés comme des métaux. Bien sûr, il y a aussi des métaux comme l’argent et l’or.\n\n/no_think",
+    "source_text": "Des éléments comme le calcium et le potassium sont considérés comme des métaux. Bien sûr, il y a aussi des métaux comme l’argent et l’or."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Le calcium est un élément métallique de la période 4, il est présent dans les minéraux de calcium et de magnésium. Le potassium est un élément métallique de la période 4, il est présent dans les minéraux de potassium et de ruban.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 208366000,
+    "load_duration": 4504600,
+    "prompt_eval_duration": 3839000,
+    "eval_duration": 196024000,
+    "eval_count": 64,
+    "prompt_eval_count": 115,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T08:53:52.8166957Z",
+    "message": {
+      "role": "assistant",
+      "content": "Le calcium est un élément métallique de la période 4, il est présent dans les minéraux de calcium et de magnésium. Le potassium est un élément métallique de la période 4, il est présent dans les minéraux de potassium et de ruban."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 208366000,
+    "load_duration": 4504600,
+    "prompt_eval_count": 115,
+    "prompt_eval_cached_count": 114,
+    "prompt_eval_duration": 3839000,
+    "eval_count": 64,
+    "eval_duration": 196024000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794819232.553051,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819232.5530596,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 60.432,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819232.566758,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.57421875,
+        "vms_mib": 65.1171875,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3459384,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3279.0390625,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.57421875,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3233.30078125,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819232.5872097,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794819232.8177044,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819232.8177125,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 65,
+            "mem_util_pct": 49,
+            "power_w": 116.031,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819232.8305972,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.58984375,
+        "vms_mib": 65.1328125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3459776,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3279.0546875,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.58984375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3233.30078125,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819232.8525033,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794819232.58865,
+      "response_received_unix": 1794819232.8175964,
+      "first_byte_unix": 1794819232.8174675,
+      "total_wall_ms": 228.94644737243652,
+      "queue_wait_ms": 228.81746292114258,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 08:53:52 GMT",
+        "Content-Length": "565",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794819232.8538492,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794819232.5885315
+    }
+  },
+  "wall_clock_unix": 1794819232.8538492
+}

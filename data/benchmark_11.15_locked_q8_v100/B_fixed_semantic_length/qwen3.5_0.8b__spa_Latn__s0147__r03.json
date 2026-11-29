@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "spa_Latn",
+  "sample_id": "s0147",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Escriba aproximadamente 256 caracteres de texto en español sobre el tema implícito de la siguiente oración. No agregue saludos ni explicaciones, solo el párrafo:\n\nLa ciudad fue reconstruida por orden del sultán marroquí con el nombre de Daru l-Badya y los comerciantes españoles que instalaron sus negocios en ese lugar la llamaron Casablanca.\n\n/no_think",
+    "source_text": "La ciudad fue reconstruida por orden del sultán marroquí con el nombre de Daru l-Badya y los comerciantes españoles que instalaron sus negocios en ese lugar la llamaron Casablanca."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "El texto implícito revela una narrativa histórica donde la reconstrucción de la ciudad por un sultán marroquí, Daru l-Badya, marca el inicio del comercio español que posteriormente se consolidó en el nombre de Casablanca. Este proceso histórico conecta la figura política del sultán con la llegada comercial y la identidad cultural de la nueva metrópolis, mostrando cómo una intervención estatal puede transformar un espacio vacío en un centro económico vibrante.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 716401200,
+    "load_duration": 4699800,
+    "prompt_eval_duration": 23962000,
+    "eval_duration": 683614000,
+    "eval_count": 95,
+    "prompt_eval_count": 115,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:46:48.0808013Z",
+    "message": {
+      "role": "assistant",
+      "content": "El texto implícito revela una narrativa histórica donde la reconstrucción de la ciudad por un sultán marroquí, Daru l-Badya, marca el inicio del comercio español que posteriormente se consolidó en el nombre de Casablanca. Este proceso histórico conecta la figura política del sultán con la llegada comercial y la identidad cultural de la nueva metrópolis, mostrando cómo una intervención estatal puede transformar un espacio vacío en un centro económico vibrante."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 716401200,
+    "load_duration": 4699800,
+    "prompt_eval_count": 115,
+    "prompt_eval_cached_count": 111,
+    "prompt_eval_duration": 23962000,
+    "eval_count": 95,
+    "eval_duration": 683614000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794764807.3131647,
+      "nvidia_smi": {
+        "timestamp_unix": 1794764807.3131728,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 45,
+            "mem_util_pct": 18,
+            "power_w": 54.906,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794764807.3369758,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.11328125,
+        "vms_mib": 66.3125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31848513,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8949.08984375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.11328125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8901.4609375,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794764807.360682,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794764808.0817757,
+      "nvidia_smi": {
+        "timestamp_unix": 1794764808.0817835,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 46,
+            "mem_util_pct": 18,
+            "power_w": 57.293,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794764808.1193442,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.1171875,
+        "vms_mib": 66.3125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31849066,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8949.09375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.1171875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8901.4609375,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794764808.1433666,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794764807.3638873,
+      "response_received_unix": 1794764808.0816557,
+      "first_byte_unix": 1794764808.0815215,
+      "total_wall_ms": 717.7684307098389,
+      "queue_wait_ms": 717.6342010498047,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:46:48 GMT",
+        "Content-Length": "803",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794764808.14688,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794764807.3637664
+    }
+  },
+  "wall_clock_unix": 1794764808.14688
+}

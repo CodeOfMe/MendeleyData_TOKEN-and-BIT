@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0077",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\n軍隊でも同じことが言えます。なぜならば、軍隊の階級に基づいた階級ではなく、能力に基づいた階級になったからです。\n\n/no_think",
+    "source_text": "軍隊でも同じことが言えます。なぜならば、軍隊の階級に基づいた階級ではなく、能力に基づいた階級になったからです。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "日本の軍隊では、階級制度が存在します。階級制度は、軍隊の能力に基づいています。例えば、兵士の能力が高く、将校の能力が高く、指揮官の能力が高く、最高の階級である「総統」が存在します。\n\n兵士の能力が高く、将校の能力が高く、指揮官の能力が高く、最高の階級である総統が存在するため、軍隊でも同じことが言えます。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 389154200,
+    "load_duration": 4998900,
+    "prompt_eval_duration": 9336000,
+    "eval_duration": 358954000,
+    "eval_count": 116,
+    "prompt_eval_count": 116,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T20:00:08.2692905Z",
+    "message": {
+      "role": "assistant",
+      "content": "日本の軍隊では、階級制度が存在します。階級制度は、軍隊の能力に基づいています。例えば、兵士の能力が高く、将校の能力が高く、指揮官の能力が高く、最高の階級である「総統」が存在します。\n\n兵士の能力が高く、将校の能力が高く、指揮官の能力が高く、最高の階級である総統が存在するため、軍隊でも同じことが言えます。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 389154200,
+    "load_duration": 4998900,
+    "prompt_eval_count": 116,
+    "prompt_eval_cached_count": 70,
+    "prompt_eval_duration": 9336000,
+    "eval_count": 116,
+    "eval_duration": 358954000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794772807.8038714,
+      "nvidia_smi": {
+        "timestamp_unix": 1794772807.8038807,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 13,
+            "mem_util_pct": 10,
+            "power_w": 60.867,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794772807.8371089,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.1015625,
+        "vms_mib": 66.41015625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 40934988,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6298.609375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.1015625,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6250.984375,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794772807.861974,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794772808.2703216,
+      "nvidia_smi": {
+        "timestamp_unix": 1794772808.2703292,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 92.575,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794772808.2911267,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.10546875,
+        "vms_mib": 66.41015625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 40935694,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6298.61328125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.10546875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6250.984375,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794772808.3153658,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794772807.865401,
+      "response_received_unix": 1794772808.2702067,
+      "first_byte_unix": 1794772808.27007,
+      "total_wall_ms": 404.80566024780273,
+      "queue_wait_ms": 404.66904640197754,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 20:00:08 GMT",
+        "Content-Length": "777",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794772808.3187592,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794772807.8652816
+    }
+  },
+  "wall_clock_unix": 1794772808.3187592
+}

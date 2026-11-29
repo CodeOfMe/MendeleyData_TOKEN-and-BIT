@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0006",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n哲学者のアリストテレスは、万物は4つの要素のうち1つ以上を混合した物で構成されているという理論を唱えました。4つの要素とは、土、水、空気、火です。\n\n/no_think",
+    "source_text": "哲学者のアリストテレスは、万物は4つの要素のうち1つ以上を混合した物で構成されているという理論を唱えました。4つの要素とは、土、水、空気、火です。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "アリストテレスの理論は、自然界の構造を理解するために重要です。4つの要素を考えると、土は地面にあり、水は水を含む空気は空気、火は火を含むと考えられます。\n\nこの理論は、古代ギリシャの哲学者に影響を与えました。古代ギリシャの哲学者は、自然界の構造を理解するために、さまざまな理論を考えてきました。アリストテレスの理論は、自然界の構造を理解するために重要な役割を果たしました。\n\nアリストテレスの理論は、現代の科学者にも影響を与えました。科学者は、自然界の構造を理解するために、さまざまな理論を考えてきました。アリストテレスの理論は、自然界の構造を理解するために重要な役割を果たしました。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 697258600,
+    "load_duration": 4702000,
+    "prompt_eval_duration": 10476000,
+    "eval_duration": 674474000,
+    "eval_count": 215,
+    "prompt_eval_count": 106,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:36:17.0634805Z",
+    "message": {
+      "role": "assistant",
+      "content": "アリストテレスの理論は、自然界の構造を理解するために重要です。4つの要素を考えると、土は地面にあり、水は水を含む空気は空気、火は火を含むと考えられます。\n\nこの理論は、古代ギリシャの哲学者に影響を与えました。古代ギリシャの哲学者は、自然界の構造を理解するために、さまざまな理論を考えてきました。アリストテレスの理論は、自然界の構造を理解するために重要な役割を果たしました。\n\nアリストテレスの理論は、現代の科学者にも影響を与えました。科学者は、自然界の構造を理解するために、さまざまな理論を考えてきました。アリストテレスの理論は、自然界の構造を理解するために重要な役割を果たしました。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 697258600,
+    "load_duration": 4702000,
+    "prompt_eval_count": 106,
+    "prompt_eval_cached_count": 45,
+    "prompt_eval_duration": 10476000,
+    "eval_count": 215,
+    "eval_duration": 674474000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794767776.305582,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767776.3055918,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 48,
+            "mem_util_pct": 36,
+            "power_w": 60.432,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767776.3224478,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.65234375,
+        "vms_mib": 66.7734375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34411187,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2031.80859375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.65234375,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1983.63671875,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767776.3464391,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794767777.064516,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767777.064524,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 81.404,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767777.0891457,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.65234375,
+        "vms_mib": 66.7734375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34412440,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2031.80859375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.65234375,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1983.63671875,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767777.1135995,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794767776.3498902,
+      "response_received_unix": 1794767777.064402,
+      "first_byte_unix": 1794767777.0642638,
+      "total_wall_ms": 714.5118713378906,
+      "queue_wait_ms": 714.3735885620117,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:36:17 GMT",
+        "Content-Length": "1194",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794767777.1167872,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794767776.3497684
+    }
+  },
+  "wall_clock_unix": 1794767777.1167872
+}

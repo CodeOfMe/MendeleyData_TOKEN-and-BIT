@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3:0.6b-q8",
+  "language": "kor_Hang",
+  "sample_id": "s0018",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장을 한국어로 이어서 짧은 단락으로 작성해 주세요.\n\n어떤 사람에게는 항공기가 어떻게 작동하는지, 그리고 비행 중에 어떤 일이 일어나는지에 대한 이해가 알지 못하는 것, 또는 본인이 통제하지 못한다는 것에 기반한 두려움을 극복하는 데 도움이 될 수 있습니다.\n\n/no_think",
+    "source_text": "어떤 사람에게는 항공기가 어떻게 작동하는지, 그리고 비행 중에 어떤 일이 일어나는지에 대한 이해가 알지 못하는 것, 또는 본인이 통제하지 못한다는 것에 기반한 두려움을 극복하는 데 도움이 될 수 있습니다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "항공기 작동 방식과 비행 현상에 대해 이해하지 못하는 사람에게는 통제를 받는 것이 도움이 될 수 있습니다.",
+  "ollama": {
+    "model": "qwen3:0.6b-q8",
+    "total_duration": 126574800,
+    "load_duration": 4599200,
+    "prompt_eval_duration": 4075999,
+    "eval_duration": 109758000,
+    "eval_count": 35,
+    "prompt_eval_count": 112,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3:0.6b-q8",
+    "created_at": "2026-11-15T12:12:40.4754553Z",
+    "message": {
+      "role": "assistant",
+      "content": "항공기 작동 방식과 비행 현상에 대해 이해하지 못하는 사람에게는 통제를 받는 것이 도움이 될 수 있습니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 126574800,
+    "load_duration": 4599200,
+    "prompt_eval_count": 112,
+    "prompt_eval_cached_count": 111,
+    "prompt_eval_duration": 4075999,
+    "eval_count": 35,
+    "eval_duration": 109758000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794744760.2938786,
+      "nvidia_smi": {
+        "timestamp_unix": 1794744760.293886,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 37,
+            "mem_util_pct": 14,
+            "power_w": 57.693,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794744760.306014,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.4921875,
+        "vms_mib": 65.98828125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16170759,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 7606.796875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.4921875,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7559.79296875,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794744760.3290844,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794744760.476354,
+      "nvidia_smi": {
+        "timestamp_unix": 1794744760.4763613,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 17,
+            "mem_util_pct": 7,
+            "power_w": 86.545,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794744760.4934158,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.49609375,
+        "vms_mib": 65.98828125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16171046,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 7606.80078125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.49609375,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7559.79296875,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794744760.517689,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794744760.332577,
+      "response_received_unix": 1794744760.4762495,
+      "first_byte_unix": 1794744760.4761186,
+      "total_wall_ms": 143.67246627807617,
+      "queue_wait_ms": 143.5415744781494,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 12:12:40 GMT",
+        "Content-Length": "470",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794744760.5210307,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794744760.3324547
+    }
+  },
+  "wall_clock_unix": 1794744760.5210307
+}

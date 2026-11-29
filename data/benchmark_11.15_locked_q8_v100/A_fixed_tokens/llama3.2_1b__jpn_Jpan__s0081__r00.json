@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0081",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\nノバスコシア州ハリファックスにあるダルハウジー大学医学部教授でカナダ糖尿病協会の臨床・科学部門の責任者を務めるエフード・ウル博士は、この研究はまだ初期段階にあるとして注意を促しました。\n\n/no_think",
+    "source_text": "ノバスコシア州ハリファックスにあるダルハウジー大学医学部教授でカナダ糖尿病協会の臨床・科学部門の責任者を務めるエフード・ウル博士は、この研究はまだ初期段階にあるとして注意を促しました。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "ダルハウジー大学医学部の教授エフード・ウル博士は、ノバスコシア州ハリファックスにある大学で研究をしている。彼は、カナダ糖尿病協会の臨床・科学部門の責任者を務めている。研究はまだ初期段階にあると考えた。\n\nウル博士は、糖尿病の原因となる遺伝子を調べる研究を進めている。糖尿病は、遺伝、環境、生活習慣などが関係する複雑な問題であると考えています。ウル博士は、研究を進めるために、研究者を育てたり、研究の結果を評価したりすることを考えています。\n\nウル博士は、糖尿病の研究を進めるために、研究者を育てたり、研究の結果を評価したりすることを考えています。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 644684000,
+    "load_duration": 4959000,
+    "prompt_eval_duration": 15206000,
+    "eval_duration": 613278000,
+    "eval_count": 196,
+    "prompt_eval_count": 119,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:43:28.8840391Z",
+    "message": {
+      "role": "assistant",
+      "content": "ダルハウジー大学医学部の教授エフード・ウル博士は、ノバスコシア州ハリファックスにある大学で研究をしている。彼は、カナダ糖尿病協会の臨床・科学部門の責任者を務めている。研究はまだ初期段階にあると考えた。\n\nウル博士は、糖尿病の原因となる遺伝子を調べる研究を進めている。糖尿病は、遺伝、環境、生活習慣などが関係する複雑な問題であると考えています。ウル博士は、研究を進めるために、研究者を育てたり、研究の結果を評価したりすることを考えています。\n\nウル博士は、糖尿病の研究を進めるために、研究者を育てたり、研究の結果を評価したりすることを考えています。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 644684000,
+    "load_duration": 4959000,
+    "prompt_eval_count": 119,
+    "prompt_eval_cached_count": 45,
+    "prompt_eval_duration": 15206000,
+    "eval_count": 196,
+    "eval_duration": 613278000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794768208.1946864,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768208.1946945,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 63,
+            "power_w": 60.867,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768208.2114801,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.625,
+        "vms_mib": 66.75,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35021301,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3684.28515625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3636.140625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768208.2353513,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794768208.8850694,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768208.885077,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 79,
+            "mem_util_pct": 60,
+            "power_w": 110.544,
+            "temp_c": 59,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768208.8999255,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.625,
+        "vms_mib": 66.75,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35022357,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3684.28515625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3636.140625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768208.9252114,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794768208.2386718,
+      "response_received_unix": 1794768208.8849514,
+      "first_byte_unix": 1794768208.8848138,
+      "total_wall_ms": 646.2795734405518,
+      "queue_wait_ms": 646.1420059204102,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:43:28 GMT",
+        "Content-Length": "1139",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794768208.9285133,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794768208.2385528
+    }
+  },
+  "wall_clock_unix": 1794768208.9285133
+}

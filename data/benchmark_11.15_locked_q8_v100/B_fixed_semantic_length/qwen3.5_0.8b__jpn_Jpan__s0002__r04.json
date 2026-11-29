@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0002",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\nモンテビデオは亜熱帯にあり、夏季には30℃を上回る気温が一般的です。\n\n/no_think",
+    "source_text": "モンテビデオは亜熱帯にあり、夏季には30℃を上回る気温が一般的です。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "モンテビデオは南半球の亜熱帯地域に位置し、赤道付近から約 256 度まで広がっています。この地域では夏の日差しが強くなり、平均気温は 30℃を超えることが一般的です。特に高温な時期には、太陽光が直接肌に当たって肌を晒す現象もよく見られます。\n\nこの地域では、日差しが強いので昼間は非常に熱いと感じる人が多いです。また、夜でも暖かい気候が続くため、冬は比較的冷たい季節になる傾向があります。\n\nこの地域では、夏には太陽光の強さが最大で、肌を晒す現象もよく見られます。特に高温な時期には、太陽光が直接肌に当たって肌を晒す現象もよく見られます。",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1222301300,
+    "load_duration": 4729800,
+    "prompt_eval_duration": 24482000,
+    "eval_duration": 1188356000,
+    "eval_count": 164,
+    "prompt_eval_count": 86,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T16:23:45.087077Z",
+    "message": {
+      "role": "assistant",
+      "content": "モンテビデオは南半球の亜熱帯地域に位置し、赤道付近から約 256 度まで広がっています。この地域では夏の日差しが強くなり、平均気温は 30℃を超えることが一般的です。特に高温な時期には、太陽光が直接肌に当たって肌を晒す現象もよく見られます。\n\nこの地域では、日差しが強いので昼間は非常に熱いと感じる人が多いです。また、夜でも暖かい気候が続くため、冬は比較的冷たい季節になる傾向があります。\n\nこの地域では、夏には太陽光の強さが最大で、肌を晒す現象もよく見られます。特に高温な時期には、太陽光が直接肌に当たって肌を晒す現象もよく見られます。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1222301300,
+    "load_duration": 4729800,
+    "prompt_eval_count": 86,
+    "prompt_eval_cached_count": 82,
+    "prompt_eval_duration": 24482000,
+    "eval_count": 164,
+    "eval_duration": 1188356000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794759823.8247955,
+      "nvidia_smi": {
+        "timestamp_unix": 1794759823.8248036,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1799.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 42,
+            "mem_util_pct": 17,
+            "power_w": 55.346,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794759823.8373256,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.5546875,
+        "vms_mib": 65.76171875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 28451149,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9015.4609375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.5546875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8968.390625,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794759823.861199,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794759825.0880594,
+      "nvidia_smi": {
+        "timestamp_unix": 1794759825.088067,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1799.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 17,
+            "power_w": 69.566,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794759825.1026862,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.6171875,
+        "vms_mib": 65.82421875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 28452206,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9015.5234375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.6171875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8968.390625,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794759825.12673,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794759823.8643522,
+      "response_received_unix": 1794759825.0879354,
+      "first_byte_unix": 1794759825.087797,
+      "total_wall_ms": 1223.5832214355469,
+      "queue_wait_ms": 1223.4447002410889,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 16:23:45 GMT",
+        "Content-Length": "1112",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794759825.129969,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794759823.8642325
+    }
+  },
+  "wall_clock_unix": 1794759825.129969
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "rus_Cyrl",
+  "sample_id": "s0014",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Пожалуйста, напишите примерно 256 символов текста на русском языке по теме, подразумеваемой следующим предложением. Без приветствий и пояснений, только сам абзац:\n\nСегрегация и рекомбинация с каждым поколением тасуют вариации между двумя пулами.\n\n/no_think",
+    "source_text": "Сегрегация и рекомбинация с каждым поколением тасуют вариации между двумя пулами."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Сегрегация и rekомбинация с каждым поколением тасуют вариации между двумя пулами, что приводит к разнообразию в популяции. Это процесс, который включает в себя сегрегацию, когда отдельные особи различаются по характеристикам, а затем rekомбинация, когда эти различия сгруппированы в популяции. В результате получается разнообразие в популяции, которое важно для сохранения генетического разнообразия.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 376221900,
+    "load_duration": 4766100,
+    "prompt_eval_duration": 3885000,
+    "eval_duration": 350679000,
+    "eval_count": 113,
+    "prompt_eval_count": 111,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T09:15:29.4556392Z",
+    "message": {
+      "role": "assistant",
+      "content": "Сегрегация и rekомбинация с каждым поколением тасуют вариации между двумя пулами, что приводит к разнообразию в популяции. Это процесс, который включает в себя сегрегацию, когда отдельные особи различаются по характеристикам, а затем rekомбинация, когда эти различия сгруппированы в популяции. В результате получается разнообразие в популяции, которое важно для сохранения генетического разнообразия."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 376221900,
+    "load_duration": 4766100,
+    "prompt_eval_count": 111,
+    "prompt_eval_cached_count": 110,
+    "prompt_eval_duration": 3885000,
+    "eval_count": 113,
+    "eval_duration": 350679000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794820529.0208297,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820529.0208373,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 59.52,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820529.037275,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.09765625,
+        "vms_mib": 65.5625,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5224139,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 7230.35546875,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.09765625,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7184.09375,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820529.0577056,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794820529.456672,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820529.4566796,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 96.629,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820529.4750962,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.24609375,
+        "vms_mib": 65.7109375,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5224833,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 7230.50390625,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.24609375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7184.09375,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820529.4953177,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794820529.0591638,
+      "response_received_unix": 1794820529.4565568,
+      "first_byte_unix": 1794820529.4564223,
+      "total_wall_ms": 397.39298820495605,
+      "queue_wait_ms": 397.2585201263428,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 09:15:29 GMT",
+        "Content-Length": "1059",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794820529.4967046,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794820529.0590408
+    }
+  },
+  "wall_clock_unix": 1794820529.4967046
+}

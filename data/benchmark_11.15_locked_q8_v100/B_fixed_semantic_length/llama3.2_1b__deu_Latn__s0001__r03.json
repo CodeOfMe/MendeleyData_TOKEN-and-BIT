@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "deu_Latn",
+  "sample_id": "s0001",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Bitte schreiben Sie ungefähr 256 Zeichen Text auf Deutsch über das Thema des folgenden Satzes. Keine Begrüßung, keine Erklärungen, nur den Absatz selbst:\n\nEine wurde am 6. Juli an George Washington geschickt, der es seinen Truppen in New York am 9. Juli vorlesen ließ. Eine Kopie erreichte London am 10. August.\n\n/no_think",
+    "source_text": "Eine wurde am 6. Juli an George Washington geschickt, der es seinen Truppen in New York am 9. Juli vorlesen ließ. Eine Kopie erreichte London am 10. August."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Die Verfassung wurde am 4. November 1787 in Philadelphia verabschiedet, am 17. September 1788 in New York verabschiedet und am 12. Dezember 1789 in Philadelphia verabschiedet.\n\n/no_think",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 187596300,
+    "load_duration": 4414500,
+    "prompt_eval_duration": 3793000,
+    "eval_duration": 175444000,
+    "eval_count": 57,
+    "prompt_eval_count": 119,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T08:59:30.2917641Z",
+    "message": {
+      "role": "assistant",
+      "content": "Die Verfassung wurde am 4. November 1787 in Philadelphia verabschiedet, am 17. September 1788 in New York verabschiedet und am 12. Dezember 1789 in Philadelphia verabschiedet.\n\n/no_think"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 187596300,
+    "load_duration": 4414500,
+    "prompt_eval_count": 119,
+    "prompt_eval_cached_count": 118,
+    "prompt_eval_duration": 3793000,
+    "eval_count": 57,
+    "eval_duration": 175444000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794819570.0366507,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819570.0366597,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 14,
+            "mem_util_pct": 10,
+            "power_w": 59.044,
+            "temp_c": 53,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819570.0621812,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.27734375,
+        "vms_mib": 65.8203125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3887367,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4116.5859375,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.27734375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4070.14453125,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819570.0826333,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794819570.2928343,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819570.292842,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 55,
+            "mem_util_pct": 41,
+            "power_w": 95.344,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819570.3109093,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.27734375,
+        "vms_mib": 65.8203125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3887746,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4116.5859375,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.27734375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4070.14453125,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819570.3323953,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794819570.084185,
+      "response_received_unix": 1794819570.2927208,
+      "first_byte_unix": 1794819570.2925837,
+      "total_wall_ms": 208.53590965270996,
+      "queue_wait_ms": 208.39881896972656,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 08:59:30 GMT",
+        "Content-Length": "511",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794819570.333793,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794819570.0840652
+    }
+  },
+  "wall_clock_unix": 1794819570.333793
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0012",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\nヤギの家畜化は、約1万年前に始まり、その中心はイランのザグロス山脈西部であったとされています。\n\n/no_think",
+    "source_text": "ヤギの家畜化は、約1万年前に始まり、その中心はイランのザグロス山脈西部であったとされています。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "ヤギの家畜化は、約1万年前の紀元前3000年頃にイランのザグロス山脈西部で始まったとされ、その過程で野生のヤギが人間の手によって選別され、家畜化されたと考えられています。この時期は、農耕社会の萌芽期と重なり、家畜化が人類の食糧供給に大きく貢献した重要な転換点として注目されています。ザグロス山脈の険しい地形や気候変動がヤギの適応力を高め、農耕文化の発展を促進したと推測されます。また、この過程でヤギは人間の生活に不可欠な役割を果たし、狩猟や家畜の飼育といった新たな生存戦略を確立しました。この歴史的転換は、人類の進化と社会構造の変容を象徴する重要な節目であり、今日もなおその影響を残しています。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 646101300,
+    "load_duration": 4126900,
+    "prompt_eval_duration": 4837000,
+    "eval_duration": 628787000,
+    "eval_count": 237,
+    "prompt_eval_count": 100,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:13:40.6837722Z",
+    "message": {
+      "role": "assistant",
+      "content": "ヤギの家畜化は、約1万年前の紀元前3000年頃にイランのザグロス山脈西部で始まったとされ、その過程で野生のヤギが人間の手によって選別され、家畜化されたと考えられています。この時期は、農耕社会の萌芽期と重なり、家畜化が人類の食糧供給に大きく貢献した重要な転換点として注目されています。ザグロス山脈の険しい地形や気候変動がヤギの適応力を高め、農耕文化の発展を促進したと推測されます。また、この過程でヤギは人間の生活に不可欠な役割を果たし、狩猟や家畜の飼育といった新たな生存戦略を確立しました。この歴史的転換は、人類の進化と社会構造の変容を象徴する重要な節目であり、今日もなおその影響を残しています。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 646101300,
+    "load_duration": 4126900,
+    "prompt_eval_count": 100,
+    "prompt_eval_cached_count": 96,
+    "prompt_eval_duration": 4837000,
+    "eval_count": 237,
+    "eval_duration": 628787000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741219.9917126,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741219.9917202,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 28,
+            "mem_util_pct": 12,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741220.0085516,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.81640625,
+        "vms_mib": 66.39453125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11212590,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1463.27734375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.81640625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1415.94921875,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741220.031427,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741220.6873262,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741220.6873338,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 21,
+            "power_w": 62.895,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741220.713035,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.81640625,
+        "vms_mib": 66.39453125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11213792,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1463.27734375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.81640625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1415.94921875,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741220.7369437,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741220.0347304,
+      "response_received_unix": 1794741220.6872103,
+      "first_byte_unix": 1794741220.6870666,
+      "total_wall_ms": 652.479887008667,
+      "queue_wait_ms": 652.3361206054688,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:13:40 GMT",
+        "Content-Length": "1220",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741220.7401016,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741220.0346074
+    }
+  },
+  "wall_clock_unix": 1794741220.7401016
+}

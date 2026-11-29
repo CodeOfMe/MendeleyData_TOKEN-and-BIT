@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "deu_Latn",
+  "sample_id": "s0180",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Bitte schreiben Sie ungefähr 256 Zeichen Text auf Deutsch über das Thema des folgenden Satzes. Keine Begrüßung, keine Erklärungen, nur den Absatz selbst:\n\nViele Reisen zum Riff finden das ganze Jahr hindurch statt und Verletzungen aufgrund irgendeiner dieser Ursachen auf dem Riff sind selten.x\n\n/no_think",
+    "source_text": "Viele Reisen zum Riff finden das ganze Jahr hindurch statt und Verletzungen aufgrund irgendeiner dieser Ursachen auf dem Riff sind selten.x"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Die Sonne scheint auf den Riff, der sich in der Mitte des Atlantiks befindet. Die Wellen fließen sanft über den Strand, während die Bäume und Pflanzen den Tag genießen. Ein junger Mann atmet tief durch und lächelt, als er die frische Luft schließt. Er hat gerade eine lange Reise zum Riff gemacht und ist froh, endlich hier sein Ziel zu erreichen. Die Sandbänke sind leer, nur einige Fische schwimmen im Wasser. Der Wind weht sanft, ein langer, leiser Lärm, der durch die Bäume hallt. Die Sonne brennt auf dem Riff, ein warmes Gefühl, das ihn entspannt.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 552020900,
+    "load_duration": 5821400,
+    "prompt_eval_duration": 4605000,
+    "eval_duration": 523553000,
+    "eval_count": 167,
+    "prompt_eval_count": 112,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T09:13:37.2733831Z",
+    "message": {
+      "role": "assistant",
+      "content": "Die Sonne scheint auf den Riff, der sich in der Mitte des Atlantiks befindet. Die Wellen fließen sanft über den Strand, während die Bäume und Pflanzen den Tag genießen. Ein junger Mann atmet tief durch und lächelt, als er die frische Luft schließt. Er hat gerade eine lange Reise zum Riff gemacht und ist froh, endlich hier sein Ziel zu erreichen. Die Sandbänke sind leer, nur einige Fische schwimmen im Wasser. Der Wind weht sanft, ein langer, leiser Lärm, der durch die Bäume hallt. Die Sonne brennt auf dem Riff, ein warmes Gefühl, das ihn entspannt."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 552020900,
+    "load_duration": 5821400,
+    "prompt_eval_count": 112,
+    "prompt_eval_cached_count": 111,
+    "prompt_eval_duration": 4605000,
+    "eval_count": 167,
+    "eval_duration": 523553000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794820416.6573744,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820416.6573825,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 73,
+            "mem_util_pct": 55,
+            "power_w": 61.342,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820416.6788547,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.91796875,
+        "vms_mib": 65.3671875,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5073629,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6849.38671875,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.91796875,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6803.3046875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820416.698763,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794820417.2744095,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820417.2744176,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 80,
+            "mem_util_pct": 61,
+            "power_w": 119.789,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820417.2871761,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.91796875,
+        "vms_mib": 65.3671875,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5074714,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6849.38671875,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.91796875,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6803.3046875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820417.3079314,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794820416.7002292,
+      "response_received_unix": 1794820417.2742944,
+      "first_byte_unix": 1794820417.2741528,
+      "total_wall_ms": 574.0652084350586,
+      "queue_wait_ms": 573.9235877990723,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 09:13:37 GMT",
+        "Content-Length": "888",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794820417.3092988,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794820416.7001104
+    }
+  },
+  "wall_clock_unix": 1794820417.3092988
+}

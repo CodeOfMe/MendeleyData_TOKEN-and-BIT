@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0029",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n1976 年の大統領選ではカーターの外交政策について助言し、1977 年から 1981 年まで国家安全保障顧問（NSA）を務め、ヘンリー・キッシンジャーの後を継ぎました。\n\n/no_think",
+    "source_text": "1976 年の大統領選ではカーターの外交政策について助言し、1977 年から 1981 年まで国家安全保障顧問（NSA）を務め、ヘンリー・キッシンジャーの後を継ぎました。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "1976年の大統領選では、カーターが外交政策の策定に深く関与し、冷戦下での米国の立場を確立しました。1977年から1981年まで国家安全保障顧問（NSA）を務め、ハリー・キッシンジャーの後を継ぎ、国際関係における戦略的判断を支えました。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 245241600,
+    "load_duration": 4271300,
+    "prompt_eval_duration": 4664000,
+    "eval_duration": 229295000,
+    "eval_count": 86,
+    "prompt_eval_count": 99,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T10:31:10.8149034Z",
+    "message": {
+      "role": "assistant",
+      "content": "1976年の大統領選では、カーターが外交政策の策定に深く関与し、冷戦下での米国の立場を確立しました。1977年から1981年まで国家安全保障顧問（NSA）を務め、ハリー・キッシンジャーの後を継ぎ、国際関係における戦略的判断を支えました。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 245241600,
+    "load_duration": 4271300,
+    "prompt_eval_count": 99,
+    "prompt_eval_cached_count": 95,
+    "prompt_eval_duration": 4664000,
+    "eval_count": 86,
+    "eval_duration": 229295000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794738670.4871411,
+      "nvidia_smi": {
+        "timestamp_unix": 1794738670.487149,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 991.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 35,
+            "mem_util_pct": 14,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794738670.5257351,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.5546875,
+        "vms_mib": 65.15234375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 7656159,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1039.14453125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.5546875,
+            "status": "running"
+          },
+          {
+            "pid": 3500,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 55146 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 993.07421875,
+            "status": "running"
+          },
+          {
+            "pid": 17816,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794738670.5498781,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794738670.8158426,
+      "nvidia_smi": {
+        "timestamp_unix": 1794738670.81585,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 991.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 65.754,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794738670.836885,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.5625,
+        "vms_mib": 65.15234375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 7656693,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1039.15234375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.5625,
+            "status": "running"
+          },
+          {
+            "pid": 3500,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 55146 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 993.07421875,
+            "status": "running"
+          },
+          {
+            "pid": 17816,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794738670.8619,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794738670.5532956,
+      "response_received_unix": 1794738670.8157234,
+      "first_byte_unix": 1794738670.8155904,
+      "total_wall_ms": 262.42780685424805,
+      "queue_wait_ms": 262.2947692871094,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 10:31:10 GMT",
+        "Content-Length": "661",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794738670.8661697,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794738670.5531712
+    }
+  },
+  "wall_clock_unix": 1794738670.8661697
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0044",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n冬天可能会比看上去显得更冷：温度很少低于零度，但当风和湿度结合在一起，会让人感觉比温度计显示的温度要冷。\n\n/no_think",
+    "source_text": "冬天可能会比看上去显得更冷：温度很少低于零度，但当风和湿度结合在一起，会让人感觉比温度计显示的温度要冷。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "在冬季，人们常常会感到寒冷的感觉，尤其是在外出时。然而，人们可能会忽略一个重要的因素：风和湿度。风和湿度可以使人感到寒冷的感觉，甚至可能比温度计显示的温度要冷。例如，风会使空气中的热量减少，导致人体的体温下降。湿度也会使人体的体温下降，导致寒冷的感觉。因此，人们应该注意风和湿度的影响，避免在寒冷的天气下外出。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 424946100,
+    "load_duration": 4441500,
+    "prompt_eval_duration": 10246000,
+    "eval_duration": 402874000,
+    "eval_count": 129,
+    "prompt_eval_count": 115,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:39:38.8994311Z",
+    "message": {
+      "role": "assistant",
+      "content": "在冬季，人们常常会感到寒冷的感觉，尤其是在外出时。然而，人们可能会忽略一个重要的因素：风和湿度。风和湿度可以使人感到寒冷的感觉，甚至可能比温度计显示的温度要冷。例如，风会使空气中的热量减少，导致人体的体温下降。湿度也会使人体的体温下降，导致寒冷的感觉。因此，人们应该注意风和湿度的影响，避免在寒冷的天气下外出。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 424946100,
+    "load_duration": 4441500,
+    "prompt_eval_count": 115,
+    "prompt_eval_cached_count": 64,
+    "prompt_eval_duration": 10246000,
+    "eval_count": 129,
+    "eval_duration": 402874000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771578.420742,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771578.4207506,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 33,
+            "power_w": 60.432,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771578.446823,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.09375,
+        "vms_mib": 66.38671875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39239052,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2162.625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.09375,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2115.0078125,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771578.4702563,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771578.9004948,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771578.9005046,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 62,
+            "power_w": 108.91,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771578.9150896,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.09375,
+        "vms_mib": 66.38671875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39239806,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2169.12890625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.09375,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2121.51171875,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771578.9410315,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771578.4738786,
+      "response_received_unix": 1794771578.900364,
+      "first_byte_unix": 1794771578.9002275,
+      "total_wall_ms": 426.4853000640869,
+      "queue_wait_ms": 426.3489246368408,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:39:38 GMT",
+        "Content-Length": "789",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771578.9446046,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771578.4737551
+    }
+  },
+  "wall_clock_unix": 1794771578.9446046
+}

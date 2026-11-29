@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "kor_Hang",
+  "sample_id": "s0166",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n12세기에 콘스탄티노플의 위상은 떨어졌는데, 주로 십자군들이 비잔틴 시장에서 파는 물건보다 더 가치 있는 비단이나 향신료와 같은 선물을 가지고 돌아왔기 때문이었습니다.\n\n/no_think",
+    "source_text": "12세기에 콘스탄티노플의 위상은 떨어졌는데, 주로 십자군들이 비잔틴 시장에서 파는 물건보다 더 가치 있는 비단이나 향신료와 같은 선물을 가지고 돌아왔기 때문이었습니다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "12 세기의 콘스탄티노플은 유럽의 중심지로서 위상이 급격히 하락했습니다. 당시 십자군들이 전 세계 시장을 지배하며 상품 가격을 상승시켰던 반면, 비잔틴 시장은 상대적으로 낮은 가격에 판매하던 선물을 선호했습니다. 특히 비단과 향신료 등 고급스러운 선물품이 이 시기에 인기를 얻었으며, 이는 콘스탄티노플의 위상을 크게 떨어뜨렸습니다. 당시 유럽은 전쟁으로 인해 경제적 불안정성이 높아졌고, 상업적 거래가 제한적이었습니다. 따라서 콘스탄티노플의 시장 상황은 십자군들의 강력한 영향력과 비잔틴 시장의 낮은 가격 경쟁력을 모두 반영했습니다.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1100767100,
+    "load_duration": 4557000,
+    "prompt_eval_duration": 30509000,
+    "eval_duration": 1050054000,
+    "eval_count": 142,
+    "prompt_eval_count": 116,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:33:29.7314699Z",
+    "message": {
+      "role": "assistant",
+      "content": "12 세기의 콘스탄티노플은 유럽의 중심지로서 위상이 급격히 하락했습니다. 당시 십자군들이 전 세계 시장을 지배하며 상품 가격을 상승시켰던 반면, 비잔틴 시장은 상대적으로 낮은 가격에 판매하던 선물을 선호했습니다. 특히 비단과 향신료 등 고급스러운 선물품이 이 시기에 인기를 얻었으며, 이는 콘스탄티노플의 위상을 크게 떨어뜨렸습니다. 당시 유럽은 전쟁으로 인해 경제적 불안정성이 높아졌고, 상업적 거래가 제한적이었습니다. 따라서 콘스탄티노플의 시장 상황은 십자군들의 강력한 영향력과 비잔틴 시장의 낮은 가격 경쟁력을 모두 반영했습니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1100767100,
+    "load_duration": 4557000,
+    "prompt_eval_count": 116,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 30509000,
+    "eval_count": 142,
+    "eval_duration": 1050054000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794764008.5783112,
+      "nvidia_smi": {
+        "timestamp_unix": 1794764008.578319,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 28,
+            "mem_util_pct": 11,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794764008.6024053,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.2109375,
+        "vms_mib": 67.4453125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31302616,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9012.5625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.2109375,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8963.8359375,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794764008.6269696,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794764009.7324781,
+      "nvidia_smi": {
+        "timestamp_unix": 1794764009.7324867,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 17,
+            "power_w": 71.9,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794764009.7432168,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.21875,
+        "vms_mib": 67.4453125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31303598,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9009.96484375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.21875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8961.23046875,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794764009.768142,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794764008.6300764,
+      "response_received_unix": 1794764009.7323632,
+      "first_byte_unix": 1794764009.7322292,
+      "total_wall_ms": 1102.2868156433105,
+      "queue_wait_ms": 1102.1528244018555,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:33:29 GMT",
+        "Content-Length": "1072",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794764009.771151,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794764008.629955
+    }
+  },
+  "wall_clock_unix": 1794764009.771151
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0117",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n里親制度では、引き取られる前の家庭で不足していたあらゆる必需品を提供することになっています。\n\n/no_think",
+    "source_text": "里親制度では、引き取られる前の家庭で不足していたあらゆる必需品を提供することになっています。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "里親制度は、飼育環境の整備や食料、医療、教育などの基本的な生活必需品を家庭に提供することで、飼い主が安心して子育てに専念できるように支援しています。この取り組みにより、子どもたちが健やかに成長できる環境が整えられています。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 195165500,
+    "load_duration": 4577900,
+    "prompt_eval_duration": 4473000,
+    "eval_duration": 173879000,
+    "eval_count": 68,
+    "prompt_eval_count": 65,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T10:33:36.8413457Z",
+    "message": {
+      "role": "assistant",
+      "content": "里親制度は、飼育環境の整備や食料、医療、教育などの基本的な生活必需品を家庭に提供することで、飼い主が安心して子育てに専念できるように支援しています。この取り組みにより、子どもたちが健やかに成長できる環境が整えられています。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 195165500,
+    "load_duration": 4577900,
+    "prompt_eval_count": 65,
+    "prompt_eval_cached_count": 61,
+    "prompt_eval_duration": 4473000,
+    "eval_count": 68,
+    "eval_duration": 173879000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794738816.5648146,
+      "nvidia_smi": {
+        "timestamp_unix": 1794738816.5648222,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 991.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 23,
+            "mem_util_pct": 10,
+            "power_w": 54.906,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794738816.5918815,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.62109375,
+        "vms_mib": 65.2109375,
+        "num_threads": 29,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 7858039,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1193.97265625,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.62109375,
+            "status": "running"
+          },
+          {
+            "pid": 3500,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 55146 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1147.8203125,
+            "status": "running"
+          },
+          {
+            "pid": 17816,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.53125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794738816.6190639,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794738816.842159,
+      "nvidia_smi": {
+        "timestamp_unix": 1794738816.8421674,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 991.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 24,
+            "mem_util_pct": 10,
+            "power_w": 62.461,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794738816.867829,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.62109375,
+        "vms_mib": 65.2109375,
+        "num_threads": 29,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 7858489,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1193.97265625,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.62109375,
+            "status": "running"
+          },
+          {
+            "pid": 3500,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 55146 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1147.8203125,
+            "status": "running"
+          },
+          {
+            "pid": 17816,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.53125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794738816.894267,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794738816.6220942,
+      "response_received_unix": 1794738816.8420506,
+      "first_byte_unix": 1794738816.8419175,
+      "total_wall_ms": 219.9563980102539,
+      "queue_wait_ms": 219.82336044311523,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 10:33:36 GMT",
+        "Content-Length": "670",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794738816.8971918,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794738816.6219723
+    }
+  },
+  "wall_clock_unix": 1794738816.8971918
+}

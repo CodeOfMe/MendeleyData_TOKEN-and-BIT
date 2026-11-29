@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3.5:0.8b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0025",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n連邦議会は2005年度から猥褻物取締法への資金提供を開始し、FBIはアダルトポルノに10人の捜査員を投入しなければならないと規定しました。\n\n/no_think",
+    "source_text": "連邦議会は2005年度から猥褻物取締法への資金提供を開始し、FBIはアダルトポルノに10人の捜査員を投入しなければならないと規定しました。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "連邦議会は 2005 年度から「猥褻物取締法」への資金提供を開始し、FBI はアダルトポルノに 10 人の捜査員を投入しなければならないと規定しました。この法律の施行により、各地域でアダルトポルノ関連の犯罪が深刻化する恐れがあり、政府は法的な枠組みを整備する必要があると考えました。",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 673354900,
+    "load_duration": 4115700,
+    "prompt_eval_duration": 25830000,
+    "eval_duration": 638038000,
+    "eval_count": 88,
+    "prompt_eval_count": 86,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T13:42:33.6967267Z",
+    "message": {
+      "role": "assistant",
+      "content": "連邦議会は 2005 年度から「猥褻物取締法」への資金提供を開始し、FBI はアダルトポルノに 10 人の捜査員を投入しなければならないと規定しました。この法律の施行により、各地域でアダルトポルノ関連の犯罪が深刻化する恐れがあり、政府は法的な枠組みを整備する必要があると考えました。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 673354900,
+    "load_duration": 4115700,
+    "prompt_eval_count": 86,
+    "prompt_eval_cached_count": 82,
+    "prompt_eval_duration": 25830000,
+    "eval_count": 88,
+    "eval_duration": 638038000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794750152.9543102,
+      "nvidia_smi": {
+        "timestamp_unix": 1794750152.9543176,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 18,
+            "power_w": 54.428,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794750152.979907,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.921875,
+        "vms_mib": 66.23046875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 21733442,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9000.6953125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.921875,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8953.25,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794750153.0033958,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794750153.6977165,
+      "nvidia_smi": {
+        "timestamp_unix": 1794750153.6977243,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 18,
+            "power_w": 65.71,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794750153.714628,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.921875,
+        "vms_mib": 66.23046875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 21733978,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9000.6953125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.921875,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8953.25,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794750153.738617,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794750153.006727,
+      "response_received_unix": 1794750153.6976042,
+      "first_byte_unix": 1794750153.6974652,
+      "total_wall_ms": 690.8771991729736,
+      "queue_wait_ms": 690.7382011413574,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 13:42:33 GMT",
+        "Content-Length": "718",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794750153.7419086,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794750153.006603
+    }
+  },
+  "wall_clock_unix": 1794750153.7419086
+}

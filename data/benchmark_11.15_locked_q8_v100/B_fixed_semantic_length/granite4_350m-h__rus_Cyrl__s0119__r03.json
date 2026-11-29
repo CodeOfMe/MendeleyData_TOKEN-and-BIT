@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "granite4:350m-h",
+  "language": "rus_Cyrl",
+  "sample_id": "s0119",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Пожалуйста, напишите примерно 256 символов текста на русском языке по теме, подразумеваемой следующим предложением. Без приветствий и пояснений, только сам абзац:\n\nФотограф был доставлен в медицинский центр имени Рональда Рейгана при  Калифорнийском университете в Лос-Анджелесе, где он впоследствии скончался.\n\n/no_think",
+    "source_text": "Фотограф был доставлен в медицинский центр имени Рональда Рейгана при  Калифорнийском университете в Лос-Анджелесе, где он впоследствии скончался."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Фотограф был доставлен в медицинский центр имени Роналя Рейгана при Калифорнийском университете в Лос-Анджелесе, где он впоследствии скончался.",
+  "ollama": {
+    "model": "granite4:350m-h",
+    "total_duration": 274757400,
+    "load_duration": 5620400,
+    "prompt_eval_duration": 21489000,
+    "eval_duration": 242579000,
+    "eval_count": 77,
+    "prompt_eval_count": 170,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "granite4:350m-h",
+    "created_at": "2026-11-15T10:14:59.9995952Z",
+    "message": {
+      "role": "assistant",
+      "content": "Фотограф был доставлен в медицинский центр имени Роналя Рейгана при Калифорнийском университете в Лос-Анджелесе, где он впоследствии скончался."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 274757400,
+    "load_duration": 5620400,
+    "prompt_eval_count": 170,
+    "prompt_eval_cached_count": 166,
+    "prompt_eval_duration": 21489000,
+    "eval_count": 77,
+    "eval_duration": 242579000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794737699.6715503,
+      "nvidia_smi": {
+        "timestamp_unix": 1794737699.671558,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 955.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 66,
+            "mem_util_pct": 16,
+            "power_w": 54.906,
+            "temp_c": 45,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794737699.6822958,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.39453125,
+        "vms_mib": 65.12109375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 6191427,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8781.4765625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.39453125,
+            "status": "running"
+          },
+          {
+            "pid": 17460,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 56331 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8735.56640625,
+            "status": "running"
+          },
+          {
+            "pid": 18884,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794737699.7065525,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794737700.000622,
+      "nvidia_smi": {
+        "timestamp_unix": 1794737700.0006292,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 955.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 84,
+            "mem_util_pct": 20,
+            "power_w": 62.503,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794737700.0251095,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.75390625,
+        "vms_mib": 65.51171875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 6192135,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8781.8359375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.75390625,
+            "status": "running"
+          },
+          {
+            "pid": 17460,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 56331 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8735.56640625,
+            "status": "running"
+          },
+          {
+            "pid": 18884,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794737700.0502048,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794737699.7097673,
+      "response_received_unix": 1794737700.000515,
+      "first_byte_unix": 1794737700.0003757,
+      "total_wall_ms": 290.74764251708984,
+      "queue_wait_ms": 290.60840606689453,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 10:14:59 GMT",
+        "Content-Length": "594",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794737700.0532188,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794737699.7096384
+    }
+  },
+  "wall_clock_unix": 1794737700.0532188
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "granite4:350m-h",
+  "language": "kor_Hang",
+  "sample_id": "s0144",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n생물체 소집단(적은 개체 수)이 그들이 퍼져 나오게 된 주요 집단으로부터 분리되게 되었을 때(산맥 또는 강으로 옮겨가게 되거나, 혹은 새로운 섬으로 옮겨가게 되어 쉽게 움직일 수 없을 때), 그들은 그들이 이전에 있었던 곳과 다른 환경에 있다는 것을 깨닫곤 한다.\n\n/no_think",
+    "source_text": "생물체 소집단(적은 개체 수)이 그들이 퍼져 나오게 된 주요 집단으로부터 분리되게 되었을 때(산맥 또는 강으로 옮겨가게 되거나, 혹은 새로운 섬으로 옮겨가게 되어 쉽게 움직일 수 없을 때), 그들은 그들이 이전에 있었던 곳과 다른 환경에 있다는 것을 깨닫곤 한다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Insects migrate to new habitats",
+  "ollama": {
+    "model": "granite4:350m-h",
+    "total_duration": 69366600,
+    "load_duration": 5285500,
+    "prompt_eval_duration": 28549000,
+    "eval_duration": 24183000,
+    "eval_count": 7,
+    "prompt_eval_count": 228,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "granite4:350m-h",
+    "created_at": "2026-11-15T09:57:40.824655Z",
+    "message": {
+      "role": "assistant",
+      "content": "Insects migrate to new habitats"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 69366600,
+    "load_duration": 5285500,
+    "prompt_eval_count": 228,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 28549000,
+    "eval_count": 7,
+    "eval_duration": 24183000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794736660.6889842,
+      "nvidia_smi": {
+        "timestamp_unix": 1794736660.6889923,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 955.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 16,
+            "mem_util_pct": 3,
+            "power_w": 54.465,
+            "temp_c": 44,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794736660.7123618,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.34375,
+        "vms_mib": 65.14453125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 4836195,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8722.58984375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.34375,
+            "status": "running"
+          },
+          {
+            "pid": 17460,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 56331 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8676.73046875,
+            "status": "running"
+          },
+          {
+            "pid": 18884,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794736660.736448,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794736660.825578,
+      "nvidia_smi": {
+        "timestamp_unix": 1794736660.825585,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 955.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 35,
+            "mem_util_pct": 8,
+            "power_w": 58.646,
+            "temp_c": 45,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794736660.8532176,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.3515625,
+        "vms_mib": 65.14453125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 4836368,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8766.4765625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.3515625,
+            "status": "running"
+          },
+          {
+            "pid": 17460,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 56331 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8720.609375,
+            "status": "running"
+          },
+          {
+            "pid": 18884,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794736660.8773737,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794736660.7396333,
+      "response_received_unix": 1794736660.8254843,
+      "first_byte_unix": 1794736660.8253531,
+      "total_wall_ms": 85.85095405578613,
+      "queue_wait_ms": 85.71982383728027,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 09:57:40 GMT",
+        "Content-Length": "353",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794736660.8805556,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794736660.7395117
+    }
+  },
+  "wall_clock_unix": 1794736660.8805556
+}

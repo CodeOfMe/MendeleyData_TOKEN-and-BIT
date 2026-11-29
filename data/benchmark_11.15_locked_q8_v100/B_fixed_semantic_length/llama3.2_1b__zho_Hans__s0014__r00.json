@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0014",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n由于分离和重组，变异在每一代的两个库之间来回变动。\n\n/no_think",
+    "source_text": "由于分离和重组，变异在每一代的两个库之间来回变动。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "在历史上，人类的进步和发展往往是由多种因素共同推动的，包括科学知识、政治意识形态、经济发展等。然而，在某些情况下，人类的进步和发展也会受到一些不可逆转的因素的影响，例如文化变异和社会变动。例如，随着时间的推移，人类的文化和社会结构会发生变化，导致一些现有的文化和社会规范变得不适合当前的社会环境。这种变化往往会导致一些人感到不适，甚至会产生反对和抵制。然而，文化变异和社会变动也会带来新的机会和挑战，例如新的思想和观点会被创造出来，新的文化和社会规范会被发展出来。然而，这些新兴文化和社会规范也可能会带来新的挑战和问题，例如新的社会动态和经济系统会被创造出来。因此，人类的进步和发展是复杂和多方面的过程，需要不断地面对和应对各种挑战和问题。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 745539100,
+    "load_duration": 4487900,
+    "prompt_eval_duration": 8321999,
+    "eval_duration": 727932000,
+    "eval_count": 235,
+    "prompt_eval_count": 94,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:37:18.0787848Z",
+    "message": {
+      "role": "assistant",
+      "content": "在历史上，人类的进步和发展往往是由多种因素共同推动的，包括科学知识、政治意识形态、经济发展等。然而，在某些情况下，人类的进步和发展也会受到一些不可逆转的因素的影响，例如文化变异和社会变动。例如，随着时间的推移，人类的文化和社会结构会发生变化，导致一些现有的文化和社会规范变得不适合当前的社会环境。这种变化往往会导致一些人感到不适，甚至会产生反对和抵制。然而，文化变异和社会变动也会带来新的机会和挑战，例如新的思想和观点会被创造出来，新的文化和社会规范会被发展出来。然而，这些新兴文化和社会规范也可能会带来新的挑战和问题，例如新的社会动态和经济系统会被创造出来。因此，人类的进步和发展是复杂和多方面的过程，需要不断地面对和应对各种挑战和问题。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 745539100,
+    "load_duration": 4487900,
+    "prompt_eval_count": 94,
+    "prompt_eval_cached_count": 64,
+    "prompt_eval_duration": 8321999,
+    "eval_count": 235,
+    "eval_duration": 727932000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771437.2701046,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771437.2701128,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 52,
+            "mem_util_pct": 39,
+            "power_w": 60.908,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771437.290492,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.6953125,
+        "vms_mib": 67.03515625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39044615,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1690.8828125,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.6953125,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1642.62890625,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.55859375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771437.3141797,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771438.0796843,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771438.0796924,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 63,
+            "power_w": 84.717,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771438.1031036,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.70703125,
+        "vms_mib": 67.03515625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39045826,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1690.89453125,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.70703125,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1642.62890625,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.55859375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771438.1270819,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771437.3175063,
+      "response_received_unix": 1794771438.079575,
+      "first_byte_unix": 1794771438.0794432,
+      "total_wall_ms": 762.0687484741211,
+      "queue_wait_ms": 761.9369029998779,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:37:18 GMT",
+        "Content-Length": "1282",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771438.1303167,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771437.3173895
+    }
+  },
+  "wall_clock_unix": 1794771438.1303167
+}

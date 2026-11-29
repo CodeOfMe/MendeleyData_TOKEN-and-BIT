@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "granite4:350m-h",
+  "language": "rus_Cyrl",
+  "sample_id": "s0055",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Пожалуйста, продолжите следующее предложение на русском языке, одним коротким абзацем:\n\nЕсли он полностью воспитан животными вместо людей, одичавший ребенок демонстрирует повадки (в пределах физических ограничений), практически во всем подобные конкретному вырастившему его животному — например, его боязнь или безразличие к людям.\n\n/no_think",
+    "source_text": "Если он полностью воспитан животными вместо людей, одичавший ребенок демонстрирует повадки (в пределах физических ограничений), практически во всем подобные конкретному вырастившему его животному — например, его боязнь или безразличие к людям."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "If it is completely domesticated, the orphaned child demonstrates behaviors (within physical limits), practically in all cases, similar to the growing of such a domesticated animal, for example, its fear or indifference to humans.",
+  "ollama": {
+    "model": "granite4:350m-h",
+    "total_duration": 187715100,
+    "load_duration": 5574300,
+    "prompt_eval_duration": 27234000,
+    "eval_duration": 143500000,
+    "eval_count": 45,
+    "prompt_eval_count": 178,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "granite4:350m-h",
+    "created_at": "2026-11-15T09:36:05.863022Z",
+    "message": {
+      "role": "assistant",
+      "content": "If it is completely domesticated, the orphaned child demonstrates behaviors (within physical limits), practically in all cases, similar to the growing of such a domesticated animal, for example, its fear or indifference to humans."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 187715100,
+    "load_duration": 5574300,
+    "prompt_eval_count": 178,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 27234000,
+    "eval_count": 45,
+    "eval_duration": 143500000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794735365.6220186,
+      "nvidia_smi": {
+        "timestamp_unix": 1794735365.6220276,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 951.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 6,
+            "mem_util_pct": 1,
+            "power_w": 54.906,
+            "temp_c": 44,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794735365.634533,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.22265625,
+        "vms_mib": 65.09375,
+        "num_threads": 27,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3219326,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8716.59375,
+        "tree_threads": 71,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.22265625,
+            "status": "running"
+          },
+          {
+            "pid": 18872,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 64592 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8670.85546875,
+            "status": "running"
+          },
+          {
+            "pid": 8420,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794735365.659892,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794735365.8641183,
+      "nvidia_smi": {
+        "timestamp_unix": 1794735365.8641253,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 951.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 10,
+            "mem_util_pct": 2,
+            "power_w": 68.182,
+            "temp_c": 45,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794735365.88057,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.22265625,
+        "vms_mib": 65.09375,
+        "num_threads": 27,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3219688,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8760.265625,
+        "tree_threads": 71,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.22265625,
+            "status": "running"
+          },
+          {
+            "pid": 18872,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 64592 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8714.52734375,
+            "status": "running"
+          },
+          {
+            "pid": 8420,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794735365.9060028,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794735365.6633587,
+      "response_received_unix": 1794735365.8640196,
+      "first_byte_unix": 1794735365.863886,
+      "total_wall_ms": 200.66094398498535,
+      "queue_wait_ms": 200.52742958068848,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 09:36:05 GMT",
+        "Content-Length": "555",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794735365.909301,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794735365.6632295
+    }
+  },
+  "wall_clock_unix": 1794735365.909301
+}

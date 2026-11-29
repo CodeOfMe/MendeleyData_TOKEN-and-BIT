@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0193",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n1960年代を通して、ブレジンスキーはジョン・F・ケネディの顧問を務め、その後リンドン・B・ジョンソン政権でも活躍しました。\n\n/no_think",
+    "source_text": "1960年代を通して、ブレジンスキーはジョン・F・ケネディの顧問を務め、その後リンドン・B・ジョンソン政権でも活躍しました。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "1960年代に、ブレジンスキーはジョン・F・ケネディの顧問を務めました。ケネディ政権では、外交官としての仕事をしました。1961年、ケネディ政権がロシアに攻撃を開始したとき、ブレジンスキーはロシアに来ました。ロシアでは、ケネディ政権の外交官としての仕事をしました。\n\n1968年、ブレジンスキーはリンドン・B・ジョンソン政権で活躍しました。ジョンソン政権は、ヨーロッパの国民の権利を守ることを目指しました。ブレジンスキーは、ヨーロッパの国民の権利を守るために、外交官としての仕事をしました。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 580603300,
+    "load_duration": 4656100,
+    "prompt_eval_duration": 4351000,
+    "eval_duration": 557020000,
+    "eval_count": 178,
+    "prompt_eval_count": 100,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:55:22.0711874Z",
+    "message": {
+      "role": "assistant",
+      "content": "1960年代に、ブレジンスキーはジョン・F・ケネディの顧問を務めました。ケネディ政権では、外交官としての仕事をしました。1961年、ケネディ政権がロシアに攻撃を開始したとき、ブレジンスキーはロシアに来ました。ロシアでは、ケネディ政権の外交官としての仕事をしました。\n\n1968年、ブレジンスキーはリンドン・B・ジョンソン政権で活躍しました。ジョンソン政権は、ヨーロッパの国民の権利を守ることを目指しました。ブレジンスキーは、ヨーロッパの国民の権利を守るために、外交官としての仕事をしました。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 580603300,
+    "load_duration": 4656100,
+    "prompt_eval_count": 100,
+    "prompt_eval_cached_count": 99,
+    "prompt_eval_duration": 4351000,
+    "eval_count": 178,
+    "eval_duration": 557020000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794768921.4158494,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768921.4158576,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 55,
+            "mem_util_pct": 41,
+            "power_w": 60.432,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768921.431377,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.796875,
+        "vms_mib": 66.9140625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 36041427,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6327.53515625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.796875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6279.21875,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768921.4552872,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794768922.0721552,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768922.0721629,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 80,
+            "mem_util_pct": 61,
+            "power_w": 105.84,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768922.0869584,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.796875,
+        "vms_mib": 66.9140625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 36042346,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6327.53515625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.796875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6279.21875,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768922.1113746,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794768921.4587772,
+      "response_received_unix": 1794768922.0720396,
+      "first_byte_unix": 1794768922.0718992,
+      "total_wall_ms": 613.262414932251,
+      "queue_wait_ms": 613.1219863891602,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:55:22 GMT",
+        "Content-Length": "1028",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794768922.1148574,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794768921.4586549
+    }
+  },
+  "wall_clock_unix": 1794768922.1148574
+}

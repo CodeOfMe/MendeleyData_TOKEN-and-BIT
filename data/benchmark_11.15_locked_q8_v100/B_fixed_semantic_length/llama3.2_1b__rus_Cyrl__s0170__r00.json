@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "rus_Cyrl",
+  "sample_id": "s0170",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Пожалуйста, напишите примерно 256 символов текста на русском языке по теме, подразумеваемой следующим предложением. Без приветствий и пояснений, только сам абзац:\n\nВ статье \"Речь президента\" Оливер Сакс описал, как люди, которые из-за повреждения мозга неспособны понимать речь, тем не менее могут правильно оценить искренность говорящего.\n\n/no_think",
+    "source_text": "В статье \"Речь президента\" Оливер Сакс описал, как люди, которые из-за повреждения мозга неспособны понимать речь, тем не менее могут правильно оценить искренность говорящего."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "В статье \"Речь президента\" Оливер Сакс подчеркивает важность понимания индивидуальной эмоциональной жизни, даже при неопределенности о том, как люди из-за повреждения мозга могут правильно оценивать искренность говорящего. Сакс утверждает, что люди, которые не могут понимать речь, могут правильно оценивать эмоциональную sincerity, что является важнейшим аспектом человеческого взаимодействия.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 383337500,
+    "load_duration": 4671400,
+    "prompt_eval_duration": 10505000,
+    "eval_duration": 341867000,
+    "eval_count": 109,
+    "prompt_eval_count": 135,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T09:21:44.0819667Z",
+    "message": {
+      "role": "assistant",
+      "content": "В статье \"Речь президента\" Оливер Сакс подчеркивает важность понимания индивидуальной эмоциональной жизни, даже при неопределенности о том, как люди из-за повреждения мозга могут правильно оценивать искренность говорящего. Сакс утверждает, что люди, которые не могут понимать речь, могут правильно оценивать эмоциональную sincerity, что является важнейшим аспектом человеческого взаимодействия."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 383337500,
+    "load_duration": 4671400,
+    "prompt_eval_count": 135,
+    "prompt_eval_cached_count": 77,
+    "prompt_eval_duration": 10505000,
+    "eval_count": 109,
+    "eval_duration": 341867000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794820903.6491299,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820903.6491385,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 65,
+            "mem_util_pct": 49,
+            "power_w": 60.908,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820903.6762927,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.5859375,
+        "vms_mib": 64.9921875,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5686778,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8086.71875,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.5859375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8040.96875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820903.6966085,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794820904.083067,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820904.0830743,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 105.728,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820904.0994358,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.6484375,
+        "vms_mib": 65.0546875,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5687645,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8087.21875,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.6484375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8041.40625,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820904.1208694,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794820903.698102,
+      "response_received_unix": 1794820904.0829444,
+      "first_byte_unix": 1794820904.0828037,
+      "total_wall_ms": 384.8423957824707,
+      "queue_wait_ms": 384.7017288208008,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 09:21:44 GMT",
+        "Content-Length": "1048",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794820904.1223102,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794820903.6979787
+    }
+  },
+  "wall_clock_unix": 1794820904.1223102
+}

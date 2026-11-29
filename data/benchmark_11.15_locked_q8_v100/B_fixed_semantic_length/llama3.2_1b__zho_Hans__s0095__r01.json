@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0095",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n你手上的水分会与外层发生反应，这样会形成一层类似外壳的东西，感觉十分有趣。\n\n/no_think",
+    "source_text": "你手上的水分会与外层发生反应，这样会形成一层类似外壳的东西，感觉十分有趣。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "你知道吗？当你手上的水分与外层发生反应时，会形成一层类似外壳的东西。这种现象是由水分与氧气反应形成的。这种反应会产生一层薄薄的外壳，感觉十分有趣。这种外壳会保护水分并且可以在某些条件下保持水分的状态。例如，水分可以在高温下保持活性，或者在低温下保持稳定。这种外壳也可以在某些条件下被用来保护水分，例如在水箱中使用。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 423107500,
+    "load_duration": 4885500,
+    "prompt_eval_duration": 4514000,
+    "eval_duration": 405138000,
+    "eval_count": 131,
+    "prompt_eval_count": 102,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:43:27.5544898Z",
+    "message": {
+      "role": "assistant",
+      "content": "你知道吗？当你手上的水分与外层发生反应时，会形成一层类似外壳的东西。这种现象是由水分与氧气反应形成的。这种反应会产生一层薄薄的外壳，感觉十分有趣。这种外壳会保护水分并且可以在某些条件下保持水分的状态。例如，水分可以在高温下保持活性，或者在低温下保持稳定。这种外壳也可以在某些条件下被用来保护水分，例如在水箱中使用。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 423107500,
+    "load_duration": 4885500,
+    "prompt_eval_count": 102,
+    "prompt_eval_cached_count": 101,
+    "prompt_eval_duration": 4514000,
+    "eval_count": 131,
+    "eval_duration": 405138000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771807.0691073,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771807.0691164,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 49,
+            "mem_util_pct": 37,
+            "power_w": 60.432,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771807.1029387,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.60546875,
+        "vms_mib": 66.97265625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39546371,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3014.8984375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.60546875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2966.76953125,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771807.12729,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771807.5554657,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771807.5554733,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 99.524,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771807.573473,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.60546875,
+        "vms_mib": 66.97265625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39547076,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3024.875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.60546875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2976.74609375,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771807.598343,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771807.130718,
+      "response_received_unix": 1794771807.5553608,
+      "first_byte_unix": 1794771807.555231,
+      "total_wall_ms": 424.64280128479004,
+      "queue_wait_ms": 424.5131015777588,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:43:27 GMT",
+        "Content-Length": "795",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771807.6025124,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771807.1305912
+    }
+  },
+  "wall_clock_unix": 1794771807.6025124
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "eng_Latn",
+  "sample_id": "s0080",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Please write exactly about 256 characters of text in English on the topic implied by the following sentence. Do not add greetings, do not add explanations, just the paragraph itself:\n\nElements like calcium and potassium are considered metals. Of course, there are also metals like silver and gold.\n\n/no_think",
+    "source_text": "Elements like calcium and potassium are considered metals. Of course, there are also metals like silver and gold."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Calcium and potassium are metals, often used in construction and electronics. Silver and gold, on the other hand, are precious metals, highly valued for their rarity and aesthetic appeal.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 122611100,
+    "load_duration": 4345900,
+    "prompt_eval_duration": 3636000,
+    "eval_duration": 111018000,
+    "eval_count": 37,
+    "prompt_eval_count": 90,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:32:54.3194248Z",
+    "message": {
+      "role": "assistant",
+      "content": "Calcium and potassium are metals, often used in construction and electronics. Silver and gold, on the other hand, are precious metals, highly valued for their rarity and aesthetic appeal."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 122611100,
+    "load_duration": 4345900,
+    "prompt_eval_count": 90,
+    "prompt_eval_cached_count": 89,
+    "prompt_eval_duration": 3636000,
+    "eval_count": 37,
+    "eval_duration": 111018000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771174.1525764,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771174.1525853,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 56,
+            "mem_util_pct": 42,
+            "power_w": 59.084,
+            "temp_c": 52,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771174.1649761,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.54296875,
+        "vms_mib": 66.91015625,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38726500,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1034.79296875,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.54296875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 986.8046875,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4453125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771174.1928737,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771174.3205066,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771174.320515,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 33,
+            "mem_util_pct": 25,
+            "power_w": 102.493,
+            "temp_c": 53,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771174.3369117,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.54296875,
+        "vms_mib": 66.91015625,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38726765,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1034.79296875,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.54296875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 986.8046875,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4453125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771174.3612123,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771174.1961758,
+      "response_received_unix": 1794771174.3203967,
+      "first_byte_unix": 1794771174.320266,
+      "total_wall_ms": 124.2208480834961,
+      "queue_wait_ms": 124.09019470214844,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:32:54 GMT",
+        "Content-Length": "508",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771174.3646405,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771174.1960528
+    }
+  },
+  "wall_clock_unix": 1794771174.3646405
+}

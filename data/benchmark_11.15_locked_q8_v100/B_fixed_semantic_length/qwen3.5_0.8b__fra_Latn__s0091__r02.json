@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "fra_Latn",
+  "sample_id": "s0091",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Veuillez écrire environ 256 caractères de texte en français sur le sujet suggéré par la phrase suivante. Pas de salutations ni d'explications, juste le paragraphe :\n\nAprès avoir vu les horreurs et les atrocités de la guerre pendant la Première Guerre mondiale, les nations ont souhaité éviter qu’une telle situation ne se reproduise à l’avenir.\n\n/no_think",
+    "source_text": "Après avoir vu les horreurs et les atrocités de la guerre pendant la Première Guerre mondiale, les nations ont souhaité éviter qu’une telle situation ne se reproduise à l’avenir."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "La Première Guerre mondiale a révélé les conséquences tragiques des conflits armés, provoquant une profonde crainte chez les peuples pour la sécurité future. Les nations ont donc pris des mesures drastiques pour éviter que cette catastrophe ne se reproduise à l'avenir, en adoptant des alliances militaires plus étroites et en renforçant leurs défenseurs nationaux. Cette réflexion a conduit à des réformes sociales importantes, comme le développement de systèmes de santé universels et la création d'organisations internationales pour la paix. Ces actions ont permis de réduire les pertes humaines et de stabiliser les économies post-guerre, démontrant que l'évitement des atrocités est une priorité essentielle pour la survie collective.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1119042900,
+    "load_duration": 4475200,
+    "prompt_eval_duration": 24342000,
+    "eval_duration": 1085088000,
+    "eval_count": 148,
+    "prompt_eval_count": 107,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:56:00.6116954Z",
+    "message": {
+      "role": "assistant",
+      "content": "La Première Guerre mondiale a révélé les conséquences tragiques des conflits armés, provoquant une profonde crainte chez les peuples pour la sécurité future. Les nations ont donc pris des mesures drastiques pour éviter que cette catastrophe ne se reproduise à l'avenir, en adoptant des alliances militaires plus étroites et en renforçant leurs défenseurs nationaux. Cette réflexion a conduit à des réformes sociales importantes, comme le développement de systèmes de santé universels et la création d'organisations internationales pour la paix. Ces actions ont permis de réduire les pertes humaines et de stabiliser les économies post-guerre, démontrant que l'évitement des atrocités est une priorité essentielle pour la survie collective."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1119042900,
+    "load_duration": 4475200,
+    "prompt_eval_count": 107,
+    "prompt_eval_cached_count": 103,
+    "prompt_eval_duration": 24342000,
+    "eval_count": 148,
+    "eval_duration": 1085088000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794765359.4436667,
+      "nvidia_smi": {
+        "timestamp_unix": 1794765359.4436748,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 17,
+            "mem_util_pct": 7,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794765359.4635324,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.31640625,
+        "vms_mib": 66.5546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 32228816,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9003.41015625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.31640625,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8955.578125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794765359.4885142,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794765360.6125977,
+      "nvidia_smi": {
+        "timestamp_unix": 1794765360.6126058,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 18,
+            "power_w": 64.845,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794765360.633445,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.32421875,
+        "vms_mib": 66.5546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 32229658,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9003.41796875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.32421875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8955.578125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794765360.6577244,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794765359.492036,
+      "response_received_unix": 1794765360.6124907,
+      "first_byte_unix": 1794765360.6123514,
+      "total_wall_ms": 1120.4545497894287,
+      "queue_wait_ms": 1120.3153133392334,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:56:00 GMT",
+        "Content-Length": "1093",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794765360.6608746,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794765359.49191
+    }
+  },
+  "wall_clock_unix": 1794765360.6608746
+}

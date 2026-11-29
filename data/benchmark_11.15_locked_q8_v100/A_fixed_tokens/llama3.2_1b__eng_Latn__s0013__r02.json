@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "eng_Latn",
+  "sample_id": "s0013",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Please continue the following sentence in English, in one short paragraph:\n\nThe main Amazon River is 6,387 km (3,980 miles). It collects water from thousands of smaller rivers.\n\n/no_think",
+    "source_text": "The main Amazon River is 6,387 km (3,980 miles). It collects water from thousands of smaller rivers."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "The main Amazon River is the largest river in the world by discharge volume, and it flows through Brazil, Colombia, and Peru before emptying into the Atlantic Ocean.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 114385000,
+    "load_duration": 4762200,
+    "prompt_eval_duration": 3675000,
+    "eval_duration": 102379000,
+    "eval_count": 34,
+    "prompt_eval_count": 72,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:26:36.8238094Z",
+    "message": {
+      "role": "assistant",
+      "content": "The main Amazon River is the largest river in the world by discharge volume, and it flows through Brazil, Colombia, and Peru before emptying into the Atlantic Ocean."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 114385000,
+    "load_duration": 4762200,
+    "prompt_eval_count": 72,
+    "prompt_eval_cached_count": 71,
+    "prompt_eval_duration": 3675000,
+    "eval_count": 34,
+    "eval_duration": 102379000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794767196.631775,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767196.6317837,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 52,
+            "mem_util_pct": 39,
+            "power_w": 55.748,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767196.6509423,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.68359375,
+        "vms_mib": 66.84375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 33781551,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 792.78125,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.68359375,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 744.63671875,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4609375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767196.6750398,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794767196.8247814,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767196.8247888,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 21,
+            "mem_util_pct": 15,
+            "power_w": 116.891,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767196.8361204,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.6953125,
+        "vms_mib": 66.84375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 33781813,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 792.79296875,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.6953125,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 744.63671875,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4609375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767196.8603513,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794767196.6784065,
+      "response_received_unix": 1794767196.8246853,
+      "first_byte_unix": 1794767196.8245556,
+      "total_wall_ms": 146.27885818481445,
+      "queue_wait_ms": 146.1491584777832,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:26:36 GMT",
+        "Content-Length": "486",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794767196.863658,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794767196.6782887
+    }
+  },
+  "wall_clock_unix": 1794767196.863658
+}

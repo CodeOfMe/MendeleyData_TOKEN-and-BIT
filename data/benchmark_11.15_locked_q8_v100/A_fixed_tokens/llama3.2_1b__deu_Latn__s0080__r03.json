@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "deu_Latn",
+  "sample_id": "s0080",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Bitte führen Sie den folgenden Satz auf Deutsch in einem kurzen Absatz fort:\n\nElemente wie Calcium und Kalium werden als Metalle angesehen. Natürlich gibt es auch andere Metalle wie Silber und Gold.\n\n/no_think",
+    "source_text": "Elemente wie Calcium und Kalium werden als Metalle angesehen. Natürlich gibt es auch andere Metalle wie Silber und Gold."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Ich kann den Satz nicht direkt in einem kurzen Absatz fortsetzen, da er nicht den Kontext oder die Bedeutung der Metalle wie Calcium und Kalium widerspiegelt. Hier ist der korrigierte Satz:\n\nElemente wie Calcium und Kalium werden als Metalle angesehen, da sie Eigenschaften aufweisen, die typisch für Metalle sind, wie z.B. eine hohe Dichte, eine gute Widerstandsfähigkeit gegenüber chemischen Einflüssen und eine bestimmte Farbe. Natürlich gibt es auch andere Metalle wie Silber und Gold, die ebenfalls Eigenschaften aufweisen, die für ihre Metallwerte bekannt sind.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 488600300,
+    "load_duration": 4598100,
+    "prompt_eval_duration": 3739000,
+    "eval_duration": 458217000,
+    "eval_count": 148,
+    "prompt_eval_count": 81,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:20:34.7752664Z",
+    "message": {
+      "role": "assistant",
+      "content": "Ich kann den Satz nicht direkt in einem kurzen Absatz fortsetzen, da er nicht den Kontext oder die Bedeutung der Metalle wie Calcium und Kalium widerspiegelt. Hier ist der korrigierte Satz:\n\nElemente wie Calcium und Kalium werden als Metalle angesehen, da sie Eigenschaften aufweisen, die typisch für Metalle sind, wie z.B. eine hohe Dichte, eine gute Widerstandsfähigkeit gegenüber chemischen Einflüssen und eine bestimmte Farbe. Natürlich gibt es auch andere Metalle wie Silber und Gold, die ebenfalls Eigenschaften aufweisen, die für ihre Metallwerte bekannt sind."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 488600300,
+    "load_duration": 4598100,
+    "prompt_eval_count": 81,
+    "prompt_eval_cached_count": 80,
+    "prompt_eval_duration": 3739000,
+    "eval_count": 148,
+    "eval_duration": 458217000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794770434.1977324,
+      "nvidia_smi": {
+        "timestamp_unix": 1794770434.1977403,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 78,
+            "mem_util_pct": 59,
+            "power_w": 59.52,
+            "temp_c": 53,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794770434.228895,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.296875,
+        "vms_mib": 67.421875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 37879111,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8966.43359375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.296875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8917.6171875,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794770434.2531338,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794770434.7762203,
+      "nvidia_smi": {
+        "timestamp_unix": 1794770434.7762275,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 104.571,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794770434.7911773,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.296875,
+        "vms_mib": 67.421875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 37879952,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8966.43359375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.296875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8917.6171875,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794770434.8152368,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794770434.2563608,
+      "response_received_unix": 1794770434.7761092,
+      "first_byte_unix": 1794770434.7759733,
+      "total_wall_ms": 519.7484493255615,
+      "queue_wait_ms": 519.6125507354736,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:20:34 GMT",
+        "Content-Length": "897",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794770434.8185036,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794770434.2562428
+    }
+  },
+  "wall_clock_unix": 1794770434.8185036
+}

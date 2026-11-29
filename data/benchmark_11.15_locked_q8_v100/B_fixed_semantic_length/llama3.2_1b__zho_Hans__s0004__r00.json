@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0004",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n这里是英国殖民者占领的地方，所以如果你想寻找这片领土殖民历史的证据，这里是一个很好的起点。\n\n/no_think",
+    "source_text": "这里是英国殖民者占领的地方，所以如果你想寻找这片领土殖民历史的证据，这里是一个很好的起点。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "英国殖民者在17世纪初期开始在南美洲的南部地区建立殖民地，包括现在的巴西、阿根廷和智利等国家。他们在这里建立了许多殖民地，包括巴西的巴拉里纳斯和阿根廷的圣地亚哥。这些殖民地都有着丰富的历史和文化遗产，许多遗址和文物仍然保留在这里。英国殖民者在这里留下了许多遗产，包括建筑物、道路、桥梁等。这些遗产现在被保护和展示给公众看，成为历史学家和游客的宝贵资源。因此，如果你想寻找这片领土殖民历史的证据，这里是一个很好的起点。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 547010500,
+    "load_duration": 4425500,
+    "prompt_eval_duration": 9114000,
+    "eval_duration": 526279000,
+    "eval_count": 170,
+    "prompt_eval_count": 105,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:36:17.1634456Z",
+    "message": {
+      "role": "assistant",
+      "content": "英国殖民者在17世纪初期开始在南美洲的南部地区建立殖民地，包括现在的巴西、阿根廷和智利等国家。他们在这里建立了许多殖民地，包括巴西的巴拉里纳斯和阿根廷的圣地亚哥。这些殖民地都有着丰富的历史和文化遗产，许多遗址和文物仍然保留在这里。英国殖民者在这里留下了许多遗产，包括建筑物、道路、桥梁等。这些遗产现在被保护和展示给公众看，成为历史学家和游客的宝贵资源。因此，如果你想寻找这片领土殖民历史的证据，这里是一个很好的起点。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 547010500,
+    "load_duration": 4425500,
+    "prompt_eval_count": 105,
+    "prompt_eval_cached_count": 64,
+    "prompt_eval_duration": 9114000,
+    "eval_count": 170,
+    "eval_duration": 526279000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771376.560339,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771376.5603487,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 62,
+            "power_w": 59.56,
+            "temp_c": 53,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771376.5722678,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.2890625,
+        "vms_mib": 66.58203125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38959940,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1436.1328125,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.2890625,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1388.28515625,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.55859375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771376.5978496,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771377.1644511,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771377.1644585,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 83,
+            "mem_util_pct": 63,
+            "power_w": 95.881,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771377.1826322,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.40625,
+        "vms_mib": 66.71484375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38961015,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1440.97265625,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.40625,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1393.0078125,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.55859375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771377.2068572,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771376.601239,
+      "response_received_unix": 1794771377.1643398,
+      "first_byte_unix": 1794771377.1642058,
+      "total_wall_ms": 563.1008148193359,
+      "queue_wait_ms": 562.9668235778809,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:36:17 GMT",
+        "Content-Length": "943",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771377.2100368,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771376.601115
+    }
+  },
+  "wall_clock_unix": 1794771377.2100368
+}

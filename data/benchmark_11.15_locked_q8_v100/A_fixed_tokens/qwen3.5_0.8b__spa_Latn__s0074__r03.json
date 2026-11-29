@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3.5:0.8b",
+  "language": "spa_Latn",
+  "sample_id": "s0074",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Continúe la siguiente oración en español, en un párrafo corto:\n\nUn observador describió a Bishkek como si se hundiera en un estado de «anarquía» mientras grupos de personas vagaban por las calles y saqueaban las tiendas de venta de bienes de consumo.\n\n/no_think",
+    "source_text": "Un observador describió a Bishkek como si se hundiera en un estado de «anarquía» mientras grupos de personas vagaban por las calles y saqueaban las tiendas de venta de bienes de consumo."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "Continuando la oración original, aquí tienes una versión corregida y mejorada para que sea más fluida y natural en español:\n\n\"Un observador describió a Bishkek como si se hundiera en un estado de 'anarquía', mientras grupos de personas vagaban por las calles y saqueaban las tiendas de venta de bienes de consumo.\"\n\n*Nota:* He realizado una pequeña corrección ortográfica (\"saqueaban\" → \"sacaban\") para que la frase sea gramaticalmente correcta, manteniendo el sentido original.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 863503100,
+    "load_duration": 4490400,
+    "prompt_eval_duration": 27181000,
+    "eval_duration": 827445000,
+    "eval_count": 115,
+    "prompt_eval_count": 91,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T14:04:45.1042771Z",
+    "message": {
+      "role": "assistant",
+      "content": "Continuando la oración original, aquí tienes una versión corregida y mejorada para que sea más fluida y natural en español:\n\n\"Un observador describió a Bishkek como si se hundiera en un estado de 'anarquía', mientras grupos de personas vagaban por las calles y saqueaban las tiendas de venta de bienes de consumo.\"\n\n*Nota:* He realizado una pequeña corrección ortográfica (\"saqueaban\" → \"sacaban\") para que la frase sea gramaticalmente correcta, manteniendo el sentido original."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 863503100,
+    "load_duration": 4490400,
+    "prompt_eval_count": 91,
+    "prompt_eval_cached_count": 87,
+    "prompt_eval_duration": 27181000,
+    "eval_count": 115,
+    "eval_duration": 827445000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794751484.1725636,
+      "nvidia_smi": {
+        "timestamp_unix": 1794751484.1725717,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 13,
+            "mem_util_pct": 5,
+            "power_w": 54.428,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794751484.212575,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.703125,
+        "vms_mib": 65.97265625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 22686112,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9009.61328125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.703125,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8962.38671875,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794751484.2369733,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794751485.1055133,
+      "nvidia_smi": {
+        "timestamp_unix": 1794751485.105521,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 18,
+            "power_w": 69.09,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794751485.119181,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.7109375,
+        "vms_mib": 65.97265625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 22686793,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9009.62109375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.7109375,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8962.38671875,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794751485.1439133,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794751484.2400768,
+      "response_received_unix": 1794751485.1053946,
+      "first_byte_unix": 1794751485.1052535,
+      "total_wall_ms": 865.3178215026855,
+      "queue_wait_ms": 865.1766777038574,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 14:04:45 GMT",
+        "Content-Length": "824",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794751485.1467595,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794751484.2399526
+    }
+  },
+  "wall_clock_unix": 1794751485.1467595
+}

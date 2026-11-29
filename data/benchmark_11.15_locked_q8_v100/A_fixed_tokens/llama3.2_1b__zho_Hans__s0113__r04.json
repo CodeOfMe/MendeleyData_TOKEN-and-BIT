@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0113",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请用中文继续下面这句话，写成一段简短的文字：\n\n遗憾的是，随着新的书写方式的出现，铅笔的地位越来越低，使用也越来越少。\n\n/no_think",
+    "source_text": "遗憾的是，随着新的书写方式的出现，铅笔的地位越来越低，使用也越来越少。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "在近年来的书写技术的发展中，铅笔的作用也开始受到影响。随着电子书、计算机和其他数字化工具的出现，铅笔的使用也减少了。虽然铅笔仍然是许多人喜爱的书写工具，但在一些情况下，它们的使用变得越来越不必要。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 252455400,
+    "load_duration": 4781800,
+    "prompt_eval_duration": 3672000,
+    "eval_duration": 239966000,
+    "eval_count": 78,
+    "prompt_eval_count": 83,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:33:19.6015416Z",
+    "message": {
+      "role": "assistant",
+      "content": "在近年来的书写技术的发展中，铅笔的作用也开始受到影响。随着电子书、计算机和其他数字化工具的出现，铅笔的使用也减少了。虽然铅笔仍然是许多人喜爱的书写工具，但在一些情况下，它们的使用变得越来越不必要。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 252455400,
+    "load_duration": 4781800,
+    "prompt_eval_count": 83,
+    "prompt_eval_cached_count": 82,
+    "prompt_eval_duration": 3672000,
+    "eval_count": 78,
+    "eval_duration": 239966000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794767599.2803488,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767599.2803571,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 31,
+            "mem_util_pct": 23,
+            "power_w": 59.56,
+            "temp_c": 52,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767599.2920454,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.01953125,
+        "vms_mib": 67.171875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34204456,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1579.28515625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.01953125,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1530.74609375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767599.3158574,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794767599.6025703,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767599.6025784,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 46,
+            "mem_util_pct": 35,
+            "power_w": 108.015,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767599.6172502,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.01953125,
+        "vms_mib": 67.171875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34204920,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1579.28515625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.01953125,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1530.74609375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767599.6414979,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794767599.319091,
+      "response_received_unix": 1794767599.6024597,
+      "first_byte_unix": 1794767599.6023269,
+      "total_wall_ms": 283.3685874938965,
+      "queue_wait_ms": 283.2357883453369,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:33:19 GMT",
+        "Content-Length": "615",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794767599.6446111,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794767599.3189738
+    }
+  },
+  "wall_clock_unix": 1794767599.6446111
+}

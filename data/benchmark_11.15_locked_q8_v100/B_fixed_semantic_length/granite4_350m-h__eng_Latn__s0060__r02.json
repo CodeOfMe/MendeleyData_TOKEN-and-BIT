@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "granite4:350m-h",
+  "language": "eng_Latn",
+  "sample_id": "s0060",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Please write exactly about 256 characters of text in English on the topic implied by the following sentence. Do not add greetings, do not add explanations, just the paragraph itself:\n\nThere's a tradition to pass the Easter night awake at some exposed point to see the sunrise.\n\n/no_think",
+    "source_text": "There's a tradition to pass the Easter night awake at some exposed point to see the sunrise."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "There's a tradition to pass the Easter night awake at some exposed point to see the sunrise.",
+  "ollama": {
+    "model": "granite4:350m-h",
+    "total_duration": 96848900,
+    "load_duration": 5053700,
+    "prompt_eval_duration": 23386000,
+    "eval_duration": 64483000,
+    "eval_count": 20,
+    "prompt_eval_count": 76,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "granite4:350m-h",
+    "created_at": "2026-11-15T09:41:07.3523316Z",
+    "message": {
+      "role": "assistant",
+      "content": "There's a tradition to pass the Easter night awake at some exposed point to see the sunrise."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 96848900,
+    "load_duration": 5053700,
+    "prompt_eval_count": 76,
+    "prompt_eval_cached_count": 72,
+    "prompt_eval_duration": 23386000,
+    "eval_count": 20,
+    "eval_duration": 64483000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794735667.2052038,
+      "nvidia_smi": {
+        "timestamp_unix": 1794735667.2052112,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 949.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 34,
+            "mem_util_pct": 7,
+            "power_w": 54.465,
+            "temp_c": 44,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794735667.2255874,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 37.74609375,
+        "vms_mib": 64.60546875,
+        "num_threads": 29,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3603455,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2284.99609375,
+        "tree_threads": 73,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 37.74609375,
+            "status": "running"
+          },
+          {
+            "pid": 17460,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 56331 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2239.80859375,
+            "status": "running"
+          },
+          {
+            "pid": 18884,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.44140625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794735667.2514155,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794735667.3533669,
+      "nvidia_smi": {
+        "timestamp_unix": 1794735667.3533747,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 949.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 20,
+            "mem_util_pct": 4,
+            "power_w": 59.64,
+            "temp_c": 44,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794735667.3794212,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 37.74609375,
+        "vms_mib": 64.60546875,
+        "num_threads": 29,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3603677,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2284.99609375,
+        "tree_threads": 73,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 37.74609375,
+            "status": "running"
+          },
+          {
+            "pid": 17460,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 56331 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2239.80859375,
+            "status": "running"
+          },
+          {
+            "pid": 18884,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.44140625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794735667.4042308,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794735667.254784,
+      "response_received_unix": 1794735667.3532631,
+      "first_byte_unix": 1794735667.3531275,
+      "total_wall_ms": 98.47903251647949,
+      "queue_wait_ms": 98.3433723449707,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 09:41:07 GMT",
+        "Content-Length": "416",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794735667.4075835,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794735667.2546568
+    }
+  },
+  "wall_clock_unix": 1794735667.4075835
+}

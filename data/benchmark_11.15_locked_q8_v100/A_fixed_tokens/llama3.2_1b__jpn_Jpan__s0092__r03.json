@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0092",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\nノースショアビーチ（ノースハーバー地区）は太平洋に面しており、北はロングベイから南はデボンポートまで続いています。\n\n/no_think",
+    "source_text": "ノースショアビーチ（ノースハーバー地区）は太平洋に面しており、北はロングベイから南はデボンポートまで続いています。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "ノースショアビーチは、太平洋に面するビーチです。北はロングベイから南はデボンポートまで続いています。ビーチの中心はロングベイです。ロングベイは、ロングベイ・リバー・トンネルと呼ばれるトンネルが通っています。トンネルは、ロングベイとデボンポートの間にあります。トンネルは、ロングベイの海岸を通って、デボンポートとロングベイの海岸を結びます。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 427435900,
+    "load_duration": 4603600,
+    "prompt_eval_duration": 3681000,
+    "eval_duration": 408753000,
+    "eval_count": 132,
+    "prompt_eval_count": 92,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:44:41.2922099Z",
+    "message": {
+      "role": "assistant",
+      "content": "ノースショアビーチは、太平洋に面するビーチです。北はロングベイから南はデボンポートまで続いています。ビーチの中心はロングベイです。ロングベイは、ロングベイ・リバー・トンネルと呼ばれるトンネルが通っています。トンネルは、ロングベイとデボンポートの間にあります。トンネルは、ロングベイの海岸を通って、デボンポートとロングベイの海岸を結びます。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 427435900,
+    "load_duration": 4603600,
+    "prompt_eval_count": 92,
+    "prompt_eval_cached_count": 91,
+    "prompt_eval_duration": 3681000,
+    "eval_count": 132,
+    "eval_duration": 408753000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794768280.7874415,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768280.78745,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 42,
+            "mem_util_pct": 32,
+            "power_w": 60.826,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768280.8040664,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.5,
+        "vms_mib": 66.6328125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35125938,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4010.62890625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.5,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3962.609375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768280.8293886,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794768281.2932155,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768281.293223,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 112.426,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768281.3068516,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.3828125,
+        "vms_mib": 66.515625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35126828,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4010.51171875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.3828125,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3962.609375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768281.3317385,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794768280.832729,
+      "response_received_unix": 1794768281.293102,
+      "first_byte_unix": 1794768281.2929702,
+      "total_wall_ms": 460.3729248046875,
+      "queue_wait_ms": 460.24107933044434,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:44:41 GMT",
+        "Content-Length": "829",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794768281.3352127,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794768280.8326073
+    }
+  },
+  "wall_clock_unix": 1794768281.3352127
+}

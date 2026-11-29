@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3.5:0.8b",
+  "language": "spa_Latn",
+  "sample_id": "s0104",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Continúe la siguiente oración en español, en un párrafo corto:\n\nActualmente, casi todas las computadoras funcionan en base a la manipulación de datos codificados bajo el sistema binario.\n\n/no_think",
+    "source_text": "Actualmente, casi todas las computadoras funcionan en base a la manipulación de datos codificados bajo el sistema binario."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "Continuando la frase original, se puede añadir una idea más compleja o un cambio de perspectiva para darle más profundidad:\n\n\"Actualmente, casi todas las computadoras funcionan en base a la manipulación de datos codificados bajo el sistema binario. Sin embargo, esta aproximación tradicional ha sido desplazada por arquitecturas modernas que utilizan algoritmos de aprendizaje automático y redes neuronales para procesar información compleja.\"",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 668273500,
+    "load_duration": 4689300,
+    "prompt_eval_duration": 21986000,
+    "eval_duration": 627622000,
+    "eval_count": 87,
+    "prompt_eval_count": 71,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T14:06:10.3158873Z",
+    "message": {
+      "role": "assistant",
+      "content": "Continuando la frase original, se puede añadir una idea más compleja o un cambio de perspectiva para darle más profundidad:\n\n\"Actualmente, casi todas las computadoras funcionan en base a la manipulación de datos codificados bajo el sistema binario. Sin embargo, esta aproximación tradicional ha sido desplazada por arquitecturas modernas que utilizan algoritmos de aprendizaje automático y redes neuronales para procesar información compleja.\""
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 668273500,
+    "load_duration": 4689300,
+    "prompt_eval_count": 71,
+    "prompt_eval_cached_count": 67,
+    "prompt_eval_duration": 21986000,
+    "eval_count": 87,
+    "eval_duration": 627622000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794751569.5948212,
+      "nvidia_smi": {
+        "timestamp_unix": 1794751569.594829,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 20,
+            "mem_util_pct": 8,
+            "power_w": 54.428,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794751569.619669,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.44921875,
+        "vms_mib": 66.72265625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 22747489,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9014.91015625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.44921875,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8966.9375,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794751569.644052,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794751570.3172748,
+      "nvidia_smi": {
+        "timestamp_unix": 1794751570.317283,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 18,
+            "power_w": 62.377,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794751570.3374126,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.5078125,
+        "vms_mib": 66.77734375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 22748140,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9015.265625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.5078125,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8967.234375,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794751570.3619275,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794751569.6471846,
+      "response_received_unix": 1794751570.317166,
+      "first_byte_unix": 1794751570.3170216,
+      "total_wall_ms": 669.9814796447754,
+      "queue_wait_ms": 669.8369979858398,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 14:06:10 GMT",
+        "Content-Length": "777",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794751570.364936,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794751569.6470659
+    }
+  },
+  "wall_clock_unix": 1794751570.364936
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3:0.6b-q8",
+  "language": "eng_Latn",
+  "sample_id": "s0050",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Please write exactly about 256 characters of text in English on the topic implied by the following sentence. Do not add greetings, do not add explanations, just the paragraph itself:\n\nHe has been unable to take the drugs needed to overcome his pain as they are banned from the Games.\n\n/no_think",
+    "source_text": "He has been unable to take the drugs needed to overcome his pain as they are banned from the Games."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "He has been unable to take the drugs needed to overcome his pain as they are banned from the Games.",
+  "ollama": {
+    "model": "qwen3:0.6b-q8",
+    "total_duration": 83910400,
+    "load_duration": 4720200,
+    "prompt_eval_duration": 3799000,
+    "eval_duration": 67587000,
+    "eval_count": 22,
+    "prompt_eval_count": 84,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3:0.6b-q8",
+    "created_at": "2026-11-15T12:41:06.9828161Z",
+    "message": {
+      "role": "assistant",
+      "content": "He has been unable to take the drugs needed to overcome his pain as they are banned from the Games."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 83910400,
+    "load_duration": 4720200,
+    "prompt_eval_count": 84,
+    "prompt_eval_cached_count": 83,
+    "prompt_eval_duration": 3799000,
+    "eval_count": 22,
+    "eval_duration": 67587000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794746466.8369124,
+      "nvidia_smi": {
+        "timestamp_unix": 1794746466.836922,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1617.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 10,
+            "mem_util_pct": 4,
+            "power_w": 55.823,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794746466.8553836,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.515625,
+        "vms_mib": 65.984375,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 18152917,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1118.1171875,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.515625,
+            "status": "running"
+          },
+          {
+            "pid": 3824,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 51212 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1071.15625,
+            "status": "running"
+          },
+          {
+            "pid": 13028,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4453125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794746466.8797214,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794746466.9837058,
+      "nvidia_smi": {
+        "timestamp_unix": 1794746466.9837134,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1617.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 24,
+            "mem_util_pct": 9,
+            "power_w": 99.116,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794746466.9946702,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.515625,
+        "vms_mib": 65.984375,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 18153137,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1118.1171875,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.515625,
+            "status": "running"
+          },
+          {
+            "pid": 3824,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 51212 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1071.15625,
+            "status": "running"
+          },
+          {
+            "pid": 13028,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4453125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794746467.0188584,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794746466.8829186,
+      "response_received_unix": 1794746466.983607,
+      "first_byte_unix": 1794746466.9834836,
+      "total_wall_ms": 100.68845748901367,
+      "queue_wait_ms": 100.56495666503906,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 12:41:06 GMT",
+        "Content-Length": "420",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794746467.0219927,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794746466.882797
+    }
+  },
+  "wall_clock_unix": 1794746467.0219927
+}

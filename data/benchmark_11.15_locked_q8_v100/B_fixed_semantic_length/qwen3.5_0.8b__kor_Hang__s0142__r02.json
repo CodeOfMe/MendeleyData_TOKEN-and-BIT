@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "kor_Hang",
+  "sample_id": "s0142",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n코차모 밸리(Cochamó Valley) - 남아메리카의 요세미티 계곡으로 알려진 칠레 최고의 등반지이며 큰 화강암 벽과 바위산이 다양하게 존재합니다.\n\n/no_think",
+    "source_text": "코차모 밸리(Cochamó Valley) - 남아메리카의 요세미티 계곡으로 알려진 칠레 최고의 등반지이며 큰 화강암 벽과 바위산이 다양하게 존재합니다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "코차모 밸리는 남아메리카의 요세미티 계곡에서 명실상히 칭하는 칠레의 가장 높은 산맥이자, 세계적으로 인정받는 최고의 등반지입니다. 이 지형은 거대한 화강암 벽과 다양한 종류의 바위산이 교차하며 형성된 독특한 지형을 특징으로 합니다. 이곳을 방문할 때, 자연의 경관과 고도에서 느껴지는 심오함은 모든 도전자들에게 깊은 영감을 줍니다. 코차모 밸리는 단순히 산맥을 넘어, 인간의 정신적 성장을 위한 완벽한 여정이자, 세계적으로 인정받는 최고의 등반지입니다.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1019623000,
+    "load_duration": 4148500,
+    "prompt_eval_duration": 26699000,
+    "eval_duration": 983906000,
+    "eval_count": 133,
+    "prompt_eval_count": 113,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:29:05.8324573Z",
+    "message": {
+      "role": "assistant",
+      "content": "코차모 밸리는 남아메리카의 요세미티 계곡에서 명실상히 칭하는 칠레의 가장 높은 산맥이자, 세계적으로 인정받는 최고의 등반지입니다. 이 지형은 거대한 화강암 벽과 다양한 종류의 바위산이 교차하며 형성된 독특한 지형을 특징으로 합니다. 이곳을 방문할 때, 자연의 경관과 고도에서 느껴지는 심오함은 모든 도전자들에게 깊은 영감을 줍니다. 코차모 밸리는 단순히 산맥을 넘어, 인간의 정신적 성장을 위한 완벽한 여정이자, 세계적으로 인정받는 최고의 등반지입니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1019623000,
+    "load_duration": 4148500,
+    "prompt_eval_count": 113,
+    "prompt_eval_cached_count": 109,
+    "prompt_eval_duration": 26699000,
+    "eval_count": 133,
+    "eval_duration": 983906000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794763744.7496774,
+      "nvidia_smi": {
+        "timestamp_unix": 1794763744.7496865,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 43,
+            "mem_util_pct": 17,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794763744.7623522,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.45703125,
+        "vms_mib": 66.609375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31128844,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9020.4609375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.45703125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8972.48828125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794763744.7875402,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794763745.834112,
+      "nvidia_smi": {
+        "timestamp_unix": 1794763745.834127,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 18,
+            "power_w": 64.801,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794763745.8528373,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.45703125,
+        "vms_mib": 66.609375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31129580,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9020.4609375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.45703125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8972.48828125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794763745.877164,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794763744.790805,
+      "response_received_unix": 1794763745.8339512,
+      "first_byte_unix": 1794763745.8337736,
+      "total_wall_ms": 1043.1461334228516,
+      "queue_wait_ms": 1042.968511581421,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:29:05 GMT",
+        "Content-Length": "958",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794763745.8804712,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794763744.7906814
+    }
+  },
+  "wall_clock_unix": 1794763745.8804712
+}

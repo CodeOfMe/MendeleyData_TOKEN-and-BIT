@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "fra_Latn",
+  "sample_id": "s0153",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Veuillez écrire environ 256 caractères de texte en français sur le sujet suggéré par la phrase suivante. Pas de salutations ni d'explications, juste le paragraphe :\n\nS'ils avaient envoyé des marchandises par fret aérien, sur certains itinéraires, il aurait fallu des jours pour passer le déchargement et la douane.\n\n/no_think",
+    "source_text": "S'ils avaient envoyé des marchandises par fret aérien, sur certains itinéraires, il aurait fallu des jours pour passer le déchargement et la douane."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Les avions transportaient des marchandises de toutes sortes, des biens de consommation aux articles de première nécessité, et les dégâts pouvaient être graves. Les pilotes devaient prendre des mesures pour minimiser les risques, mais les conditions météorologiques étaient souvent difficiles et les avions étaient exposés à des vents forts et des tempêtes. Les pilotes devaient également être vigilants pour éviter les accidents, car les avions étaient des véhicules complexes et les pilotes devaient être très attentifs à leur environnement.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 425217100,
+    "load_duration": 4648200,
+    "prompt_eval_duration": 10375000,
+    "eval_duration": 399303000,
+    "eval_count": 129,
+    "prompt_eval_count": 117,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T08:57:14.5688012Z",
+    "message": {
+      "role": "assistant",
+      "content": "Les avions transportaient des marchandises de toutes sortes, des biens de consommation aux articles de première nécessité, et les dégâts pouvaient être graves. Les pilotes devaient prendre des mesures pour minimiser les risques, mais les conditions météorologiques étaient souvent difficiles et les avions étaient exposés à des vents forts et des tempêtes. Les pilotes devaient également être vigilants pour éviter les accidents, car les avions étaient des véhicules complexes et les pilotes devaient être très attentifs à leur environnement."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 425217100,
+    "load_duration": 4648200,
+    "prompt_eval_count": 117,
+    "prompt_eval_cached_count": 68,
+    "prompt_eval_duration": 10375000,
+    "eval_count": 129,
+    "eval_duration": 399303000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794819434.0779827,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819434.0779917,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 0,
+            "mem_util_pct": 0,
+            "power_w": 61.859,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819434.1019874,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.16796875,
+        "vms_mib": 65.703125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3716582,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3836.5703125,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.16796875,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3790.23828125,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819434.1223533,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794819434.5698755,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819434.5698829,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 123.763,
+            "temp_c": 59,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819434.582451,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.93359375,
+        "vms_mib": 65.453125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3717441,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3836.3359375,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.93359375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3790.23828125,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819434.6032958,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794819434.1247425,
+      "response_received_unix": 1794819434.5697656,
+      "first_byte_unix": 1794819434.5696337,
+      "total_wall_ms": 445.0230598449707,
+      "queue_wait_ms": 444.89121437072754,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 08:57:14 GMT",
+        "Content-Length": "887",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794819434.6046233,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794819434.1246223
+    }
+  },
+  "wall_clock_unix": 1794819434.6046233
+}

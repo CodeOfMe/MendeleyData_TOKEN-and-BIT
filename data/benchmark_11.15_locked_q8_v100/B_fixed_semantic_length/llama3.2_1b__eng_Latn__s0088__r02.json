@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "eng_Latn",
+  "sample_id": "s0088",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Please write exactly about 256 characters of text in English on the topic implied by the following sentence. Do not add greetings, do not add explanations, just the paragraph itself:\n\nSometimes special pyramid shaped towers, called ziggurats, were built to be a part of the temples.\n\n/no_think",
+    "source_text": "Sometimes special pyramid shaped towers, called ziggurats, were built to be a part of the temples."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "The ziggurats were typically built on a stepped platform, with each step representing a year of the solar calendar. They were often surrounded by a wall and featured intricate stone carvings and sculptures. The purpose of the ziggurats was to honor the gods and provide a connection to the divine.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 203614400,
+    "load_duration": 4741500,
+    "prompt_eval_duration": 3660000,
+    "eval_duration": 191797000,
+    "eval_count": 63,
+    "prompt_eval_count": 91,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:33:05.6490999Z",
+    "message": {
+      "role": "assistant",
+      "content": "The ziggurats were typically built on a stepped platform, with each step representing a year of the solar calendar. They were often surrounded by a wall and featured intricate stone carvings and sculptures. The purpose of the ziggurats was to honor the gods and provide a connection to the divine."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 203614400,
+    "load_duration": 4741500,
+    "prompt_eval_count": 91,
+    "prompt_eval_cached_count": 90,
+    "prompt_eval_duration": 3660000,
+    "eval_count": 63,
+    "eval_duration": 191797000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771185.4024975,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771185.4025064,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 79,
+            "mem_util_pct": 59,
+            "power_w": 59.084,
+            "temp_c": 52,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771185.4170735,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.96875,
+        "vms_mib": 67.36328125,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38739315,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1064.28125,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.96875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1015.8671875,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4453125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771185.44107,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771185.6500363,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771185.650044,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 105.656,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771185.6654034,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.97265625,
+        "vms_mib": 67.36328125,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38739722,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1064.28515625,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.97265625,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1015.8671875,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4453125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771185.6898236,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771185.4448302,
+      "response_received_unix": 1794771185.6499252,
+      "first_byte_unix": 1794771185.6497939,
+      "total_wall_ms": 205.0950527191162,
+      "queue_wait_ms": 204.96368408203125,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:33:05 GMT",
+        "Content-Length": "618",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771185.693376,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771185.4447112
+    }
+  },
+  "wall_clock_unix": 1794771185.693376
+}

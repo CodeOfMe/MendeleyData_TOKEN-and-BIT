@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0034",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\n.科学者によると、この動物の羽毛は外側が栗色で内側が暖色系の色でした。\n\n/no_think",
+    "source_text": ".科学者によると、この動物の羽毛は外側が栗色で内側が暖色系の色でした。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "科学者によると、この動物の羽毛は外側が栗色で内側が暖色系の色だった。まるで自然の調和を象徴するかのように、生命の微細な変化が視覚に刻まれている。栗色は古くから日本の伝統的な装飾や染料として用いられ、暖色系は日光の当たり方や季節の移り変わりに反映される。羽毛の質感や光沢も、風の流れや温度変化を物語る重要な要素だった。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 341512000,
+    "load_duration": 4738800,
+    "prompt_eval_duration": 4511000,
+    "eval_duration": 321075000,
+    "eval_count": 124,
+    "prompt_eval_count": 93,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:14:44.7947685Z",
+    "message": {
+      "role": "assistant",
+      "content": "科学者によると、この動物の羽毛は外側が栗色で内側が暖色系の色だった。まるで自然の調和を象徴するかのように、生命の微細な変化が視覚に刻まれている。栗色は古くから日本の伝統的な装飾や染料として用いられ、暖色系は日光の当たり方や季節の移り変わりに反映される。羽毛の質感や光沢も、風の流れや温度変化を物語る重要な要素だった。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 341512000,
+    "load_duration": 4738800,
+    "prompt_eval_count": 93,
+    "prompt_eval_cached_count": 89,
+    "prompt_eval_duration": 4511000,
+    "eval_count": 124,
+    "eval_duration": 321075000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741284.3768926,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741284.3769007,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741284.4012446,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.3515625,
+        "vms_mib": 65.90234375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11315658,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1532.58984375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.3515625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1485.7265625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741284.4256485,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741284.7956448,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741284.7956526,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 75.557,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741284.8080263,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.41015625,
+        "vms_mib": 65.94921875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11316376,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1532.6484375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.41015625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1485.7265625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741284.832618,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741284.4291046,
+      "response_received_unix": 1794741284.7955346,
+      "first_byte_unix": 1794741284.7953925,
+      "total_wall_ms": 366.43004417419434,
+      "queue_wait_ms": 366.2879467010498,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:14:44 GMT",
+        "Content-Length": "812",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741284.835957,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741284.4289842
+    }
+  },
+  "wall_clock_unix": 1794741284.835957
+}

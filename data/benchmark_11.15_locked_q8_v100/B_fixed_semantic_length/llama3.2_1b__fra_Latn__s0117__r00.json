@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "fra_Latn",
+  "sample_id": "s0117",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Veuillez écrire environ 256 caractères de texte en français sur le sujet suggéré par la phrase suivante. Pas de salutations ni d'explications, juste le paragraphe :\n\nLe placement en famille d’accueil est censé fournir toutes les nécessités qui faisaient défaut dans le foyer d’où ils ont été auparavant retirés.\n\n/no_think",
+    "source_text": "Le placement en famille d’accueil est censé fournir toutes les nécessités qui faisaient défaut dans le foyer d’où ils ont été auparavant retirés."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Le placement en famille d'accueil est un système de réhabilitation qui vise à fournir aux personnes qui ont été retirées de leur foyer d'origine toutes les nécessités pour leur permettre de reprendre la vie indépendamment. Cela inclut l'accès à des logements, des services de santé, des emplois, des cours de langue et de culture, ainsi qu'à des soins sociaux. Le but est de leur permettre de reconstruire leur vie et de retrouver leur autonomie.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 380689200,
+    "load_duration": 4398900,
+    "prompt_eval_duration": 9577000,
+    "eval_duration": 353541000,
+    "eval_count": 114,
+    "prompt_eval_count": 116,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T08:55:31.8972596Z",
+    "message": {
+      "role": "assistant",
+      "content": "Le placement en famille d'accueil est un système de réhabilitation qui vise à fournir aux personnes qui ont été retirées de leur foyer d'origine toutes les nécessités pour leur permettre de reprendre la vie indépendamment. Cela inclut l'accès à des logements, des services de santé, des emplois, des cours de langue et de culture, ainsi qu'à des soins sociaux. Le but est de leur permettre de reconstruire leur vie et de retrouver leur autonomie."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 380689200,
+    "load_duration": 4398900,
+    "prompt_eval_count": 116,
+    "prompt_eval_cached_count": 69,
+    "prompt_eval_duration": 9577000,
+    "eval_count": 114,
+    "eval_duration": 353541000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794819331.4511173,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819331.451126,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 73,
+            "mem_util_pct": 55,
+            "power_w": 60.432,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819331.4748044,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.0078125,
+        "vms_mib": 65.546875,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3586130,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3543.20703125,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.0078125,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3497.03515625,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819331.4950519,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794819331.8982856,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819331.898293,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 83.297,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819331.9227436,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.01953125,
+        "vms_mib": 65.5625,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3586800,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3545.0,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.01953125,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3498.81640625,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819331.9431598,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794819331.4965262,
+      "response_received_unix": 1794819331.8981788,
+      "first_byte_unix": 1794819331.8980422,
+      "total_wall_ms": 401.65257453918457,
+      "queue_wait_ms": 401.5159606933594,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 08:55:31 GMT",
+        "Content-Length": "782",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794819331.94452,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794819331.4964063
+    }
+  },
+  "wall_clock_unix": 1794819331.94452
+}

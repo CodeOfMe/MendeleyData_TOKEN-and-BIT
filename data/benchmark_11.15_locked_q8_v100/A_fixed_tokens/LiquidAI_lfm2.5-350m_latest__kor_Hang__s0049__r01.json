@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "kor_Hang",
+  "sample_id": "s0049",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장을 한국어로 이어서 짧은 단락으로 작성해 주세요.\n\n\"카미유 생상(Camille Saint-Saens)이 프랑스 오페라에서 발표한 이야기는 \"\"마약과 일본에 대한 사랑이 지배한 삶을 산\"\" 한 예술가의 이야기입니다.\"\n\n/no_think",
+    "source_text": "\"카미유 생상(Camille Saint-Saens)이 프랑스 오페라에서 발표한 이야기는 \"\"마약과 일본에 대한 사랑이 지배한 삶을 산\"\" 한 예술가의 이야기입니다.\""
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "카미유 생상(Camille Saint-Saens)이 프랑스 오페라에서 발표한 이야기는 \"마약과 일본에 대한 사랑이 지배한 삶을 산\"이라는 작품을 통해 예술가의 삶과 감정의 깊이를 탐구합니다.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 196441700,
+    "load_duration": 5487800,
+    "prompt_eval_duration": 4645000,
+    "eval_duration": 179413000,
+    "eval_count": 68,
+    "prompt_eval_count": 100,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T10:37:01.2979521Z",
+    "message": {
+      "role": "assistant",
+      "content": "카미유 생상(Camille Saint-Saens)이 프랑스 오페라에서 발표한 이야기는 \"마약과 일본에 대한 사랑이 지배한 삶을 산\"이라는 작품을 통해 예술가의 삶과 감정의 깊이를 탐구합니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 196441700,
+    "load_duration": 5487800,
+    "prompt_eval_count": 100,
+    "prompt_eval_cached_count": 96,
+    "prompt_eval_duration": 4645000,
+    "eval_count": 68,
+    "eval_duration": 179413000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794739021.034373,
+      "nvidia_smi": {
+        "timestamp_unix": 1794739021.034381,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 991.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 39,
+            "mem_util_pct": 16,
+            "power_w": 54.906,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794739021.0565915,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.38671875,
+        "vms_mib": 64.95703125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 8140280,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1404.66015625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.38671875,
+            "status": "running"
+          },
+          {
+            "pid": 3500,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 55146 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1358.7578125,
+            "status": "running"
+          },
+          {
+            "pid": 17816,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794739021.0802522,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794739021.2988358,
+      "nvidia_smi": {
+        "timestamp_unix": 1794739021.298843,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 991.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 35,
+            "mem_util_pct": 14,
+            "power_w": 78.408,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794739021.3101678,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.4765625,
+        "vms_mib": 65.08984375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 8140889,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1404.75,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.4765625,
+            "status": "running"
+          },
+          {
+            "pid": 3500,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 55146 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1358.7578125,
+            "status": "running"
+          },
+          {
+            "pid": 17816,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794739021.3344243,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794739021.0834649,
+      "response_received_unix": 1794739021.298728,
+      "first_byte_unix": 1794739021.2985969,
+      "total_wall_ms": 215.26312828063965,
+      "queue_wait_ms": 215.1319980621338,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 10:37:01 GMT",
+        "Content-Length": "572",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794739021.3384795,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794739021.0833478
+    }
+  },
+  "wall_clock_unix": 1794739021.3384795
+}

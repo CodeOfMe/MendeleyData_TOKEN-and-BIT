@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "eng_Latn",
+  "sample_id": "s0108",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Please continue the following sentence in English, in one short paragraph:\n\nExamples include control, planning and scheduling, the ability to answer customer diagnoses and questions, as well as handwriting recognition, voice and face.\n\n/no_think",
+    "source_text": "Examples include control, planning and scheduling, the ability to answer customer diagnoses and questions, as well as handwriting recognition, voice and face."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Examples include control, planning, and scheduling, which enable efficient management of resources and processes; the ability to answer customer diagnoses and questions with accuracy; and handwriting recognition, voice recognition, and face recognition technologies that enhance accessibility and user interaction.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 141463800,
+    "load_duration": 4600700,
+    "prompt_eval_duration": 9552000,
+    "eval_duration": 120174000,
+    "eval_count": 48,
+    "prompt_eval_count": 66,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T10:24:49.3506611Z",
+    "message": {
+      "role": "assistant",
+      "content": "Examples include control, planning, and scheduling, which enable efficient management of resources and processes; the ability to answer customer diagnoses and questions with accuracy; and handwriting recognition, voice recognition, and face recognition technologies that enhance accessibility and user interaction."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 141463800,
+    "load_duration": 4600700,
+    "prompt_eval_count": 66,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 9552000,
+    "eval_count": 48,
+    "eval_duration": 120174000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794738289.1519704,
+      "nvidia_smi": {
+        "timestamp_unix": 1794738289.151978,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 991.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 37,
+            "mem_util_pct": 15,
+            "power_w": 54.428,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794738289.1647286,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.50390625,
+        "vms_mib": 66.171875,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 7170243,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 656.73046875,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.50390625,
+            "status": "running"
+          },
+          {
+            "pid": 3500,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 55146 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 609.7890625,
+            "status": "running"
+          },
+          {
+            "pid": 17816,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794738289.1881092,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794738289.3523726,
+      "nvidia_smi": {
+        "timestamp_unix": 1794738289.3523808,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 991.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 26,
+            "mem_util_pct": 10,
+            "power_w": 71.852,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794738289.3678975,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.53515625,
+        "vms_mib": 66.2109375,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 7170604,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 659.37890625,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.53515625,
+            "status": "running"
+          },
+          {
+            "pid": 3500,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 55146 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 612.40625,
+            "status": "running"
+          },
+          {
+            "pid": 17816,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794738289.3921533,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794738289.1911767,
+      "response_received_unix": 1794738289.352271,
+      "first_byte_unix": 1794738289.3521461,
+      "total_wall_ms": 161.09442710876465,
+      "queue_wait_ms": 160.96949577331543,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 10:24:49 GMT",
+        "Content-Length": "650",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794738289.3952374,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794738289.191062
+    }
+  },
+  "wall_clock_unix": 1794738289.3952374
+}

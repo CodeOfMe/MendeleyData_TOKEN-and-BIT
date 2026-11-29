@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3:0.6b-q8",
+  "language": "spa_Latn",
+  "sample_id": "s0003",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Continúe la siguiente oración en español, en un párrafo corto:\n\nSe especula que se presentará a las elecciones presidenciales en 2016.\n\n/no_think",
+    "source_text": "Se especula que se presentará a las elecciones presidenciales en 2016."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Se especula que se presentará a las elecciones presidenciales en 2016, con rumores sobre la candidatura de un líder que ha sido criticado por su política y su manera de abordar las crisis. Aunque no hay información confirmada, la especulación continúa en el debate público y en las redes sociales.",
+  "ollama": {
+    "model": "qwen3:0.6b-q8",
+    "total_duration": 281514200,
+    "load_duration": 4485500,
+    "prompt_eval_duration": 9354000,
+    "eval_duration": 240574000,
+    "eval_count": 75,
+    "prompt_eval_count": 67,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3:0.6b-q8",
+    "created_at": "2026-11-15T12:17:20.0195636Z",
+    "message": {
+      "role": "assistant",
+      "content": "Se especula que se presentará a las elecciones presidenciales en 2016, con rumores sobre la candidatura de un líder que ha sido criticado por su política y su manera de abordar las crisis. Aunque no hay información confirmada, la especulación continúa en el debate público y en las redes sociales."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 281514200,
+    "load_duration": 4485500,
+    "prompt_eval_count": 67,
+    "prompt_eval_cached_count": 34,
+    "prompt_eval_duration": 9354000,
+    "eval_count": 75,
+    "eval_duration": 240574000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794745039.6722488,
+      "nvidia_smi": {
+        "timestamp_unix": 1794745039.6722565,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 68,
+            "mem_util_pct": 25,
+            "power_w": 58.17,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794745039.6839058,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.42578125,
+        "vms_mib": 66.92578125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16483019,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8842.80859375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.42578125,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8794.87109375,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794745039.7079794,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794745040.0204487,
+      "nvidia_smi": {
+        "timestamp_unix": 1794745040.020456,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 80,
+            "mem_util_pct": 29,
+            "power_w": 79.412,
+            "temp_c": 50,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794745040.0407672,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.59375,
+        "vms_mib": 67.08984375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16483546,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8829.30078125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.59375,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8781.1953125,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794745040.0650165,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794745039.7112691,
+      "response_received_unix": 1794745040.0203414,
+      "first_byte_unix": 1794745040.0202076,
+      "total_wall_ms": 309.07225608825684,
+      "queue_wait_ms": 308.93850326538086,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 12:17:20 GMT",
+        "Content-Length": "627",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794745040.0680833,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794745039.711152
+    }
+  },
+  "wall_clock_unix": 1794745040.0680833
+}

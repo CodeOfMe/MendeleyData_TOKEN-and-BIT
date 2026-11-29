@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "kor_Hang",
+  "sample_id": "s0011",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n수면 방해는 정상적인 수면 기간 동안 의도적으로 잠을 깨운 다음 짧은 시간(10–60분)이 지난 후에 잠드는 과정입니다.\n\n/no_think",
+    "source_text": "수면 방해는 정상적인 수면 기간 동안 의도적으로 잠을 깨운 다음 짧은 시간(10–60분)이 지난 후에 잠드는 과정입니다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "수면의 질은 단순히 잠을 못 자는 것 이상의 중요한 요소로 작용합니다. 이는 우리 몸과 뇌가 깊은 휴식을 취하기 위해 필수적인 자연스러운 과정으로, 정상적인 수면 기간 동안 의도적으로 잠을 깨운 후 짧은 시간(10~60 분)이 지나면 자연스럽게 일어나는 현상입니다. 이 과정에서 우리는 일상생활에서 겪는 스트레스나 불안을 해소하고, 정신적 회복을 위한 중요한 시간이 됩니다. 따라서 수면을 방해하는 것은 단순히 잠을 못 자는 것 이상의 심각한 문제이며, 이를 예방하기 위해서는 충분한 휴식과 적절한 환경 조정이 필요합니다.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 969998800,
+    "load_duration": 4963600,
+    "prompt_eval_duration": 33950000,
+    "eval_duration": 925990000,
+    "eval_count": 129,
+    "prompt_eval_count": 103,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:11:48.1017505Z",
+    "message": {
+      "role": "assistant",
+      "content": "수면의 질은 단순히 잠을 못 자는 것 이상의 중요한 요소로 작용합니다. 이는 우리 몸과 뇌가 깊은 휴식을 취하기 위해 필수적인 자연스러운 과정으로, 정상적인 수면 기간 동안 의도적으로 잠을 깨운 후 짧은 시간(10~60 분)이 지나면 자연스럽게 일어나는 현상입니다. 이 과정에서 우리는 일상생활에서 겪는 스트레스나 불안을 해소하고, 정신적 회복을 위한 중요한 시간이 됩니다. 따라서 수면을 방해하는 것은 단순히 잠을 못 자는 것 이상의 심각한 문제이며, 이를 예방하기 위해서는 충분한 휴식과 적절한 환경 조정이 필요합니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 969998800,
+    "load_duration": 4963600,
+    "prompt_eval_count": 103,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 33950000,
+    "eval_count": 129,
+    "eval_duration": 925990000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794762707.0922081,
+      "nvidia_smi": {
+        "timestamp_unix": 1794762707.0922172,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1801.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 27,
+            "mem_util_pct": 11,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794762707.1031582,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.546875,
+        "vms_mib": 66.703125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 30432739,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8996.37890625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.546875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8948.31640625,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794762707.1274056,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794762708.1026964,
+      "nvidia_smi": {
+        "timestamp_unix": 1794762708.102706,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1801.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 18,
+            "power_w": 66.662,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794762708.1200597,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.546875,
+        "vms_mib": 66.703125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 30433677,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8996.37890625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.546875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8948.31640625,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794762708.1446679,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794762707.1306295,
+      "response_received_unix": 1794762708.102582,
+      "first_byte_unix": 1794762708.1024442,
+      "total_wall_ms": 971.9524383544922,
+      "queue_wait_ms": 971.8146324157715,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:11:48 GMT",
+        "Content-Length": "1030",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794762708.1476862,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794762707.1305082
+    }
+  },
+  "wall_clock_unix": 1794762708.1476862
+}

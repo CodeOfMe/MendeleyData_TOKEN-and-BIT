@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3.5:0.8b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0173",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n子育てが親子どちらにとっても得にならないと判断する夫婦もいるでしょう。\n\n/no_think",
+    "source_text": "子育てが親子どちらにとっても得にならないと判断する夫婦もいるでしょう。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "子育てが親子どちらにとっても得にならないと判断する夫婦もいるでしょう。しかし、その「得」の定義は、誰にも与えられない価値観や、家族の絆を損なうことへの畏怖などによって大きく揺らぎます。例えば、「子供が独立した人として自立し、自分自身の人生に責任を負う」という視点は、親の存在意義を否定する危険性も伴います。一方、「子供は自分の未来を自分で決めるべき」という考え方は、親子関係において「誰が正しいか」を明確にするのに役立ちます。この二つの立場が衝突し、どちらが正しいのかという議論は、単なる意見の争いではなく、家族の将来や価値観の一致を問う重要な課題となっています。",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1268204400,
+    "load_duration": 4766300,
+    "prompt_eval_duration": 27155000,
+    "eval_duration": 1231510000,
+    "eval_count": 163,
+    "prompt_eval_count": 57,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T13:51:06.7732573Z",
+    "message": {
+      "role": "assistant",
+      "content": "子育てが親子どちらにとっても得にならないと判断する夫婦もいるでしょう。しかし、その「得」の定義は、誰にも与えられない価値観や、家族の絆を損なうことへの畏怖などによって大きく揺らぎます。例えば、「子供が独立した人として自立し、自分自身の人生に責任を負う」という視点は、親の存在意義を否定する危険性も伴います。一方、「子供は自分の未来を自分で決めるべき」という考え方は、親子関係において「誰が正しいか」を明確にするのに役立ちます。この二つの立場が衝突し、どちらが正しいのかという議論は、単なる意見の争いではなく、家族の将来や価値観の一致を問う重要な課題となっています。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1268204400,
+    "load_duration": 4766300,
+    "prompt_eval_count": 57,
+    "prompt_eval_cached_count": 53,
+    "prompt_eval_duration": 27155000,
+    "eval_count": 163,
+    "eval_duration": 1231510000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794750665.4514415,
+      "nvidia_smi": {
+        "timestamp_unix": 1794750665.4514494,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 19,
+            "mem_util_pct": 8,
+            "power_w": 54.428,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794750665.4624908,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.703125,
+        "vms_mib": 66.96484375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 22096852,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9022.9296875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.703125,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8974.703125,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794750665.4866111,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794750666.7741756,
+      "nvidia_smi": {
+        "timestamp_unix": 1794750666.7741838,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 41,
+            "mem_util_pct": 16,
+            "power_w": 58.209,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794750666.806418,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.734375,
+        "vms_mib": 66.99609375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 22097783,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9022.9609375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.734375,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8974.703125,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794750666.8306189,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794750665.4897668,
+      "response_received_unix": 1794750666.7740586,
+      "first_byte_unix": 1794750666.773918,
+      "total_wall_ms": 1284.2917442321777,
+      "queue_wait_ms": 1284.1510772705078,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 13:51:06 GMT",
+        "Content-Length": "1172",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794750666.8338907,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794750665.4896493
+    }
+  },
+  "wall_clock_unix": 1794750666.8338907
+}

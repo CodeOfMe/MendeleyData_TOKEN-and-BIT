@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "kor_Hang",
+  "sample_id": "s0015",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n허쉬와 체이스는 박테리아를 자신의 DNA에 심기 위해 파지, 혹은 바이러스를 사용했다.\n\n/no_think",
+    "source_text": "허쉬와 체이스는 박테리아를 자신의 DNA에 심기 위해 파지, 혹은 바이러스를 사용했다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "허쉬와 체이스는 박테리아를 자신의 DNA에 심기 위해 파지, 즉 바이러스를 사용했다. 이 과정은 박테리아가 유전 정보를 전달하는 방법으로, 체이스는 이 파지를 이용해 자신의 유전체를 복제하고 확산시켰다. 이러한 메커니즘은 항생물제에 대한 저항성 발달과 같은 문제를 야기하며, 미생물학 연구에서 중요한 주제로 자리 잡고 있다. 과학자들은 이 과정을 이해함으로써 새로운 항생제 개발이나 미생물 대사 경로 탐색 등의 방안을 모색하고 있다. 또한, 이러한 파지 기반 기술은 의료 분야에서 유전자 조작이나 치료법 개발에 활용될 가능성이 크다.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 533128500,
+    "load_duration": 4609200,
+    "prompt_eval_duration": 11759000,
+    "eval_duration": 502786000,
+    "eval_count": 192,
+    "prompt_eval_count": 110,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:23:28.7584299Z",
+    "message": {
+      "role": "assistant",
+      "content": "허쉬와 체이스는 박테리아를 자신의 DNA에 심기 위해 파지, 즉 바이러스를 사용했다. 이 과정은 박테리아가 유전 정보를 전달하는 방법으로, 체이스는 이 파지를 이용해 자신의 유전체를 복제하고 확산시켰다. 이러한 메커니즘은 항생물제에 대한 저항성 발달과 같은 문제를 야기하며, 미생물학 연구에서 중요한 주제로 자리 잡고 있다. 과학자들은 이 과정을 이해함으로써 새로운 항생제 개발이나 미생물 대사 경로 탐색 등의 방안을 모색하고 있다. 또한, 이러한 파지 기반 기술은 의료 분야에서 유전자 조작이나 치료법 개발에 활용될 가능성이 크다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 533128500,
+    "load_duration": 4609200,
+    "prompt_eval_count": 110,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 11759000,
+    "eval_count": 192,
+    "eval_duration": 502786000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741808.1674895,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741808.1674974,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 36,
+            "mem_util_pct": 15,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741808.1833975,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.7109375,
+        "vms_mib": 66.36328125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12152441,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2094.85546875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.7109375,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2047.6328125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741808.2065308,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741808.7593117,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741808.7593193,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 70.424,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741808.7756577,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.7109375,
+        "vms_mib": 66.36328125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12153495,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2094.85546875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.7109375,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2047.6328125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741808.7996037,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741808.2097857,
+      "response_received_unix": 1794741808.7591982,
+      "first_byte_unix": 1794741808.759067,
+      "total_wall_ms": 549.4124889373779,
+      "queue_wait_ms": 549.2813587188721,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:23:28 GMT",
+        "Content-Length": "1069",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741808.803743,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741808.2096658
+    }
+  },
+  "wall_clock_unix": 1794741808.803743
+}

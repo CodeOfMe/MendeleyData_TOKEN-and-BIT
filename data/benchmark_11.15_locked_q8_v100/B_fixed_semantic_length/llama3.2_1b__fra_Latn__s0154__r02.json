@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "fra_Latn",
+  "sample_id": "s0154",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Veuillez écrire environ 256 caractères de texte en français sur le sujet suggéré par la phrase suivante. Pas de salutations ni d'explications, juste le paragraphe :\n\nBien que la construction de pyramides en pierre se soit poursuivie jusqu'à la fin de l'Ancien Empire, les pyramides de Gizeh n'ont jamais été surpassées par leur taille et l'excellence technique de leur construction.\n\n/no_think",
+    "source_text": "Bien que la construction de pyramides en pierre se soit poursuivie jusqu'à la fin de l'Ancien Empire, les pyramides de Gizeh n'ont jamais été surpassées par leur taille et l'excellence technique de leur construction."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Les pyramides de Gizeh, construites au IIIe siècle avant Jésus-Christ, sont considérées comme l'une des plus grandes réalisations de l'Antiquité. Elles sont enterrées sous des couches de sable et de pierre calcaire, qui ont été recouvertes de manière uniforme pour former une structure solide. La pyramide de Khéops, la plus grande des trois, mesure 146 mètres de haut et a une base de 230 mètres de diamètre. Les pyramides de Gizeh ont été construites avec des techniques de construction innovantes, telles que la construction en pierre de blocs de granit et la mise en place de systèmes de soutien pour maintenir la structure.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 553314400,
+    "load_duration": 4456800,
+    "prompt_eval_duration": 4628000,
+    "eval_duration": 530828000,
+    "eval_count": 171,
+    "prompt_eval_count": 132,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T08:57:19.2903406Z",
+    "message": {
+      "role": "assistant",
+      "content": "Les pyramides de Gizeh, construites au IIIe siècle avant Jésus-Christ, sont considérées comme l'une des plus grandes réalisations de l'Antiquité. Elles sont enterrées sous des couches de sable et de pierre calcaire, qui ont été recouvertes de manière uniforme pour former une structure solide. La pyramide de Khéops, la plus grande des trois, mesure 146 mètres de haut et a une base de 230 mètres de diamètre. Les pyramides de Gizeh ont été construites avec des techniques de construction innovantes, telles que la construction en pierre de blocs de granit et la mise en place de systèmes de soutien pour maintenir la structure."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 553314400,
+    "load_duration": 4456800,
+    "prompt_eval_count": 132,
+    "prompt_eval_cached_count": 131,
+    "prompt_eval_duration": 4628000,
+    "eval_count": 171,
+    "eval_duration": 530828000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794819438.6962683,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819438.6962764,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 62,
+            "power_w": 62.293,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819438.7147174,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.95703125,
+        "vms_mib": 65.5078125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3722370,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3855.52734375,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.95703125,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3809.40625,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819438.7349365,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794819439.2913043,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819439.2913115,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 105.441,
+            "temp_c": 59,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819439.3085504,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.15234375,
+        "vms_mib": 65.7109375,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3723505,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3865.1796875,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.15234375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3818.86328125,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819439.3293042,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794819438.7363713,
+      "response_received_unix": 1794819439.2911994,
+      "first_byte_unix": 1794819439.2910707,
+      "total_wall_ms": 554.8281669616699,
+      "queue_wait_ms": 554.6994209289551,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 08:57:19 GMT",
+        "Content-Length": "969",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794819439.3306603,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794819438.736253
+    }
+  },
+  "wall_clock_unix": 1794819439.3306603
+}

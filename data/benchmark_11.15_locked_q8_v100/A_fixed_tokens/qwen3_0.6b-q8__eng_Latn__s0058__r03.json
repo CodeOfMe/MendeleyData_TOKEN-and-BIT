@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3:0.6b-q8",
+  "language": "eng_Latn",
+  "sample_id": "s0058",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Please continue the following sentence in English, in one short paragraph:\n\nFive minutes into the display a wind starts rolling in, about a minute later, the wind is reaching 70km/h... then the rain comes, but so hard and so large that it slaps your skin like a needle, then hail fell from the sky, people panicking and screaming and running over each other.\n\n/no_think",
+    "source_text": "Five minutes into the display a wind starts rolling in, about a minute later, the wind is reaching 70km/h... then the rain comes, but so hard and so large that it slaps your skin like a needle, then hail fell from the sky, people panicking and screaming and running over each other."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Five minutes into the display a wind starts rolling in, about a minute later, the wind is reaching 70km/h. Then the rain comes, but so hard and so large that it slaps your skin like a needle, then hail falls from the sky, people panicking and screaming and running over each other.",
+  "ollama": {
+    "model": "qwen3:0.6b-q8",
+    "total_duration": 224746000,
+    "load_duration": 4595200,
+    "prompt_eval_duration": 3832000,
+    "eval_duration": 208334000,
+    "eval_count": 66,
+    "prompt_eval_count": 104,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3:0.6b-q8",
+    "created_at": "2026-11-15T11:59:11.9344811Z",
+    "message": {
+      "role": "assistant",
+      "content": "Five minutes into the display a wind starts rolling in, about a minute later, the wind is reaching 70km/h. Then the rain comes, but so hard and so large that it slaps your skin like a needle, then hail falls from the sky, people panicking and screaming and running over each other."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 224746000,
+    "load_duration": 4595200,
+    "prompt_eval_count": 104,
+    "prompt_eval_cached_count": 103,
+    "prompt_eval_duration": 3832000,
+    "eval_count": 66,
+    "eval_duration": 208334000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794743951.648656,
+      "nvidia_smi": {
+        "timestamp_unix": 1794743951.6486642,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 30,
+            "power_w": 56.3,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794743951.6646674,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.51171875,
+        "vms_mib": 66.00390625,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 15232766,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1129.8125,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.51171875,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1082.86328125,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794743951.6888204,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794743951.93541,
+      "nvidia_smi": {
+        "timestamp_unix": 1794743951.9354181,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 30,
+            "power_w": 65.754,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794743951.9627714,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.58203125,
+        "vms_mib": 66.07421875,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 15233370,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1129.8828125,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.58203125,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1082.86328125,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.4375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794743951.9867043,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794743951.6921096,
+      "response_received_unix": 1794743951.9353135,
+      "first_byte_unix": 1794743951.935175,
+      "total_wall_ms": 243.20387840270996,
+      "queue_wait_ms": 243.06535720825195,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:59:11 GMT",
+        "Content-Length": "606",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794743951.9899347,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794743951.6919916
+    }
+  },
+  "wall_clock_unix": 1794743951.9899347
+}

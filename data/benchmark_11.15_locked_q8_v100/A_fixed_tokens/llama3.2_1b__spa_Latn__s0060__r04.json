@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "spa_Latn",
+  "sample_id": "s0060",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Continúe la siguiente oración en español, en un párrafo corto:\n\nEs tradición pasar la noche de Pascua en vela en algún sitio expuesto para contemplar la salida del sol.\n\n/no_think",
+    "source_text": "Es tradición pasar la noche de Pascua en vela en algún sitio expuesto para contemplar la salida del sol."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Es una tradición muy antigua y significativa en muchas culturas, especialmente en aquellos que celebran la Semana Santa, como en España, México, Argentina y otros países de América Latina. Al acostarse la noche de Pascua, muchas personas se sientan en un lugar alto, como una montaña o una colina, y encienden velas para simbolizar la luz de la esperanza y la vida, mientras que otros se quedan en la oscuridad para reflexionar sobre la muerte y la resurrección de Jesucristo. Esta práctica es una forma de conectar con la tradición y la espiritualidad, y de celebrar la resurrección de Cristo de una manera más personal y significativa.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 533339400,
+    "load_duration": 5942600,
+    "prompt_eval_duration": 3691000,
+    "eval_duration": 504123000,
+    "eval_count": 162,
+    "prompt_eval_count": 79,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:06:16.5549228Z",
+    "message": {
+      "role": "assistant",
+      "content": "Es una tradición muy antigua y significativa en muchas culturas, especialmente en aquellos que celebran la Semana Santa, como en España, México, Argentina y otros países de América Latina. Al acostarse la noche de Pascua, muchas personas se sientan en un lugar alto, como una montaña o una colina, y encienden velas para simbolizar la luz de la esperanza y la vida, mientras que otros se quedan en la oscuridad para reflexionar sobre la muerte y la resurrección de Jesucristo. Esta práctica es una forma de conectar con la tradición y la espiritualidad, y de celebrar la resurrección de Cristo de una manera más personal y significativa."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 533339400,
+    "load_duration": 5942600,
+    "prompt_eval_count": 79,
+    "prompt_eval_cached_count": 78,
+    "prompt_eval_duration": 3691000,
+    "eval_count": 162,
+    "eval_duration": 504123000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794769575.9795375,
+      "nvidia_smi": {
+        "timestamp_unix": 1794769575.9795465,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 76,
+            "mem_util_pct": 58,
+            "power_w": 58.607,
+            "temp_c": 53,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794769575.993599,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.79296875,
+        "vms_mib": 66.92578125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 36853102,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8000.44140625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.79296875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7952.12890625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794769576.0175977,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794769576.5562594,
+      "nvidia_smi": {
+        "timestamp_unix": 1794769576.556267,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 93.11,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794769576.576307,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.03515625,
+        "vms_mib": 67.19140625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 36854180,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8000.68359375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.03515625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7952.12890625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794769576.6008337,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794769576.020907,
+      "response_received_unix": 1794769576.5561507,
+      "first_byte_unix": 1794769576.55601,
+      "total_wall_ms": 535.2437496185303,
+      "queue_wait_ms": 535.1030826568604,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:06:16 GMT",
+        "Content-Length": "970",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794769576.6041028,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794769576.020787
+    }
+  },
+  "wall_clock_unix": 1794769576.6041028
+}

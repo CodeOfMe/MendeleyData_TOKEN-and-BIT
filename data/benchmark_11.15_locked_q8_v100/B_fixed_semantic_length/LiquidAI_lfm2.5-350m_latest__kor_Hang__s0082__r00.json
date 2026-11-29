@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "kor_Hang",
+  "sample_id": "s0082",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n로스비 수(Rossby number)가 작을수록 자기 역전 면에서 항성의 활동성 역시 작다.\n\n/no_think",
+    "source_text": "로스비 수(Rossby number)가 작을수록 자기 역전 면에서 항성의 활동성 역시 작다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "로스비 수(Rossby number)는 항성의 대류와 자기 재결합 과정에서 중요한 역할을 합니다. 이 지수는 항성의 내부 구조와 외부 표면의 상호작용을 결정하는 데 핵심적인 요소입니다. 로스비 수가 작을수록, 항성의 대류 패턴이 약화되어 자기장의 형성과 유지에 더 많은 시간이 소요됩니다. 이는 항성의 활동성, 예를 들어 태양풍이나 플레어 발생 빈도와 직접적으로 연관됩니다. 또한, 로스비 수가 높을수록 자기 재결합이 활발해져 항성의 구조적 안정성이 높아지는 경우도 있습니다. 이러한 메커니즘은 항성의 진화 단계와 에너지 방출 패턴을 이해하는 데 필수적입니다.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 583426100,
+    "load_duration": 5675900,
+    "prompt_eval_duration": 11570000,
+    "eval_duration": 547098000,
+    "eval_count": 207,
+    "prompt_eval_count": 106,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:27:35.8097367Z",
+    "message": {
+      "role": "assistant",
+      "content": "로스비 수(Rossby number)는 항성의 대류와 자기 재결합 과정에서 중요한 역할을 합니다. 이 지수는 항성의 내부 구조와 외부 표면의 상호작용을 결정하는 데 핵심적인 요소입니다. 로스비 수가 작을수록, 항성의 대류 패턴이 약화되어 자기장의 형성과 유지에 더 많은 시간이 소요됩니다. 이는 항성의 활동성, 예를 들어 태양풍이나 플레어 발생 빈도와 직접적으로 연관됩니다. 또한, 로스비 수가 높을수록 자기 재결합이 활발해져 항성의 구조적 안정성이 높아지는 경우도 있습니다. 이러한 메커니즘은 항성의 진화 단계와 에너지 방출 패턴을 이해하는 데 필수적입니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 583426100,
+    "load_duration": 5675900,
+    "prompt_eval_count": 106,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 11570000,
+    "eval_count": 207,
+    "eval_duration": 547098000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794742055.1655438,
+      "nvidia_smi": {
+        "timestamp_unix": 1794742055.1655514,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 21,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794742055.1817806,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.0390625,
+        "vms_mib": 65.57421875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12550822,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2354.77734375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.0390625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2308.2265625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794742055.2047358,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794742055.8106737,
+      "nvidia_smi": {
+        "timestamp_unix": 1794742055.8106816,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 21,
+            "power_w": 77.88,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794742055.8219998,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.31640625,
+        "vms_mib": 65.86328125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12552088,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2355.0546875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.31640625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2308.2265625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794742055.8462982,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794742055.2080445,
+      "response_received_unix": 1794742055.8105593,
+      "first_byte_unix": 1794742055.810418,
+      "total_wall_ms": 602.5147438049316,
+      "queue_wait_ms": 602.3733615875244,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:27:35 GMT",
+        "Content-Length": "1090",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794742055.8496249,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794742055.2079217
+    }
+  },
+  "wall_clock_unix": 1794742055.8496249
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0089",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n英国早在 16 世纪就修建了货车道。\n\n/no_think",
+    "source_text": "英国早在 16 世纪就修建了货车道。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "英国在 16 世纪初期开始修建货车道，随着经济的发展，货车道的数量也增加。这些货车道主要位于英格兰的北部，尤其是在伦敦和牛津的周围。这些货车道的设计和建造方式与当时的交通系统相似，都是以大型货物为主的。这些货车道的建造也使得英国成为世界上最大的货车运输中心之一。随着时间的推移，英国的货车道数量也会增加，成为全球最大的货车运输中心之一。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 434336800,
+    "load_duration": 4524400,
+    "prompt_eval_duration": 3668000,
+    "eval_duration": 417577000,
+    "eval_count": 135,
+    "prompt_eval_count": 87,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:43:06.7683981Z",
+    "message": {
+      "role": "assistant",
+      "content": "英国在 16 世纪初期开始修建货车道，随着经济的发展，货车道的数量也增加。这些货车道主要位于英格兰的北部，尤其是在伦敦和牛津的周围。这些货车道的设计和建造方式与当时的交通系统相似，都是以大型货物为主的。这些货车道的建造也使得英国成为世界上最大的货车运输中心之一。随着时间的推移，英国的货车道数量也会增加，成为全球最大的货车运输中心之一。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 434336800,
+    "load_duration": 4524400,
+    "prompt_eval_count": 87,
+    "prompt_eval_cached_count": 86,
+    "prompt_eval_duration": 3668000,
+    "eval_count": 135,
+    "eval_duration": 417577000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771786.2568612,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771786.2568698,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 55,
+            "mem_util_pct": 41,
+            "power_w": 60.432,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771786.2751136,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.9453125,
+        "vms_mib": 66.23046875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39519462,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2949.70703125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.9453125,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2902.23828125,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771786.2995489,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771786.7693765,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771786.7693841,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 62,
+            "power_w": 92.575,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771786.790101,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.046875,
+        "vms_mib": 66.33203125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39520420,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2949.80859375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.046875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2902.23828125,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771786.8141398,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771786.303044,
+      "response_received_unix": 1794771786.769264,
+      "first_byte_unix": 1794771786.7691243,
+      "total_wall_ms": 466.2199020385742,
+      "queue_wait_ms": 466.0801887512207,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:43:06 GMT",
+        "Content-Length": "818",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771786.8175669,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771786.3029265
+    }
+  },
+  "wall_clock_unix": 1794771786.8175669
+}

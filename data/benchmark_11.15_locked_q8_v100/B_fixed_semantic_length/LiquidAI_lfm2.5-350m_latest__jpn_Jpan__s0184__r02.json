@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0184",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\nこの理論によると、銀河の周りにある暗黒物質のほとんどは、一種のハローのように銀河を取り巻き、たくさんの小粒子でできていると言われています。\n\n/no_think",
+    "source_text": "この理論によると、銀河の周りにある暗黒物質のほとんどは、一種のハローのように銀河を取り巻き、たくさんの小粒子でできていると言われています。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "銀河の広がる暗黒物質は、宇宙の構造形成において中心的な役割を果たすと考えられています。理論によれば、銀河は巨大なハローの一部であり、その内部には数千万個もの微小な粒子が密集しています。これらの粒子は、重力によって引き寄せられながら銀河の形成と進化を支えてきました。特に、ダークマターと呼ばれる未知の物質がハローの中心に存在し、銀河の質量の大部分を占めていると推測されています。このようなハローの存在は、銀河の安定性や多様性を理解する上で不可欠な要素です。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 433903300,
+    "load_duration": 4579900,
+    "prompt_eval_duration": 4669000,
+    "eval_duration": 410594000,
+    "eval_count": 157,
+    "prompt_eval_count": 109,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:21:44.1587584Z",
+    "message": {
+      "role": "assistant",
+      "content": "銀河の広がる暗黒物質は、宇宙の構造形成において中心的な役割を果たすと考えられています。理論によれば、銀河は巨大なハローの一部であり、その内部には数千万個もの微小な粒子が密集しています。これらの粒子は、重力によって引き寄せられながら銀河の形成と進化を支えてきました。特に、ダークマターと呼ばれる未知の物質がハローの中心に存在し、銀河の質量の大部分を占めていると推測されています。このようなハローの存在は、銀河の安定性や多様性を理解する上で不可欠な要素です。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 433903300,
+    "load_duration": 4579900,
+    "prompt_eval_count": 109,
+    "prompt_eval_cached_count": 105,
+    "prompt_eval_duration": 4669000,
+    "eval_count": 157,
+    "eval_duration": 410594000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741703.6808443,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741703.6808527,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 22,
+            "mem_util_pct": 9,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741703.6976507,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.55078125,
+        "vms_mib": 66.12890625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11982404,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1984.03515625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.55078125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1936.97265625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741703.7210076,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741704.159565,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741704.1595724,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 65.234,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741704.1811595,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.55078125,
+        "vms_mib": 66.12890625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11983298,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1984.03515625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.55078125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1936.97265625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741704.2050312,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741703.7241323,
+      "response_received_unix": 1794741704.1594572,
+      "first_byte_unix": 1794741704.1593268,
+      "total_wall_ms": 435.32490730285645,
+      "queue_wait_ms": 435.1944923400879,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:21:44 GMT",
+        "Content-Length": "1021",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741704.2081997,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741703.7240148
+    }
+  },
+  "wall_clock_unix": 1794741704.2081997
+}

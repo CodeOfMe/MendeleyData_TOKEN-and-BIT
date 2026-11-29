@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "kor_Hang",
+  "sample_id": "s0162",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n병원은 다른 사람들의 감염 가능성을 막기 위해 환자를 다른 사람들로부터 분리시키는 것을 포함하여 감염 통제 규직을 준수했다.\n\n/no_think",
+    "source_text": "병원은 다른 사람들의 감염 가능성을 막기 위해 환자를 다른 사람들로부터 분리시키는 것을 포함하여 감염 통제 규직을 준수했다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "병원 내 환자 관리의 핵심은 감염 예방과 통제에 있습니다. 이는 환자의 건강을 보호하기 위한 필수적인 조치로, 병원 운영의 기본 원칙이 됩니다. 환자는 다른 사람들과 접촉하지 않도록 격리 조치를 취해야 합니다. 이러한 규정은 의료적 안전성을 확보하고 사회적 신뢰를 유지하는 데 중요한 역할을 합니다. 또한, 모든 환자들은 감염 위험을 최소화하여 건강한 삶을 살 수 있도록 보호받아야 합니다. 따라서 병원은 철저한 예방과 엄격한 관리가 필수적입니다.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 799284000,
+    "load_duration": 4389100,
+    "prompt_eval_duration": 22968000,
+    "eval_duration": 755525000,
+    "eval_count": 103,
+    "prompt_eval_count": 94,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:33:10.9459623Z",
+    "message": {
+      "role": "assistant",
+      "content": "병원 내 환자 관리의 핵심은 감염 예방과 통제에 있습니다. 이는 환자의 건강을 보호하기 위한 필수적인 조치로, 병원 운영의 기본 원칙이 됩니다. 환자는 다른 사람들과 접촉하지 않도록 격리 조치를 취해야 합니다. 이러한 규정은 의료적 안전성을 확보하고 사회적 신뢰를 유지하는 데 중요한 역할을 합니다. 또한, 모든 환자들은 감염 위험을 최소화하여 건강한 삶을 살 수 있도록 보호받아야 합니다. 따라서 병원은 철저한 예방과 엄격한 관리가 필수적입니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 799284000,
+    "load_duration": 4389100,
+    "prompt_eval_count": 94,
+    "prompt_eval_cached_count": 90,
+    "prompt_eval_duration": 22968000,
+    "eval_count": 103,
+    "eval_duration": 755525000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794763990.0918775,
+      "nvidia_smi": {
+        "timestamp_unix": 1794763990.0918858,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 17,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794763990.1177704,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.66015625,
+        "vms_mib": 66.8203125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31290018,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9019.0078125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.66015625,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8970.83203125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794763990.142224,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794763990.9472153,
+      "nvidia_smi": {
+        "timestamp_unix": 1794763990.947223,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 17,
+            "power_w": 68.091,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794763990.9616663,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.66015625,
+        "vms_mib": 66.8203125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31290631,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9016.5078125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.66015625,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8968.33203125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794763990.9863153,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794763990.1455424,
+      "response_received_unix": 1794763990.9470918,
+      "first_byte_unix": 1794763990.946957,
+      "total_wall_ms": 801.5494346618652,
+      "queue_wait_ms": 801.4147281646729,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:33:10 GMT",
+        "Content-Length": "936",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794763990.9894774,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794763990.1454194
+    }
+  },
+  "wall_clock_unix": 1794763990.9894774
+}

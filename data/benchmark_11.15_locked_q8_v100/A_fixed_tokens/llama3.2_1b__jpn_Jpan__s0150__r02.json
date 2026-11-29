@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0150",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\nメートル法の採用、絶対主義から共和主義への移行、愛国心、そして国は単独支配者ではなく国民のものであるという信念など、多くの社会的政治的影響がありました。\n\n/no_think",
+    "source_text": "メートル法の採用、絶対主義から共和主義への移行、愛国心、そして国は単独支配者ではなく国民のものであるという信念など、多くの社会的政治的影響がありました。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "メートル法の採用は、世界の国民が同じ量を同じ量で測ることができるようになりました。ただし、メートル法は、国が単独で測定することができるため、国民が同じ量を同じ量で測ることができなくなりました。\n\nこのようなメートル法の採用は、絶対主義から共和主義への移行につながりました。絶対主義は、国が単独で決定することができるという信念を重視したもので、共和主義は、国が多くの人々の意見を考慮することができるという信念を重視したものです。\n\n愛国心は、国が単独で決定することができるという信念を反映しています。愛国心は、国が国民の幸福を優先するという信念を反映しています。\n\n国は単独で支配者ではなく、国民の支配者であるという信念もあります。この信念は、国民が国を支配することができるという信念を反映しています。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 759623900,
+    "load_duration": 4685400,
+    "prompt_eval_duration": 4312000,
+    "eval_duration": 730977000,
+    "eval_count": 237,
+    "prompt_eval_count": 104,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:50:58.1879848Z",
+    "message": {
+      "role": "assistant",
+      "content": "メートル法の採用は、世界の国民が同じ量を同じ量で測ることができるようになりました。ただし、メートル法は、国が単独で測定することができるため、国民が同じ量を同じ量で測ることができなくなりました。\n\nこのようなメートル法の採用は、絶対主義から共和主義への移行につながりました。絶対主義は、国が単独で決定することができるという信念を重視したもので、共和主義は、国が多くの人々の意見を考慮することができるという信念を重視したものです。\n\n愛国心は、国が単独で決定することができるという信念を反映しています。愛国心は、国が国民の幸福を優先するという信念を反映しています。\n\n国は単独で支配者ではなく、国民の支配者であるという信念もあります。この信念は、国民が国を支配することができるという信念を反映しています。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 759623900,
+    "load_duration": 4685400,
+    "prompt_eval_count": 104,
+    "prompt_eval_cached_count": 103,
+    "prompt_eval_duration": 4312000,
+    "eval_count": 237,
+    "eval_duration": 730977000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794768657.365635,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768657.3656433,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 75,
+            "mem_util_pct": 57,
+            "power_w": 60.908,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768657.3847167,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.72265625,
+        "vms_mib": 66.8671875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35665245,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 5350.3046875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.72265625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 5302.0625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768657.408806,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794768658.18901,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768658.1890175,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 91.034,
+            "temp_c": 59,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768658.2100217,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.7890625,
+        "vms_mib": 66.9296875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35666535,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 5361.00390625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.7890625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 5312.6953125,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768658.2344472,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794768657.4120445,
+      "response_received_unix": 1794768658.1888952,
+      "first_byte_unix": 1794768658.1887617,
+      "total_wall_ms": 776.850700378418,
+      "queue_wait_ms": 776.7171859741211,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:50:58 GMT",
+        "Content-Length": "1368",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794768658.2376118,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794768657.4119265
+    }
+  },
+  "wall_clock_unix": 1794768658.2376118
+}

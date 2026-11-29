@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0029",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n1976 年の大統領選ではカーターの外交政策について助言し、1977 年から 1981 年まで国家安全保障顧問（NSA）を務め、ヘンリー・キッシンジャーの後を継ぎました。\n\n/no_think",
+    "source_text": "1976 年の大統領選ではカーターの外交政策について助言し、1977 年から 1981 年まで国家安全保障顧問（NSA）を務め、ヘンリー・キッシンジャーの後を継ぎました。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "1976 年から 1981 年まで、カーターの外交政策について助言し、国家安全保障顧問（NSA）を務めました。1977 年から 1981 年まで、ヘンリー・キッシンジャーの後を継ぎました。\n\nカーターの外交政策について、米国とヨーロッパの関係を改善したことが重要です。1977 年に、カーターの外交政策について助言した際には、米国とヨーロッパの関係を改善したことが言えます。\n\n1977 年に、カーターの外交政策について助言した際には、米国とヨーロッパの関係を改善したことが言えます。カーターの外交政策について助言した際には、米国とヨーロッパの関係を改善したことが言えます。\n\n1977 年から 1981 年まで、ヘンリー・キッシンジャーの後を継ぎました。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 702694900,
+    "load_duration": 4563900,
+    "prompt_eval_duration": 4405000,
+    "eval_duration": 679475000,
+    "eval_count": 217,
+    "prompt_eval_count": 111,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:38:50.8502868Z",
+    "message": {
+      "role": "assistant",
+      "content": "1976 年から 1981 年まで、カーターの外交政策について助言し、国家安全保障顧問（NSA）を務めました。1977 年から 1981 年まで、ヘンリー・キッシンジャーの後を継ぎました。\n\nカーターの外交政策について、米国とヨーロッパの関係を改善したことが重要です。1977 年に、カーターの外交政策について助言した際には、米国とヨーロッパの関係を改善したことが言えます。\n\n1977 年に、カーターの外交政策について助言した際には、米国とヨーロッパの関係を改善したことが言えます。カーターの外交政策について助言した際には、米国とヨーロッパの関係を改善したことが言えます。\n\n1977 年から 1981 年まで、ヘンリー・キッシンジャーの後を継ぎました。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 702694900,
+    "load_duration": 4563900,
+    "prompt_eval_count": 111,
+    "prompt_eval_cached_count": 110,
+    "prompt_eval_duration": 4405000,
+    "eval_count": 217,
+    "eval_duration": 679475000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794767930.0695486,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767930.069557,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 30,
+            "mem_util_pct": 23,
+            "power_w": 60.391,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767930.102966,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.421875,
+        "vms_mib": 66.546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34629662,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2531.98828125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.421875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2484.046875,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767930.1270053,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794767930.8513267,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767930.8513348,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 80,
+            "mem_util_pct": 61,
+            "power_w": 99.053,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767930.8691664,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.421875,
+        "vms_mib": 66.546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34630858,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2542.28125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.421875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2494.33984375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767930.8936346,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794767930.1304908,
+      "response_received_unix": 1794767930.8512099,
+      "first_byte_unix": 1794767930.8510702,
+      "total_wall_ms": 720.7190990447998,
+      "queue_wait_ms": 720.5793857574463,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:38:50 GMT",
+        "Content-Length": "1210",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794767930.896737,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794767930.1303685
+    }
+  },
+  "wall_clock_unix": 1794767930.896737
+}

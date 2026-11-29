@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "fra_Latn",
+  "sample_id": "s0188",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Veuillez écrire environ 256 caractères de texte en français sur le sujet suggéré par la phrase suivante. Pas de salutations ni d'explications, juste le paragraphe :\n\nPar exemple, le format de photographie le plus courant au monde est le 35 mm ; c'était le format de pellicule le plus répandu à la fin de l'ère des films analogiques.\n\n/no_think",
+    "source_text": "Par exemple, le format de photographie le plus courant au monde est le 35 mm ; c'était le format de pellicule le plus répandu à la fin de l'ère des films analogiques."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "Le format photographique le plus répandu au monde reste le 35 mm, un choix historique qui a marqué une rupture majeure avec les formats précédents comme le 16 mm. Cette technologie permettait d'éviter la perte de l'image lors du transport et de l'usage dans des environnements complexes, offrant ainsi une stabilité absolue pour les photographes professionnels. Bien que ce format soit devenu obsolète aujourd'hui en raison de la popularité croissante des caméras numériques, il reste un pilier essentiel de l'histoire de la photographie analogique. Son utilisation a permis d'atteindre des niveaux de qualité et de contraste inégalables grâce à la lumière naturelle diffuse, créant des images qui ressemblaient à celles capturées par les premiers appareils photographiques. Aujourd'hui, malgré le développement massif des caméras numériques, l'importance historique du 35 mm reste indéniable pour comprendre l'évolution fondamentale de notre art photo.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1482794200,
+    "load_duration": 4522300,
+    "prompt_eval_duration": 23613000,
+    "eval_duration": 1449668000,
+    "eval_count": 200,
+    "prompt_eval_count": 110,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T18:02:23.8019064Z",
+    "message": {
+      "role": "assistant",
+      "content": "Le format photographique le plus répandu au monde reste le 35 mm, un choix historique qui a marqué une rupture majeure avec les formats précédents comme le 16 mm. Cette technologie permettait d'éviter la perte de l'image lors du transport et de l'usage dans des environnements complexes, offrant ainsi une stabilité absolue pour les photographes professionnels. Bien que ce format soit devenu obsolète aujourd'hui en raison de la popularité croissante des caméras numériques, il reste un pilier essentiel de l'histoire de la photographie analogique. Son utilisation a permis d'atteindre des niveaux de qualité et de contraste inégalables grâce à la lumière naturelle diffuse, créant des images qui ressemblaient à celles capturées par les premiers appareils photographiques. Aujourd'hui, malgré le développement massif des caméras numériques, l'importance historique du 35 mm reste indéniable pour comprendre l'évolution fondamentale de notre art photo."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1482794200,
+    "load_duration": 4522300,
+    "prompt_eval_count": 110,
+    "prompt_eval_cached_count": 106,
+    "prompt_eval_duration": 23613000,
+    "eval_count": 200,
+    "eval_duration": 1449668000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794765742.2515347,
+      "nvidia_smi": {
+        "timestamp_unix": 1794765742.2515426,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1805.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 17,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794765742.275761,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.98828125,
+        "vms_mib": 66.1875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 32492893,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8992.94921875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.98828125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8945.4453125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794765742.2994893,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794765743.8028424,
+      "nvidia_smi": {
+        "timestamp_unix": 1794765743.8028502,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1805.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 43,
+            "mem_util_pct": 17,
+            "power_w": 58.209,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794765743.836908,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.62890625,
+        "vms_mib": 65.8125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 32494056,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8992.58984375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.62890625,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8945.4453125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794765743.8609378,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794765742.3026688,
+      "response_received_unix": 1794765743.8027248,
+      "first_byte_unix": 1794765743.8025897,
+      "total_wall_ms": 1500.0560283660889,
+      "queue_wait_ms": 1499.9208450317383,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:02:23 GMT",
+        "Content-Length": "1305",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794765743.8641949,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794765742.302547
+    }
+  },
+  "wall_clock_unix": 1794765743.8641949
+}

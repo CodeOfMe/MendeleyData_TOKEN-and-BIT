@@ -1,0 +1,120 @@
+{
+  "_doc": "Full A-cell rerun. Same protocol as config.blocks.strata.A.json (capped256, c=1, short, 50 sentences, 180 s/block, 120 s warmup, 30 s gap), but a new cell name and a new run seed so this is a genuinely independent session and the tags never collide with the original A. Default rounds=8 (matches the actual configured A); set rounds=9 if you need Holm-corrected pairwise significance, or 6 if you only need the preregistered minimum. Run with --no-probe and a separate strata_metrics_poller.py capture.",
+  "endpoint": "https://<SERVER_HOST>/v1/chat/completions",
+  "metrics_url": null,
+  "model": "strata-iq2-xs",
+  "api_key_env": "STRATA_API_KEY",
+  "request_user_agent": "zhongyitang-loadtest/1.0",
+  "monitoring": {
+    "server_local": false,
+    "exclusive": false,
+    "targets": []
+  },
+  "server_rate_metrics": {
+    "generation_tokens": null,
+    "generation_seconds": null
+  },
+  "prices": {
+    "currency": null,
+    "electricity_per_kwh": null,
+    "instance_per_hour": null,
+    "input_per_million_tokens": null,
+    "output_per_million_tokens": null,
+    "billed_cost": null
+  },
+  "samples_jsonl": "../../token/token/benchmark/datasets/samples.jsonl",
+  "prompts_json": "../../token/token/benchmark/prompts/experiment_a.json",
+  "system": "You are a helpful assistant.",
+  "languages": [
+    "eng_Latn",
+    "zho_Hans",
+    "jpn_Jpan",
+    "kor_Hang",
+    "spa_Latn",
+    "fra_Latn",
+    "deu_Latn",
+    "rus_Cyrl"
+  ],
+  "request": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "nonce": true
+  },
+  "regimes": {
+    "capped256": {
+      "max_tokens": 256,
+      "ignore_eos": false
+    },
+    "capped512": {
+      "max_tokens": 512,
+      "ignore_eos": false
+    },
+    "capped128": {
+      "max_tokens": 128,
+      "ignore_eos": false
+    }
+  },
+  "lengths": {
+    "short": 1,
+    "mid": 8,
+    "long": 32
+  },
+  "run": {
+    "seed": 20261108,
+    "warmup_s": 120,
+    "warmup_short_s": 60,
+    "gap_s": 30,
+    "request_timeout_s": 30
+  },
+  "cells": [
+    {
+      "name": "A_rerun_capped256_c1",
+      "regime": "capped256",
+      "concurrency": 1,
+      "length": "short",
+      "sentences": 50,
+      "rounds": 8,
+      "block_s": 180,
+      "langs": [
+        "eng_Latn",
+        "zho_Hans",
+        "jpn_Jpan",
+        "kor_Hang",
+        "spa_Latn",
+        "fra_Latn",
+        "deu_Latn",
+        "rus_Cyrl"
+      ]
+    }
+  ],
+  "_run_id": "6ba4cab13a754824b8290690a6c1d699",
+  "_events_path": "runs/11.8.bit.rerun.A.20261108-115650/events.jsonl",
+  "points": [
+    {
+      "name": "A_rerun_capped256_c1_r6_kor_Hang",
+      "mode": "closed",
+      "concurrency": 1,
+      "regime": "capped256",
+      "length": "short",
+      "warmup_s": 0.0,
+      "duration_s": 180.0,
+      "langs": [
+        "kor_Hang"
+      ],
+      "lang": "kor_Hang",
+      "cell": "A_rerun_capped256_c1",
+      "experiment_round": 6,
+      "block_id": "A_rerun_capped256_c1_r6_kor_Hang",
+      "phase": "active",
+      "sentences": 50
+    }
+  ]
+}

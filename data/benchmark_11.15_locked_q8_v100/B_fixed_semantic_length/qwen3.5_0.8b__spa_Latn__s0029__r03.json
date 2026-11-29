@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "spa_Latn",
+  "sample_id": "s0029",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Escriba aproximadamente 256 caracteres de texto en español sobre el tema implícito de la siguiente oración. No agregue saludos ni explicaciones, solo el párrafo:\n\nAsesoró a Carter en materia de política exterior en las elecciones de 1976. Posteriormente, trabajó como asesor de seguridad nacional (ASN) entre 1977 y 1981, luego de Henry Kissinger.\n\n/no_think",
+    "source_text": "Asesoró a Carter en materia de política exterior en las elecciones de 1976. Posteriormente, trabajó como asesor de seguridad nacional (ASN) entre 1977 y 1981, luego de Henry Kissinger."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "El texto implícito revela una trayectoria profesional marcada por la influencia política y el liderazgo en el ámbito internacional durante los años sesenta y setentas. Carter se desempeñó como asesor clave en políticas exteriores, destacándose por su capacidad de navegar las complejas elecciones de 1976. Posteriormente, su carrera se extendió a roles de alto nivel como asesor de seguridad nacional, ocupando esta posición entre 1977 y 1981, un periodo que coincide con la influencia del presidente Kissinger en el diseño de políticas internacionales. Esta evolución indica una trayectoria profesional sólida y activa, donde el asistente sirvió como puente crítico entre las decisiones políticas locales y los planes estratégicos globales durante décadas.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1091451200,
+    "load_duration": 4632400,
+    "prompt_eval_duration": 23798000,
+    "eval_duration": 1057957000,
+    "eval_count": 149,
+    "prompt_eval_count": 121,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:39:25.9727172Z",
+    "message": {
+      "role": "assistant",
+      "content": "El texto implícito revela una trayectoria profesional marcada por la influencia política y el liderazgo en el ámbito internacional durante los años sesenta y setentas. Carter se desempeñó como asesor clave en políticas exteriores, destacándose por su capacidad de navegar las complejas elecciones de 1976. Posteriormente, su carrera se extendió a roles de alto nivel como asesor de seguridad nacional, ocupando esta posición entre 1977 y 1981, un periodo que coincide con la influencia del presidente Kissinger en el diseño de políticas internacionales. Esta evolución indica una trayectoria profesional sólida y activa, donde el asistente sirvió como puente crítico entre las decisiones políticas locales y los planes estratégicos globales durante décadas."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1091451200,
+    "load_duration": 4632400,
+    "prompt_eval_count": 121,
+    "prompt_eval_cached_count": 117,
+    "prompt_eval_duration": 23798000,
+    "eval_count": 149,
+    "eval_duration": 1057957000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794764364.815188,
+      "nvidia_smi": {
+        "timestamp_unix": 1794764364.8151965,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 18,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794764364.8371143,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.8203125,
+        "vms_mib": 67.046875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31543443,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9022.28125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.8203125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8973.9453125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794764364.862286,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794764365.9736433,
+      "nvidia_smi": {
+        "timestamp_unix": 1794764365.973651,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 46,
+            "mem_util_pct": 18,
+            "power_w": 64.282,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794764365.9936779,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.82421875,
+        "vms_mib": 67.0546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31544279,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9022.28515625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.82421875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8973.9453125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794764366.0182478,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794764364.865509,
+      "response_received_unix": 1794764365.9735239,
+      "first_byte_unix": 1794764365.9733868,
+      "total_wall_ms": 1108.0148220062256,
+      "queue_wait_ms": 1107.8777313232422,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:39:25 GMT",
+        "Content-Length": "1104",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794764366.0213687,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794764364.8653886
+    }
+  },
+  "wall_clock_unix": 1794764366.0213687
+}

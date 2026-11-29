@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3.5:0.8b",
+  "language": "zho_Hans",
+  "sample_id": "s0173",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请用中文继续下面这句话，写成一段简短的文字：\n\n一对夫妻可能出于自己的利益，或者为其子女利益着想，因而决定不进行生育。\n\n/no_think",
+    "source_text": "一对夫妻可能出于自己的利益，或者为其子女利益着想，因而决定不进行生育。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "这种看似理性的选择背后，往往隐藏着更深层的考量。在现代社会，生育不仅是个人幸福的体现，更是家庭延续与传承的重要环节。然而，当夫妻双方因自身利益或子女福祉而主动放弃生育时，这是否意味着他们已不再追求生命的完整？或许，真正的智慧在于理解：每一次生育都是对生命质量的重新定义，而非单纯的生存需求。",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 620902700,
+    "load_duration": 4109900,
+    "prompt_eval_duration": 29234000,
+    "eval_duration": 572127000,
+    "eval_count": 78,
+    "prompt_eval_count": 57,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T13:40:00.8628616Z",
+    "message": {
+      "role": "assistant",
+      "content": "这种看似理性的选择背后，往往隐藏着更深层的考量。在现代社会，生育不仅是个人幸福的体现，更是家庭延续与传承的重要环节。然而，当夫妻双方因自身利益或子女福祉而主动放弃生育时，这是否意味着他们已不再追求生命的完整？或许，真正的智慧在于理解：每一次生育都是对生命质量的重新定义，而非单纯的生存需求。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 620902700,
+    "load_duration": 4109900,
+    "prompt_eval_count": 57,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 29234000,
+    "eval_count": 78,
+    "eval_duration": 572127000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794750000.1784136,
+      "nvidia_smi": {
+        "timestamp_unix": 1794750000.1784227,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 38,
+            "mem_util_pct": 15,
+            "power_w": 54.428,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794750000.1979597,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.44921875,
+        "vms_mib": 66.76953125,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 21624155,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8994.23828125,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.44921875,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8946.265625,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794750000.222316,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794750000.8637848,
+      "nvidia_smi": {
+        "timestamp_unix": 1794750000.8637922,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 17,
+            "power_w": 56.777,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794750000.899605,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.45703125,
+        "vms_mib": 66.76953125,
+        "num_threads": 30,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 21624685,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8994.2578125,
+        "tree_threads": 74,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.45703125,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8946.27734375,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794750000.9239929,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794750000.2257288,
+      "response_received_unix": 1794750000.8636746,
+      "first_byte_unix": 1794750000.8635402,
+      "total_wall_ms": 637.9458904266357,
+      "queue_wait_ms": 637.8114223480225,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 13:40:00 GMT",
+        "Content-Length": "757",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794750000.927239,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794750000.225611
+    }
+  },
+  "wall_clock_unix": 1794750000.927239
+}

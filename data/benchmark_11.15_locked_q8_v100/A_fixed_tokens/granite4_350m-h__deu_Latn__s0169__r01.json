@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "granite4:350m-h",
+  "language": "deu_Latn",
+  "sample_id": "s0169",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Bitte führen Sie den folgenden Satz auf Deutsch in einem kurzen Absatz fort:\n\nDer Scotturb-Bus 403 fährt regelmäßig über Cabo da Roca nach Sintra.\n\n/no_think",
+    "source_text": "Der Scotturb-Bus 403 fährt regelmäßig über Cabo da Roca nach Sintra."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "The Scotturb Bus 403 regularly travels over Cabo da Roca to Sintra.",
+  "ollama": {
+    "model": "granite4:350m-h",
+    "total_duration": 93850600,
+    "load_duration": 5800000,
+    "prompt_eval_duration": 22669000,
+    "eval_duration": 61669000,
+    "eval_count": 19,
+    "prompt_eval_count": 65,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "granite4:350m-h",
+    "created_at": "2026-11-15T09:34:08.314943Z",
+    "message": {
+      "role": "assistant",
+      "content": "The Scotturb Bus 403 regularly travels over Cabo da Roca to Sintra."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 93850600,
+    "load_duration": 5800000,
+    "prompt_eval_count": 65,
+    "prompt_eval_cached_count": 61,
+    "prompt_eval_duration": 22669000,
+    "eval_count": 19,
+    "eval_duration": 61669000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794735248.1788507,
+      "nvidia_smi": {
+        "timestamp_unix": 1794735248.1788592,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 951.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 39,
+            "mem_util_pct": 8,
+            "power_w": 55.383,
+            "temp_c": 45,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794735248.1913147,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.09765625,
+        "vms_mib": 64.9921875,
+        "num_threads": 27,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3066579,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8714.91015625,
+        "tree_threads": 71,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.09765625,
+            "status": "running"
+          },
+          {
+            "pid": 18872,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 64592 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8669.296875,
+            "status": "running"
+          },
+          {
+            "pid": 8420,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794735248.217309,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794735248.315918,
+      "nvidia_smi": {
+        "timestamp_unix": 1794735248.315925,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 951.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 19,
+            "mem_util_pct": 4,
+            "power_w": 69.996,
+            "temp_c": 45,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794735248.330265,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.27734375,
+        "vms_mib": 65.21875,
+        "num_threads": 27,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3066791,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8715.08984375,
+        "tree_threads": 71,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.27734375,
+            "status": "running"
+          },
+          {
+            "pid": 18872,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 64592 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8669.296875,
+            "status": "running"
+          },
+          {
+            "pid": 8420,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794735248.3559818,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794735248.2206855,
+      "response_received_unix": 1794735248.3158195,
+      "first_byte_unix": 1794735248.3156939,
+      "total_wall_ms": 95.13401985168457,
+      "queue_wait_ms": 95.00837326049805,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 09:34:08 GMT",
+        "Content-Length": "390",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794735248.3592129,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794735248.2205672
+    }
+  },
+  "wall_clock_unix": 1794735248.3592129
+}

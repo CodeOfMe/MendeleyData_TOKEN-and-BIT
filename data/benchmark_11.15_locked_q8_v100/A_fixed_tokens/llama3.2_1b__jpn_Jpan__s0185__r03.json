@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0185",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n最も入手しやすい植物資源は、葉や豆類に含まれるタンパク質でしたが、これは私たちのような霊長類にとって調理しないと消化しにくい栄養素です。\n\n/no_think",
+    "source_text": "最も入手しやすい植物資源は、葉や豆類に含まれるタンパク質でしたが、これは私たちのような霊長類にとって調理しないと消化しにくい栄養素です。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "植物資源を調理する際には、タンパク質が消化にくいと考えられます。葉や豆類に含まれるタンパク質は、霊長類にとって調理しないと消化しにくいと考えられます。\n\nこのタンパク質は、動物の体内で重要な役割を果たします。タンパク質を調理することで、霊長類は体内で必要なタンパク質を得ることができます。\n\n調理する際には、タンパク質を分離し、調理する前に調理するための準備をしてください。調理する前に、タンパク質を冷やして、調理する前に調理するための準備をしてください。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 558800100,
+    "load_duration": 5045800,
+    "prompt_eval_duration": 4383000,
+    "eval_duration": 532421000,
+    "eval_count": 170,
+    "prompt_eval_count": 108,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:54:27.5798662Z",
+    "message": {
+      "role": "assistant",
+      "content": "植物資源を調理する際には、タンパク質が消化にくいと考えられます。葉や豆類に含まれるタンパク質は、霊長類にとって調理しないと消化しにくいと考えられます。\n\nこのタンパク質は、動物の体内で重要な役割を果たします。タンパク質を調理することで、霊長類は体内で必要なタンパク質を得ることができます。\n\n調理する際には、タンパク質を分離し、調理する前に調理するための準備をしてください。調理する前に、タンパク質を冷やして、調理する前に調理するための準備をしてください。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 558800100,
+    "load_duration": 5045800,
+    "prompt_eval_count": 108,
+    "prompt_eval_cached_count": 107,
+    "prompt_eval_duration": 4383000,
+    "eval_count": 170,
+    "eval_duration": 532421000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794768866.9623117,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768866.9623199,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 39,
+            "power_w": 60.867,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768866.9771469,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.71875,
+        "vms_mib": 66.8515625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35963808,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6183.46875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.71875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6135.23046875,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768867.001114,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794768867.5808816,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768867.580889,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 80,
+            "mem_util_pct": 61,
+            "power_w": 87.438,
+            "temp_c": 59,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768867.6037269,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.84765625,
+        "vms_mib": 66.96875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35964868,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6183.59765625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.84765625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6135.23046875,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768867.6280096,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794768867.0044806,
+      "response_received_unix": 1794768867.580769,
+      "first_byte_unix": 1794768867.5806346,
+      "total_wall_ms": 576.2884616851807,
+      "queue_wait_ms": 576.1539936065674,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:54:27 GMT",
+        "Content-Length": "1004",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794768867.631362,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794768867.0043547
+    }
+  },
+  "wall_clock_unix": 1794768867.631362
+}

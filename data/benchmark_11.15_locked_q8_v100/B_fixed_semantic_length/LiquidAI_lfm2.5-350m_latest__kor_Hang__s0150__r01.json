@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "kor_Hang",
+  "sample_id": "s0150",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n미터법 사용, 절대주의 체제에서 공화주의로의 전환, 민족주의와 국가는 한 통치자가 아닌 여러 사람의 소유라는 생각의 발생과 같이, 사회 및 정치적인 면에 많은 영향들을 미쳤습니다.\n\n/no_think",
+    "source_text": "미터법 사용, 절대주의 체제에서 공화주의로의 전환, 민족주의와 국가는 한 통치자가 아닌 여러 사람의 소유라는 생각의 발생과 같이, 사회 및 정치적인 면에 많은 영향들을 미쳤습니다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "미터법 사용, 절대주의 체제에서 공화주의로의 전환은 국가 권력의 중앙집권화를 의미하며, 이는 민주적 원칙을 지향하는 사회적 변화를 촉진했습니다. 절대주의 체제에서는 국가가 통치자에게 의존하여 권력을 유지했지만, 공화주의로 전환되면서 국민들이 직접 정부에 참여하고 의견을 표현할 수 있는 기회가 늘어났습니다. 민족주의와 국가는 한 통치자가 아닌 여러 사람의 소유라는 생각은 국가의 정체성과 자결권을 강조하며, 이는 사회적 통합과 민주적 가치를 지향하는 현대 정치적 흐름에 중요한 영향을 미쳤습니다.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 494766500,
+    "load_duration": 4704700,
+    "prompt_eval_duration": 4794000,
+    "eval_duration": 462934000,
+    "eval_count": 173,
+    "prompt_eval_count": 135,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:31:49.468712Z",
+    "message": {
+      "role": "assistant",
+      "content": "미터법 사용, 절대주의 체제에서 공화주의로의 전환은 국가 권력의 중앙집권화를 의미하며, 이는 민주적 원칙을 지향하는 사회적 변화를 촉진했습니다. 절대주의 체제에서는 국가가 통치자에게 의존하여 권력을 유지했지만, 공화주의로 전환되면서 국민들이 직접 정부에 참여하고 의견을 표현할 수 있는 기회가 늘어났습니다. 민족주의와 국가는 한 통치자가 아닌 여러 사람의 소유라는 생각은 국가의 정체성과 자결권을 강조하며, 이는 사회적 통합과 민주적 가치를 지향하는 현대 정치적 흐름에 중요한 영향을 미쳤습니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 494766500,
+    "load_duration": 4704700,
+    "prompt_eval_count": 135,
+    "prompt_eval_cached_count": 131,
+    "prompt_eval_duration": 4794000,
+    "eval_count": 173,
+    "eval_duration": 462934000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794742308.9015725,
+      "nvidia_smi": {
+        "timestamp_unix": 1794742308.9015808,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 21,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794742308.9307032,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.26953125,
+        "vms_mib": 65.83984375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12959493,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2617.2890625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.26953125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2570.5078125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794742308.9548655,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794742309.4696474,
+      "nvidia_smi": {
+        "timestamp_unix": 1794742309.4696548,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 21,
+            "power_w": 63.848,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794742309.4943533,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.6171875,
+        "vms_mib": 65.16796875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12960619,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2620.3984375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.6171875,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2574.26953125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794742309.51886,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794742308.958155,
+      "response_received_unix": 1794742309.4695368,
+      "first_byte_unix": 1794742309.4693985,
+      "total_wall_ms": 511.3818645477295,
+      "queue_wait_ms": 511.2435817718506,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:31:49 GMT",
+        "Content-Length": "1036",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794742309.5221548,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794742308.95803
+    }
+  },
+  "wall_clock_unix": 1794742309.5221548
+}

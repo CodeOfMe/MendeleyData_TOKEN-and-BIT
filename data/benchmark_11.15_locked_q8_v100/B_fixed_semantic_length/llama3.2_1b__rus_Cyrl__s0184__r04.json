@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "rus_Cyrl",
+  "sample_id": "s0184",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Пожалуйста, напишите примерно 256 символов текста на русском языке по теме, подразумеваемой следующим предложением. Без приветствий и пояснений, только сам абзац:\n\nСогласно этой теории, значительная часть темной материи вокруг Галактики располагается в виде ореола и состоит из большого количества мелких частиц.\n\n/no_think",
+    "source_text": "Согласно этой теории, значительная часть темной материи вокруг Галактики располагается в виде ореола и состоит из большого количества мелких частиц."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Без приветствий и пояснений, только сам абзац:\n\nТемная материя, которая представляет собой значительную часть Галактики, располагается в виде ореола и состоит из большого количества мелких частиц. Эти частицы, вероятно, представляют собой разные типы атомов и мольекул, которые образуют более крупные структуры, которые в свою очередь образуют более крупные объекты, включая звезды, планеты и другие астрономические объекты. В этом контексте ореолы могут быть представлены как области, где более высокие-energy частицы могут быть более эффективно взаимодействовать друг с другом, что может привести к образованию более крупных частиц и атомов.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 560823000,
+    "load_duration": 4180500,
+    "prompt_eval_duration": 4611000,
+    "eval_duration": 533395000,
+    "eval_count": 171,
+    "prompt_eval_count": 126,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T09:22:24.7947212Z",
+    "message": {
+      "role": "assistant",
+      "content": "Без приветствий и пояснений, только сам абзац:\n\nТемная материя, которая представляет собой значительную часть Галактики, располагается в виде ореола и состоит из большого количества мелких частиц. Эти частицы, вероятно, представляют собой разные типы атомов и мольекул, которые образуют более крупные структуры, которые в свою очередь образуют более крупные объекты, включая звезды, планеты и другие астрономические объекты. В этом контексте ореолы могут быть представлены как области, где более высокие-energy частицы могут быть более эффективно взаимодействовать друг с другом, что может привести к образованию более крупных частиц и атомов."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 560823000,
+    "load_duration": 4180500,
+    "prompt_eval_count": 126,
+    "prompt_eval_cached_count": 125,
+    "prompt_eval_duration": 4611000,
+    "eval_count": 171,
+    "eval_duration": 533395000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794820944.1779938,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820944.178002,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 38,
+            "power_w": 61.383,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820944.1927385,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.09375,
+        "vms_mib": 65.5234375,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5738541,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8184.5078125,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.09375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8138.25,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820944.2124982,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794820944.795714,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820944.795721,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 79,
+            "mem_util_pct": 60,
+            "power_w": 97.572,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820944.8145568,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.3359375,
+        "vms_mib": 65.7734375,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5739494,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8184.75,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.3359375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8138.25,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820944.835516,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794820944.2139518,
+      "response_received_unix": 1794820944.7955978,
+      "first_byte_unix": 1794820944.7954583,
+      "total_wall_ms": 581.6459655761719,
+      "queue_wait_ms": 581.5064907073975,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 09:22:24 GMT",
+        "Content-Length": "1503",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794820944.8368845,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794820944.213822
+    }
+  },
+  "wall_clock_unix": 1794820944.8368845
+}

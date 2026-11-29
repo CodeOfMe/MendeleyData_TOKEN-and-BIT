@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0048",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\nお気づきかどうかわかりませんが、中米からこの国に入って来る商品のほとんどは無税でした。\n\n/no_think",
+    "source_text": "お気づきかどうかわかりませんが、中米からこの国に入って来る商品のほとんどは無税でした。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "中米からの輸入品が大半を占めるのは、日本国内で無税扱いだったことがわかりません。その理由がわからないため、商品自体の価格や品質についても言及できません。\n\n日本の消費者は、この国から来た商品を購入する際に、無税という条件に注意する必要があります。もし無税であることが知られていない場合、誤解が生じやすいため、明確な説明が必要です。\n\n日本国内では、中米からの輸入品がほとんど無税扱いだったことがわかりません。その理由がわからないため、商品自体の価格や品質についても言及できません。日本の消費者は、この国から来た商品を購入する際に、無税という条件に注意する必要があります。もし無税であることが知られていない場合、誤解が生じやすいため、明確な説明が必要です。",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1241172900,
+    "load_duration": 4098000,
+    "prompt_eval_duration": 22505000,
+    "eval_duration": 1198625000,
+    "eval_count": 165,
+    "prompt_eval_count": 86,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T16:32:15.2800212Z",
+    "message": {
+      "role": "assistant",
+      "content": "中米からの輸入品が大半を占めるのは、日本国内で無税扱いだったことがわかりません。その理由がわからないため、商品自体の価格や品質についても言及できません。\n\n日本の消費者は、この国から来た商品を購入する際に、無税という条件に注意する必要があります。もし無税であることが知られていない場合、誤解が生じやすいため、明確な説明が必要です。\n\n日本国内では、中米からの輸入品がほとんど無税扱いだったことがわかりません。その理由がわからないため、商品自体の価格や品質についても言及できません。日本の消費者は、この国から来た商品を購入する際に、無税という条件に注意する必要があります。もし無税であることが知られていない場合、誤解が生じやすいため、明確な説明が必要です。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1241172900,
+    "load_duration": 4098000,
+    "prompt_eval_count": 86,
+    "prompt_eval_cached_count": 82,
+    "prompt_eval_duration": 22505000,
+    "eval_count": 165,
+    "eval_duration": 1198625000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794760333.9807162,
+      "nvidia_smi": {
+        "timestamp_unix": 1794760333.9807246,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1799.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 33,
+            "mem_util_pct": 13,
+            "power_w": 55.383,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794760333.9937844,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.40234375,
+        "vms_mib": 66.59765625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 28802421,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8987.5546875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.40234375,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8939.63671875,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794760334.0173175,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794760335.281069,
+      "nvidia_smi": {
+        "timestamp_unix": 1794760335.2810771,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1799.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 17,
+            "power_w": 72.279,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794760335.292129,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.43359375,
+        "vms_mib": 66.62890625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 28803381,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8984.12109375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.43359375,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8936.171875,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794760335.31668,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794760334.0205963,
+      "response_received_unix": 1794760335.2809548,
+      "first_byte_unix": 1794760335.2808201,
+      "total_wall_ms": 1260.3585720062256,
+      "queue_wait_ms": 1260.2238655090332,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 16:32:15 GMT",
+        "Content-Length": "1303",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794760335.3198779,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794760334.0204751
+    }
+  },
+  "wall_clock_unix": 1794760335.3198779
+}

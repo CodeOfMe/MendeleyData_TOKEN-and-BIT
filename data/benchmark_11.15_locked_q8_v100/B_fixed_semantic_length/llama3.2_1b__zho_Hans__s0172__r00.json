@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0172",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n每年规模最大的锦标赛于 12 月份在拉斯卡尼塔斯 (Las Cañitas) 的马球场举行。\n\n/no_think",
+    "source_text": "每年规模最大的锦标赛于 12 月份在拉斯卡尼塔斯 (Las Cañitas) 的马球场举行。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "拉斯卡尼塔斯 (Las Cañitas) 的马球场在 12 月份举行了规模最大的锦标赛，吸引了来自世界各地的球迷。这个锦标赛是由拉斯卡尼塔斯市政府和拉斯卡尼塔斯马球协会共同组织的。锦标赛的比赛场地是拉斯卡尼塔斯市中心的马球场。比赛场地位于拉斯卡尼塔斯市中心的中心区，距离市中心的中心商业区不远。拉斯卡尼塔斯市政府和拉斯卡尼塔斯马球协会在比赛前一周内进行了大量的准备工作，包括比赛场地的清洁和装饰。比赛开始前，比赛场地会有大量的球员和球迷聚集在场。比赛开始后，比赛场地会有大量的广播设备和摄像机在场。比赛期间，比赛场地会有大量的安全人员和球迷在场。比赛结束后，比赛场地会有大量的球员和球迷聚集在场，庆祝锦标赛的胜利。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 818413300,
+    "load_duration": 4709600,
+    "prompt_eval_duration": 9482000,
+    "eval_duration": 794268000,
+    "eval_count": 253,
+    "prompt_eval_count": 105,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:50:15.4484729Z",
+    "message": {
+      "role": "assistant",
+      "content": "拉斯卡尼塔斯 (Las Cañitas) 的马球场在 12 月份举行了规模最大的锦标赛，吸引了来自世界各地的球迷。这个锦标赛是由拉斯卡尼塔斯市政府和拉斯卡尼塔斯马球协会共同组织的。锦标赛的比赛场地是拉斯卡尼塔斯市中心的马球场。比赛场地位于拉斯卡尼塔斯市中心的中心区，距离市中心的中心商业区不远。拉斯卡尼塔斯市政府和拉斯卡尼塔斯马球协会在比赛前一周内进行了大量的准备工作，包括比赛场地的清洁和装饰。比赛开始前，比赛场地会有大量的球员和球迷聚集在场。比赛开始后，比赛场地会有大量的广播设备和摄像机在场。比赛期间，比赛场地会有大量的安全人员和球迷在场。比赛结束后，比赛场地会有大量的球员和球迷聚集在场，庆祝锦标赛的胜利。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 818413300,
+    "load_duration": 4709600,
+    "prompt_eval_count": 105,
+    "prompt_eval_cached_count": 64,
+    "prompt_eval_duration": 9482000,
+    "eval_count": 253,
+    "eval_duration": 794268000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794772214.5681856,
+      "nvidia_smi": {
+        "timestamp_unix": 1794772214.5681949,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 73,
+            "mem_util_pct": 56,
+            "power_w": 61.301,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794772214.5868115,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.13671875,
+        "vms_mib": 66.42578125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 40108479,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4471.93359375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.13671875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4424.2734375,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794772214.6108341,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794772215.4494767,
+      "nvidia_smi": {
+        "timestamp_unix": 1794772215.4494848,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 62,
+            "power_w": 118.218,
+            "temp_c": 59,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794772215.46261,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.13671875,
+        "vms_mib": 66.42578125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 40109836,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4471.93359375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.13671875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4424.2734375,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794772215.4872963,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794772214.614263,
+      "response_received_unix": 1794772215.4493616,
+      "first_byte_unix": 1794772215.449224,
+      "total_wall_ms": 835.0985050201416,
+      "queue_wait_ms": 834.9609375,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:50:15 GMT",
+        "Content-Length": "1207",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794772215.4906912,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794772214.6141438
+    }
+  },
+  "wall_clock_unix": 1794772215.4906912
+}

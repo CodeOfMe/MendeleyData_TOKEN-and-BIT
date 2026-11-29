@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "kor_Hang",
+  "sample_id": "s0116",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n마지막으로 곤충, 설치류, 도마뱀, 새와 같은 훨씬 더 많은 작은 먹이를 먹는 작은 고양이들(풀어놓은 애완용 고양이 포함)이 많이 있다.\n\n/no_think",
+    "source_text": "마지막으로 곤충, 설치류, 도마뱀, 새와 같은 훨씬 더 많은 작은 먹이를 먹는 작은 고양이들(풀어놓은 애완용 고양이 포함)이 많이 있다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "풀어놓은 애완용 고양이는 다양한 환경에서 생존하기 위해 적응한 특별한 능력을 가지고 있습니다. 이들은 곤충, 나비, 벌, 나뭇잎 등 다양한 식물과 먹이를 찾아 꾸준히 먹습니다. 또한, 일부 종은 새나 기타 동물을 먹기도 하며, 이는 생존에 중요한 자원 확보 전략입니다. 풀어놓은 고양이는 깊은 지하나 숲 속에서 활동하며, 그들의 먹이를 찾기 위해 다양한 지형과 환경을 탐색합니다. 이러한 적응력 덕분에 풀어놓은 고양이는 많은 동물들과의 상호작용을 통해 생존 가능성을 높입니다.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 495698300,
+    "load_duration": 4422200,
+    "prompt_eval_duration": 4642000,
+    "eval_duration": 468860000,
+    "eval_count": 178,
+    "prompt_eval_count": 137,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:29:43.7845972Z",
+    "message": {
+      "role": "assistant",
+      "content": "풀어놓은 애완용 고양이는 다양한 환경에서 생존하기 위해 적응한 특별한 능력을 가지고 있습니다. 이들은 곤충, 나비, 벌, 나뭇잎 등 다양한 식물과 먹이를 찾아 꾸준히 먹습니다. 또한, 일부 종은 새나 기타 동물을 먹기도 하며, 이는 생존에 중요한 자원 확보 전략입니다. 풀어놓은 고양이는 깊은 지하나 숲 속에서 활동하며, 그들의 먹이를 찾기 위해 다양한 지형과 환경을 탐색합니다. 이러한 적응력 덕분에 풀어놓은 고양이는 많은 동물들과의 상호작용을 통해 생존 가능성을 높입니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 495698300,
+    "load_duration": 4422200,
+    "prompt_eval_count": 137,
+    "prompt_eval_cached_count": 133,
+    "prompt_eval_duration": 4642000,
+    "eval_count": 178,
+    "eval_duration": 468860000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794742183.24485,
+      "nvidia_smi": {
+        "timestamp_unix": 1794742183.244859,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 46,
+            "mem_util_pct": 19,
+            "power_w": 55.346,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794742183.2594483,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.70703125,
+        "vms_mib": 65.23046875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12757994,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2487.05078125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.70703125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2440.83203125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794742183.2840402,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794742183.7856705,
+      "nvidia_smi": {
+        "timestamp_unix": 1794742183.7856789,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 21,
+            "power_w": 65.278,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794742183.8076427,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.00390625,
+        "vms_mib": 65.53515625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12759101,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2491.11328125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.00390625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2444.59765625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794742183.8327835,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794742183.2882693,
+      "response_received_unix": 1794742183.7855597,
+      "first_byte_unix": 1794742183.7854214,
+      "total_wall_ms": 497.29037284851074,
+      "queue_wait_ms": 497.15209007263184,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:29:43 GMT",
+        "Content-Length": "988",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794742183.8361533,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794742183.288152
+    }
+  },
+  "wall_clock_unix": 1794742183.8361533
+}

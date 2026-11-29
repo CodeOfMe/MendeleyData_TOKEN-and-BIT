@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "kor_Hang",
+  "sample_id": "s0109",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n비계는 가상과 현실 둘 다 될 수 있으며, 이걸 다른 말로 하면, 선생은 비계의 한 형태이지만 마이크로소프트 오피스의 작은 종이 집게 인간일 수도 있다는 것입니다.\n\n/no_think",
+    "source_text": "비계는 가상과 현실 둘 다 될 수 있으며, 이걸 다른 말로 하면, 선생은 비계의 한 형태이지만 마이크로소프트 오피스의 작은 종이 집게 인간일 수도 있다는 것입니다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "비계는 단순한 물리적 존재가 아니라, 가상 세계와 현실 세계를 연결하는 다리 역할을 합니다. 이는 마치 마이크로소프트 오픈스에서 제작된 작은 종이 집게처럼, 그 안에 있는 인간이 실제 삶과 디지털 시대의 두 가지 차이를 이해하고 소통할 수 있게 돕습니다. 비계의 본질은 단순한 기술적 구현을 넘어, 인간의 존재감을 확장시키는 핵심 요소로 작용하며, 우리는 이 도구와 함께 현실과 가상 세계를 하나의 연속체로 경험하게 됩니다.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 842507200,
+    "load_duration": 4147800,
+    "prompt_eval_duration": 33265000,
+    "eval_duration": 799427000,
+    "eval_count": 107,
+    "prompt_eval_count": 109,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:23:29.0670552Z",
+    "message": {
+      "role": "assistant",
+      "content": "비계는 단순한 물리적 존재가 아니라, 가상 세계와 현실 세계를 연결하는 다리 역할을 합니다. 이는 마치 마이크로소프트 오픈스에서 제작된 작은 종이 집게처럼, 그 안에 있는 인간이 실제 삶과 디지털 시대의 두 가지 차이를 이해하고 소통할 수 있게 돕습니다. 비계의 본질은 단순한 기술적 구현을 넘어, 인간의 존재감을 확장시키는 핵심 요소로 작용하며, 우리는 이 도구와 함께 현실과 가상 세계를 하나의 연속체로 경험하게 됩니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 842507200,
+    "load_duration": 4147800,
+    "prompt_eval_count": 109,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 33265000,
+    "eval_count": 107,
+    "eval_duration": 799427000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794763408.169428,
+      "nvidia_smi": {
+        "timestamp_unix": 1794763408.1694374,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 43,
+            "mem_util_pct": 17,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794763408.1815774,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.26953125,
+        "vms_mib": 66.4609375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 30901407,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9013.43359375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.26953125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8965.6484375,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794763408.20559,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794763409.0680406,
+      "nvidia_smi": {
+        "timestamp_unix": 1794763409.0680475,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 42,
+            "mem_util_pct": 17,
+            "power_w": 64.801,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794763409.0865161,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.26953125,
+        "vms_mib": 66.4609375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 30902042,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9013.43359375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.26953125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8965.6484375,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794763409.1119878,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794763408.2087402,
+      "response_received_unix": 1794763409.067921,
+      "first_byte_unix": 1794763409.0677803,
+      "total_wall_ms": 859.1806888580322,
+      "queue_wait_ms": 859.0400218963623,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:23:29 GMT",
+        "Content-Length": "903",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794763409.1151116,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794763408.2086134
+    }
+  },
+  "wall_clock_unix": 1794763409.1151116
+}

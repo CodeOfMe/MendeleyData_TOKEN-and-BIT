@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0173",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\n子育てが親子どちらにとっても得にならないと判断する夫婦もいるでしょう。\n\n/no_think",
+    "source_text": "子育てが親子どちらにとっても得にならないと判断する夫婦もいるでしょう。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "子育ては単なる育児ではなく、家族の絆を深めるための重要なプロセスであると同時に、親の負担や時間の無駄遣いといった側面も無視できない。夫婦が「子育てができない」と判断するのは、決して簡単なことではない。多くの家庭では、育児の負担が過度に重く、結果として親の精神的・身体的健康を損なうケースが目立ちる。例えば、夜遅くまで家事をしたり、子供の遊び時間を削ったりする選択は、長期的には子どもの学習意欲や自己肯定感に悪影響を与える可能性がある。こうした現象は、単なる「時間の不足」ではなく、育児の質そのものが低下していることを示唆している。夫婦が「子育てを楽しくする方法」を探すことは、単なる効率化ではなく、家族全体の幸福を守るための必須のステップである。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 585895500,
+    "load_duration": 4456900,
+    "prompt_eval_duration": 4661000,
+    "eval_duration": 563730000,
+    "eval_count": 213,
+    "prompt_eval_count": 85,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:21:12.4662658Z",
+    "message": {
+      "role": "assistant",
+      "content": "子育ては単なる育児ではなく、家族の絆を深めるための重要なプロセスであると同時に、親の負担や時間の無駄遣いといった側面も無視できない。夫婦が「子育てができない」と判断するのは、決して簡単なことではない。多くの家庭では、育児の負担が過度に重く、結果として親の精神的・身体的健康を損なうケースが目立ちる。例えば、夜遅くまで家事をしたり、子供の遊び時間を削ったりする選択は、長期的には子どもの学習意欲や自己肯定感に悪影響を与える可能性がある。こうした現象は、単なる「時間の不足」ではなく、育児の質そのものが低下していることを示唆している。夫婦が「子育てを楽しくする方法」を探すことは、単なる効率化ではなく、家族全体の幸福を守るための必須のステップである。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 585895500,
+    "load_duration": 4456900,
+    "prompt_eval_count": 85,
+    "prompt_eval_cached_count": 81,
+    "prompt_eval_duration": 4661000,
+    "eval_count": 213,
+    "eval_duration": 563730000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741671.8203144,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741671.820325,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 22,
+            "mem_util_pct": 9,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741671.8365471,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.48828125,
+        "vms_mib": 66.03515625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11931781,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1962.37890625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.48828125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1915.37890625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741671.861229,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741672.4671755,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741672.4671836,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 77.034,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741672.4799366,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.48828125,
+        "vms_mib": 66.03515625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11932919,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1962.37890625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.48828125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1915.37890625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741672.5039957,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741671.8647475,
+      "response_received_unix": 1794741672.4670637,
+      "first_byte_unix": 1794741672.466924,
+      "total_wall_ms": 602.31614112854,
+      "queue_wait_ms": 602.1764278411865,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:21:12 GMT",
+        "Content-Length": "1307",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741672.5082068,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741671.8646233
+    }
+  },
+  "wall_clock_unix": 1794741672.5082068
+}

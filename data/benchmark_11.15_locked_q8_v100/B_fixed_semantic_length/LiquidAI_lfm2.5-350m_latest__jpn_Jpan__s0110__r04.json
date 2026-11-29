@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0110",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\n宇宙にある人工衛星は通話を受信して、ほぼ瞬時にそれを反映します。\n\n/no_think",
+    "source_text": "宇宙にある人工衛星は通話を受信して、ほぼ瞬時にそれを反映します。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "宇宙の広大な空間で、人工衛星は常に通信網を通じて地球と繋がれています。彼らは光速で移動し、瞬時に映像や音声を送受信することで、世界中の人々とリアルタイムで情報を共有しています。この技術は、災害時の緊急通報や気象予測の迅速な更新など、生命維持に不可欠な役割を果たしています。さらに、衛星は地球の地形や気候変動を監視し、環境保護活動にも貢献しています。人工衛星は単なる情報の伝達手段ではなく、人類が宇宙という未知の領域を理解し、共存するための鍵となっているのです。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 454964900,
+    "load_duration": 4952900,
+    "prompt_eval_duration": 4656000,
+    "eval_duration": 430629000,
+    "eval_count": 165,
+    "prompt_eval_count": 88,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:18:17.1392797Z",
+    "message": {
+      "role": "assistant",
+      "content": "宇宙の広大な空間で、人工衛星は常に通信網を通じて地球と繋がれています。彼らは光速で移動し、瞬時に映像や音声を送受信することで、世界中の人々とリアルタイムで情報を共有しています。この技術は、災害時の緊急通報や気象予測の迅速な更新など、生命維持に不可欠な役割を果たしています。さらに、衛星は地球の地形や気候変動を監視し、環境保護活動にも貢献しています。人工衛星は単なる情報の伝達手段ではなく、人類が宇宙という未知の領域を理解し、共存するための鍵となっているのです。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 454964900,
+    "load_duration": 4952900,
+    "prompt_eval_count": 88,
+    "prompt_eval_cached_count": 84,
+    "prompt_eval_duration": 4656000,
+    "eval_count": 165,
+    "eval_duration": 430629000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741496.617003,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741496.6170108,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 47,
+            "mem_util_pct": 20,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741496.6341376,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.35546875,
+        "vms_mib": 66.01171875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11652415,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1769.73828125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.35546875,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1722.87109375,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741496.6576452,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741497.1401496,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741497.1401577,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 52,
+            "mem_util_pct": 21,
+            "power_w": 62.938,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741497.1654403,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.6640625,
+        "vms_mib": 66.35546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11653489,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1770.046875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.6640625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1722.87109375,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741497.1898184,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741496.660717,
+      "response_received_unix": 1794741497.1400416,
+      "first_byte_unix": 1794741497.1399064,
+      "total_wall_ms": 479.3245792388916,
+      "queue_wait_ms": 479.189395904541,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:18:17 GMT",
+        "Content-Length": "1028",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741497.1931202,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741496.660597
+    }
+  },
+  "wall_clock_unix": 1794741497.1931202
+}

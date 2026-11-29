@@ -1,0 +1,152 @@
+{
+  "dataset": "A_server_new_2026-11-08",
+  "created_at": "2026-11-08T16:27:06",
+  "run_id": "6ba4cab13a754824b8290690a6c1d699",
+  "cell": "A_rerun_capped256_c1",
+  "model": "strata-iq2-xs",
+  "endpoint": "https://<SERVER_HOST>/v1/chat/completions",
+  "started_at": "2026-11-08T11:59:55+0800",
+  "first_block": "2026-11-08T12:01:57",
+  "last_block_end": "2026-11-08T15:47:50",
+  "blocks": 64,
+  "rounds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "languages": [
+    "deu_Latn",
+    "eng_Latn",
+    "fra_Latn",
+    "jpn_Jpan",
+    "kor_Hang",
+    "rus_Cyrl",
+    "spa_Latn",
+    "zho_Hans"
+  ],
+  "requests": {
+    "active": 2695,
+    "status": {
+      "ok": 2690,
+      "timeout": 3,
+      "http_error": 2
+    }
+  },
+  "engine": {
+    "model": "qwen3.8-flash-next-IQ2_XS",
+    "max_context": 131072,
+    "images": false,
+    "version": "0.1.47",
+    "logit_bias": 1,
+    "context": 131072,
+    "kv": "k8v4",
+    "kv_resident": 20480,
+    "expert_slots": 7064,
+    "expert_cache_mib": 9689,
+    "expert_slots_primary": 7064,
+    "expert_cache_primary_mib": 9689,
+    "spec": 6,
+    "mtp_max": 4,
+    "lookup": 3,
+    "vram_free_mib": 995,
+    "cvec": 0,
+    "arena_mib": 33812,
+    "pool_workers": 16,
+    "pcie_frac": "0.34",
+    "spec_min_p": "0.50",
+    "conversation_cache_mib": 0,
+    "conversation_cache_slots": 4,
+    "conversation_cache_min_free_mib": 2560,
+    "conversation_cache_min_tokens": 0,
+    "tail_role_token": -1,
+    "vram_elastic": 0,
+    "prefill_cap": 17920,
+    "prefill_stages": 1,
+    "stream_all_min": 1024,
+    "prefill_pipe": 0,
+    "engine": "0.1.47"
+  },
+  "hardware_static": {
+    "gpu_name": "Tesla V100-SXM2-16GB",
+    "gpu_count": 1,
+    "cpu_name": "Intel(R) Xeon(R) CPU E5-2699 v3 @ 2.30GHz",
+    "cores": 18,
+    "threads": 36,
+    "psutil": true
+  },
+  "validation": {
+    "run": "runs/11.8.bit.rerun.A.20261108-115650",
+    "capture": "<PROJECT_ROOT>/captures/11.8.bit.rerun.A.20261108-115650",
+    "blocks": 64,
+    "rounds": {
+      "1": 8,
+      "2": 8,
+      "3": 8,
+      "4": 8,
+      "5": 8,
+      "6": 8,
+      "7": 8,
+      "8": 8
+    },
+    "since_values": [
+      1794039983.932
+    ],
+    "long_requests": [],
+    "gpu_temp_max": 56.0,
+    "problems": [],
+    "ok": true
+  },
+  "inventory": {
+    "client_run": {
+      "files": 270,
+      "bytes": 125214364
+    },
+    "server_metrics": {
+      "files": 2,
+      "bytes": 73734838
+    },
+    "server_monitor": {
+      "files": 7,
+      "bytes": 13145283
+    },
+    "analysis": {
+      "files": 7,
+      "bytes": 201863
+    },
+    "logs": {
+      "files": 2,
+      "bytes": 45425
+    },
+    "scripts": {
+      "files": 14,
+      "bytes": 127134
+    }
+  },
+  "sources": {
+    "client_ledger": "experiments/loadtest/runs/11.8.bit.rerun.A.20261108-115650",
+    "server_metrics": "captures/11.8.bit.rerun.A.20261108-115650",
+    "server_monitor": "<PROJECT_ROOT>/token-bit-fuwuqi-A/token-bit/11.8.new.A",
+    "analysis": "analysis/11.8.bit.rerun.A"
+  },
+  "excluded_old_data": [
+    "archive/TOKENBIT_2026-11-07_legacy-main_A-C-D-B_v1 (old A/C/D/B client runs, /metrics, analysis)",
+    "archive/TOKENBIT_2026-11-07_legacy-server-monitor_v1 (old server monitor snapshot)",
+    "archive/TOKENBIT_2026-11-07_to_2026-11-08_server-monitor-pretopup_v1 (pre-top-up monitor CSVs)",
+    "archive/TOKENBIT_2026-11-07_preliminary-pilot_v0 (pre-main pilots and failed attempts)",
+    "archive/TOKENBIT_2026-10-31_locked-q8-capacity_v0 (2026-10-31 old analysis)",
+    "archive/TOKENBIT_2026-11-08_A-legacy-plus-rerun_merged_v1 (old+new merged sensitivity dataset)"
+  ],
+  "notes": [
+    "Only the 2026-11-08 A rerun and its server-side monitor are included.",
+    "Server monitor requests.csv contains 15 s probes, not the A experiment requests.",
+    "machine_est_w is an estimate: GPU measured + CPU estimate + 45 W baseline.",
+    "The engine does not honour min_tokens/ignore_eos; cell A is capped256, not fixed 256.",
+    "All timestamps are Asia/Shanghai (UTC+08:00).",
+    "Old data was not deleted; it is simply not copied into this folder."
+  ]
+}

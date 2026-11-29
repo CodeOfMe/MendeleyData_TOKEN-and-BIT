@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "spa_Latn",
+  "sample_id": "s0071",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Escriba aproximadamente 256 caracteres de texto en español sobre el tema implícito de la siguiente oración. No agregue saludos ni explicaciones, solo el párrafo:\n\nSe conocen distintos métodos para purificar el agua, algunos atacan más eficazmente a ciertas amenazas concretas.\n\n/no_think",
+    "source_text": "Se conocen distintos métodos para purificar el agua, algunos atacan más eficazmente a ciertas amenazas concretas."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "La eficacia de los métodos de purificación del agua varía según la naturaleza de las sustancias que se buscan eliminar. Algunos métodos, como la filtración, son más efectivos contra impurezas físicas y orgánicas, mientras que otros, como la desinfección química, son más adecuados para eliminar bacterias y virus.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 261941000,
+    "load_duration": 4715500,
+    "prompt_eval_duration": 3849000,
+    "eval_duration": 249392000,
+    "eval_count": 81,
+    "prompt_eval_count": 106,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T08:46:43.2839776Z",
+    "message": {
+      "role": "assistant",
+      "content": "La eficacia de los métodos de purificación del agua varía según la naturaleza de las sustancias que se buscan eliminar. Algunos métodos, como la filtración, son más efectivos contra impurezas físicas y orgánicas, mientras que otros, como la desinfección química, son más adecuados para eliminar bacterias y virus."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 261941000,
+    "load_duration": 4715500,
+    "prompt_eval_count": 106,
+    "prompt_eval_cached_count": 105,
+    "prompt_eval_duration": 3849000,
+    "eval_count": 81,
+    "eval_duration": 249392000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794818802.9633348,
+      "nvidia_smi": {
+        "timestamp_unix": 1794818802.9633436,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 80,
+            "mem_util_pct": 60,
+            "power_w": 58.131,
+            "temp_c": 52,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794818802.9786527,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.28515625,
+        "vms_mib": 65.9296875,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 2941921,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2218.140625,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.28515625,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2171.69140625,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794818802.998933,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794818803.284999,
+      "nvidia_smi": {
+        "timestamp_unix": 1794818803.2850168,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 85.78,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794818803.3076508,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.35546875,
+        "vms_mib": 66.015625,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 2942428,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2218.2109375,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.35546875,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2171.69140625,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794818803.3281908,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794818803.000458,
+      "response_received_unix": 1794818803.284893,
+      "first_byte_unix": 1794818803.284759,
+      "total_wall_ms": 284.4350337982178,
+      "queue_wait_ms": 284.3010425567627,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 08:46:43 GMT",
+        "Content-Length": "648",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794818803.3295524,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794818803.0003405
+    }
+  },
+  "wall_clock_unix": 1794818803.3295524
+}

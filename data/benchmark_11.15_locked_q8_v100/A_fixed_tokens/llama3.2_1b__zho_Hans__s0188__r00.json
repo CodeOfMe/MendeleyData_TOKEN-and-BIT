@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0188",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请用中文继续下面这句话，写成一段简短的文字：\n\n例如，世界上最常见的静态图像摄影格式是 35mm 格式，这是胶片电影时代末期占主导地位的电影尺寸。\n\n/no_think",
+    "source_text": "例如，世界上最常见的静态图像摄影格式是 35mm 格式，这是胶片电影时代末期占主导地位的电影尺寸。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "我可以继续写成一段简短的文字，描述静态图像摄影的发展。\n\n例如，世界上最常见的静态图像摄影格式是 35mm 格式，这是胶片电影时代末期占主导地位的电影尺寸。随着摄影技术的进步，其他格式如35毫米超16mm、35毫米超35mm、35毫米超120mm等也开始被采用。这些格式虽然比传统的35毫米格拉格格式更小，但仍然具有相对较好的图像质量和稳定性。\n\n在20世纪后半叶，其他格式如16毫米格拉格、8毫米格拉格等开始被采用。16毫米格拉格格式是世界上最早使用的静态图像摄影格式之一，尤其是在电影和电视摄影领域。它的图像质量较好，适合于电影和电视制作。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 686427000,
+    "load_duration": 4592600,
+    "prompt_eval_duration": 9261000,
+    "eval_duration": 660272000,
+    "eval_count": 210,
+    "prompt_eval_count": 91,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:35:22.9577665Z",
+    "message": {
+      "role": "assistant",
+      "content": "我可以继续写成一段简短的文字，描述静态图像摄影的发展。\n\n例如，世界上最常见的静态图像摄影格式是 35mm 格式，这是胶片电影时代末期占主导地位的电影尺寸。随着摄影技术的进步，其他格式如35毫米超16mm、35毫米超35mm、35毫米超120mm等也开始被采用。这些格式虽然比传统的35毫米格拉格格式更小，但仍然具有相对较好的图像质量和稳定性。\n\n在20世纪后半叶，其他格式如16毫米格拉格、8毫米格拉格等开始被采用。16毫米格拉格格式是世界上最早使用的静态图像摄影格式之一，尤其是在电影和电视摄影领域。它的图像质量较好，适合于电影和电视制作。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 686427000,
+    "load_duration": 4592600,
+    "prompt_eval_count": 91,
+    "prompt_eval_cached_count": 44,
+    "prompt_eval_duration": 9261000,
+    "eval_count": 210,
+    "eval_duration": 660272000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794767722.2009165,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767722.2009244,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 70,
+            "mem_util_pct": 53,
+            "power_w": 59.084,
+            "temp_c": 51,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767722.2132967,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.9140625,
+        "vms_mib": 67.046875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34341172,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1854.15625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.9140625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1805.72265625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767722.2374496,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794767722.95881,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767722.9588218,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 92.227,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767722.978457,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.0390625,
+        "vms_mib": 67.1875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34342294,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1858.56640625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.0390625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1810.0078125,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767723.0030198,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794767722.2407048,
+      "response_received_unix": 1794767722.958682,
+      "first_byte_unix": 1794767722.9585485,
+      "total_wall_ms": 717.9772853851318,
+      "queue_wait_ms": 717.843770980835,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:35:22 GMT",
+        "Content-Length": "1066",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794767723.0064607,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794767722.2405872
+    }
+  },
+  "wall_clock_unix": 1794767723.0064607
+}

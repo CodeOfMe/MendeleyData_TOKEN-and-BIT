@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3:0.6b-q8",
+  "language": "kor_Hang",
+  "sample_id": "s0143",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장을 한국어로 이어서 짧은 단락으로 작성해 주세요.\n\n대피라미드는 파라오 쿠푸를 기리기 위해 만들어졌고 더 작은 피라미드들과 무덤, 신전은 쿠푸의 아내와 가족들을 기념하여 지어졌다.\n\n/no_think",
+    "source_text": "대피라미드는 파라오 쿠푸를 기리기 위해 만들어졌고 더 작은 피라미드들과 무덤, 신전은 쿠푸의 아내와 가족들을 기념하여 지어졌다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "대피라미드는 파라오 쿠푸를 기리기 위해 만들어졌고, 더 작은 피라미드와 무덤, 신전은 쿠푸의 아내와 가족들을 기념하여 지어졌다.",
+  "ollama": {
+    "model": "qwen3:0.6b-q8",
+    "total_duration": 192779200,
+    "load_duration": 4636800,
+    "prompt_eval_duration": 3971000,
+    "eval_duration": 176138000,
+    "eval_count": 56,
+    "prompt_eval_count": 100,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3:0.6b-q8",
+    "created_at": "2026-11-15T12:15:48.3710493Z",
+    "message": {
+      "role": "assistant",
+      "content": "대피라미드는 파라오 쿠푸를 기리기 위해 만들어졌고, 더 작은 피라미드와 무덤, 신전은 쿠푸의 아내와 가족들을 기념하여 지어졌다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 192779200,
+    "load_duration": 4636800,
+    "prompt_eval_count": 100,
+    "prompt_eval_cached_count": 99,
+    "prompt_eval_duration": 3971000,
+    "eval_count": 56,
+    "eval_duration": 176138000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794744948.138725,
+      "nvidia_smi": {
+        "timestamp_unix": 1794744948.1387336,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 19,
+            "power_w": 57.732,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794744948.15099,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.92578125,
+        "vms_mib": 66.41015625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16380720,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8828.81640625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.92578125,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8781.37890625,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794744948.1744354,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794744948.3719082,
+      "nvidia_smi": {
+        "timestamp_unix": 1794744948.3719158,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 42,
+            "mem_util_pct": 16,
+            "power_w": 99.183,
+            "temp_c": 50,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794744948.3836188,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.03515625,
+        "vms_mib": 66.51171875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16381074,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8828.92578125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.03515625,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8781.37890625,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794744948.408049,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794744948.177551,
+      "response_received_unix": 1794744948.3718023,
+      "first_byte_unix": 1794744948.37167,
+      "total_wall_ms": 194.25129890441895,
+      "queue_wait_ms": 194.11897659301758,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 12:15:48 GMT",
+        "Content-Length": "501",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794744948.4111564,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794744948.1774335
+    }
+  },
+  "wall_clock_unix": 1794744948.4111564
+}

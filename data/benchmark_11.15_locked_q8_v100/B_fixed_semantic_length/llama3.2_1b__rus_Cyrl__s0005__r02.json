@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "rus_Cyrl",
+  "sample_id": "s0005",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Пожалуйста, напишите примерно 256 символов текста на русском языке по теме, подразумеваемой следующим предложением. Без приветствий и пояснений, только сам абзац:\n\nХарактеристики, которые определяют субкультуру как отдельную, могут быть лингвистическими, эстетическими, религиозными, политическими, сексуальными, географическими или сочетанием факторов.\n\n/no_think",
+    "source_text": "Характеристики, которые определяют субкультуру как отдельную, могут быть лингвистическими, эстетическими, религиозными, политическими, сексуальными, географическими или сочетанием факторов."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Субкультура - это группа людей, которые имеют общий интерес, ценность или убеждение, что делает их отличной от других. Характеристиками, которые определяют субкультуру, могут быть разные, но часто они связаны с лингвистическими, эстетическими, религиозными, политическими, сексуальными или географическими аспектами. Например, у бiker субкультуры часто есть лингвистические аспекты, связанные с motorcycles, а у феминисток субкультура может быть религиозным или политическим направлением. У сексуальных субкультур может быть географический аспект, связанный с конкретной местностью или сообществом.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 575376600,
+    "load_duration": 4466400,
+    "prompt_eval_duration": 4553000,
+    "eval_duration": 545825000,
+    "eval_count": 174,
+    "prompt_eval_count": 142,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T09:15:02.662617Z",
+    "message": {
+      "role": "assistant",
+      "content": "Субкультура - это группа людей, которые имеют общий интерес, ценность или убеждение, что делает их отличной от других. Характеристиками, которые определяют субкультуру, могут быть разные, но часто они связаны с лингвистическими, эстетическими, религиозными, политическими, сексуальными или географическими аспектами. Например, у бiker субкультуры часто есть лингвистические аспекты, связанные с motorcycles, а у феминисток субкультура может быть религиозным или политическим направлением. У сексуальных субкультур может быть географический аспект, связанный с конкретной местностью или сообществом."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 575376600,
+    "load_duration": 4466400,
+    "prompt_eval_count": 142,
+    "prompt_eval_cached_count": 141,
+    "prompt_eval_duration": 4553000,
+    "eval_count": 174,
+    "eval_duration": 545825000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794820502.0265365,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820502.0265448,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 59,
+            "mem_util_pct": 45,
+            "power_w": 59.004,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820502.0452359,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.71484375,
+        "vms_mib": 65.171875,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5188592,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 7120.1328125,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.71484375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7074.25390625,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820502.0652635,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794820502.6636784,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820502.6636865,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 80,
+            "mem_util_pct": 61,
+            "power_w": 97.364,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820502.6821346,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.7265625,
+        "vms_mib": 65.171875,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5189594,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 7129.99609375,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.7265625,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7084.10546875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820502.7043114,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794820502.066778,
+      "response_received_unix": 1794820502.6635516,
+      "first_byte_unix": 1794820502.6634095,
+      "total_wall_ms": 596.773624420166,
+      "queue_wait_ms": 596.6315269470215,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 09:15:02 GMT",
+        "Content-Length": "1414",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794820502.7056708,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794820502.0666552
+    }
+  },
+  "wall_clock_unix": 1794820502.7056708
+}

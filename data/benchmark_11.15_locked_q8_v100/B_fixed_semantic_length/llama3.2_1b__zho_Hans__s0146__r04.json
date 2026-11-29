@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0146",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n投票存在两极分化的情况，29% 的受访者认为澳大利亚应该尽快成立共和国，31% 的人则认为澳大利亚永远不应该成立共和国。\n\n/no_think",
+    "source_text": "投票存在两极分化的情况，29% 的受访者认为澳大利亚应该尽快成立共和国，31% 的人则认为澳大利亚永远不应该成立共和国。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "澳大利亚的政治立场和观点在各个方面存在着极端的分化。其中，29% 的受访者认为澳大利亚应该尽快建立共和国，认为这种方式可以实现更大的自主权和自由。他们认为，澳大利亚的政治体系过于依赖于外部的经济和政治力量，应该通过建立自己的共和国来实现更大的自决。\n\n另一方面，31% 的人则认为澳大利亚永远不应该建立共和国。他们认为，澳大利亚的政治体系已经足够成熟，应该继续保持其现有的形式。他们认为，建立共和国会带来不必要的风险和挑战，会损害澳大利亚的经济和社会稳定。\n\n这两种观点之间存在着明显的差异，表明了澳大利亚的政治立场和观点在各个方面存在着极端的分化。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 640043100,
+    "load_duration": 4773400,
+    "prompt_eval_duration": 4357000,
+    "eval_duration": 619932000,
+    "eval_count": 198,
+    "prompt_eval_count": 113,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:48:03.6157409Z",
+    "message": {
+      "role": "assistant",
+      "content": "澳大利亚的政治立场和观点在各个方面存在着极端的分化。其中，29% 的受访者认为澳大利亚应该尽快建立共和国，认为这种方式可以实现更大的自主权和自由。他们认为，澳大利亚的政治体系过于依赖于外部的经济和政治力量，应该通过建立自己的共和国来实现更大的自决。\n\n另一方面，31% 的人则认为澳大利亚永远不应该建立共和国。他们认为，澳大利亚的政治体系已经足够成熟，应该继续保持其现有的形式。他们认为，建立共和国会带来不必要的风险和挑战，会损害澳大利亚的经济和社会稳定。\n\n这两种观点之间存在着明显的差异，表明了澳大利亚的政治立场和观点在各个方面存在着极端的分化。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 640043100,
+    "load_duration": 4773400,
+    "prompt_eval_count": 113,
+    "prompt_eval_cached_count": 112,
+    "prompt_eval_duration": 4357000,
+    "eval_count": 198,
+    "eval_duration": 619932000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794772082.9125085,
+      "nvidia_smi": {
+        "timestamp_unix": 1794772082.912519,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 65,
+            "mem_util_pct": 49,
+            "power_w": 61.342,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794772082.9324572,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.04296875,
+        "vms_mib": 66.32421875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39927188,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4040.6953125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.04296875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3993.12890625,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794772082.956424,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794772083.616852,
+      "nvidia_smi": {
+        "timestamp_unix": 1794772083.6168602,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 99.389,
+            "temp_c": 59,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794772083.6345127,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.04296875,
+        "vms_mib": 66.32421875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39928221,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4040.6953125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.04296875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3993.12890625,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794772083.658446,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794772082.95977,
+      "response_received_unix": 1794772083.6167285,
+      "first_byte_unix": 1794772083.6165864,
+      "total_wall_ms": 656.9585800170898,
+      "queue_wait_ms": 656.8164825439453,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:48:03 GMT",
+        "Content-Length": "1129",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794772083.6618454,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794772082.9596462
+    }
+  },
+  "wall_clock_unix": 1794772083.6618454
+}

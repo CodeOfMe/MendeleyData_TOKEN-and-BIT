@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "kor_Hang",
+  "sample_id": "s0113",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n아쉽게도, 좀 더 새로운 필기 방식이 등장하면서 연필을 덜 사용하게 되고, 연필은 덜 중요한 위치로 밀려났다.\n\n/no_think",
+    "source_text": "아쉽게도, 좀 더 새로운 필기 방식이 등장하면서 연필을 덜 사용하게 되고, 연필은 덜 중요한 위치로 밀려났다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "연필의 중요성은 여전히 교육 현장에서 가장 핵심적인 도구로 자리 잡았습니다. 그러나 최근 몇 년간 필기 방식의 급격한 변화와 함께, 학생들의 생활 습관과 학습 효율에 대한 새로운 요구가 등장했습니다. 이로 인해 연필 사용 빈도가 증가하고, 그 역할이 더욱 부각되는 경향이 나타났습니다. 특히 현대 교육 환경에서 연필은 단순한 수식 도구로 넘어선다는 인식도 높아지고 있습니다. 이러한 변화는 필기 방식의 진보와 밀접하게 연결되어 있으며, 학생들의 일상생활과 학습 과정에서 연필의 위치가 점차 이동하고 있음을 시사합니다.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1006748800,
+    "load_duration": 4460900,
+    "prompt_eval_duration": 24302000,
+    "eval_duration": 973171000,
+    "eval_count": 131,
+    "prompt_eval_count": 99,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:23:52.7783343Z",
+    "message": {
+      "role": "assistant",
+      "content": "연필의 중요성은 여전히 교육 현장에서 가장 핵심적인 도구로 자리 잡았습니다. 그러나 최근 몇 년간 필기 방식의 급격한 변화와 함께, 학생들의 생활 습관과 학습 효율에 대한 새로운 요구가 등장했습니다. 이로 인해 연필 사용 빈도가 증가하고, 그 역할이 더욱 부각되는 경향이 나타났습니다. 특히 현대 교육 환경에서 연필은 단순한 수식 도구로 넘어선다는 인식도 높아지고 있습니다. 이러한 변화는 필기 방식의 진보와 밀접하게 연결되어 있으며, 학생들의 일상생활과 학습 과정에서 연필의 위치가 점차 이동하고 있음을 시사합니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1006748800,
+    "load_duration": 4460900,
+    "prompt_eval_count": 99,
+    "prompt_eval_cached_count": 95,
+    "prompt_eval_duration": 24302000,
+    "eval_count": 131,
+    "eval_duration": 973171000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794763431.7275193,
+      "nvidia_smi": {
+        "timestamp_unix": 1794763431.7275276,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 40,
+            "mem_util_pct": 16,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794763431.7427874,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.29296875,
+        "vms_mib": 66.4765625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 30917434,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9009.6640625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.29296875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8961.85546875,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794763431.7677271,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794763432.77951,
+      "nvidia_smi": {
+        "timestamp_unix": 1794763432.7795177,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 43,
+            "mem_util_pct": 17,
+            "power_w": 72.706,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794763432.790407,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.29296875,
+        "vms_mib": 66.4765625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 30918163,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9009.6640625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.29296875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8961.85546875,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794763432.815089,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794763431.771022,
+      "response_received_unix": 1794763432.7794018,
+      "first_byte_unix": 1794763432.7792685,
+      "total_wall_ms": 1008.3796977996826,
+      "queue_wait_ms": 1008.2464218139648,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:23:52 GMT",
+        "Content-Length": "1038",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794763432.8184237,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794763431.7708516
+    }
+  },
+  "wall_clock_unix": 1794763432.8184237
+}

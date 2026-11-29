@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0148",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请用中文继续下面这句话，写成一段简短的文字：\n\n宇宙中的一切都由物质构成，而所有的物质都由被称为原子的微小粒子组成。\n\n/no_think",
+    "source_text": "宇宙中的一切都由物质构成，而所有的物质都由被称为原子的微小粒子组成。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "在宇宙中，所有的物质都由一个基本的物质 called 原子 组成。原子是微小的粒子，它们的构成决定了所有的物质的性质。原子中有三个主要组成部分：氢原子（H）、氧原子（O）和氦原子（He）。这些原子通过与其他原子形成复合物来构成各种物质。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 313905400,
+    "load_duration": 4588300,
+    "prompt_eval_duration": 3651000,
+    "eval_duration": 300641000,
+    "eval_count": 97,
+    "prompt_eval_count": 82,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:34:16.9619792Z",
+    "message": {
+      "role": "assistant",
+      "content": "在宇宙中，所有的物质都由一个基本的物质 called 原子 组成。原子是微小的粒子，它们的构成决定了所有的物质的性质。原子中有三个主要组成部分：氢原子（H）、氧原子（O）和氦原子（He）。这些原子通过与其他原子形成复合物来构成各种物质。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 313905400,
+    "load_duration": 4588300,
+    "prompt_eval_count": 82,
+    "prompt_eval_cached_count": 81,
+    "prompt_eval_duration": 3651000,
+    "eval_count": 97,
+    "eval_duration": 300641000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794767656.5929003,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767656.5929086,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 40,
+            "mem_util_pct": 30,
+            "power_w": 59.56,
+            "temp_c": 52,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767656.604057,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.86328125,
+        "vms_mib": 67.0,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34268419,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1719.74609375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.86328125,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1671.36328125,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767656.6278985,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794767656.9629238,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767656.9629316,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 106.31,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767656.976936,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.91796875,
+        "vms_mib": 67.0703125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34268986,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1719.80078125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.91796875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1671.36328125,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767657.0010934,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794767656.631159,
+      "response_received_unix": 1794767656.9628096,
+      "first_byte_unix": 1794767656.9626815,
+      "total_wall_ms": 331.6504955291748,
+      "queue_wait_ms": 331.52246475219727,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:34:16 GMT",
+        "Content-Length": "649",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794767657.004345,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794767656.631042
+    }
+  },
+  "wall_clock_unix": 1794767657.004345
+}

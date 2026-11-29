@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "kor_Hang",
+  "sample_id": "s0065",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n문명이라는 단어는 '시민답다'를 뜻하는 라틴어 시빌리스(civilis), 시민을 뜻하는 라틴어 시비스(civis), 그리고 도시 혹은 도시 주를 뜻하는 라틴어 시비타스(citavas)에서 비롯된 것으로 사회의 규모를 정의합니다.\n\n/no_think",
+    "source_text": "문명이라는 단어는 '시민답다'를 뜻하는 라틴어 시빌리스(civilis), 시민을 뜻하는 라틴어 시비스(civis), 그리고 도시 혹은 도시 주를 뜻하는 라틴어 시비타스(citavas)에서 비롯된 것으로 사회의 규모를 정의합니다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "문명은 사회의 규모를 결정하는 중요한 요소로, 인간의 행동과 문화가 그 속도와 범위를 형성한다는 점을 강조합니다. 시빌리스는 시민들의 책임과 의식, 시비스는 도시의 중심지나 주요 지역을 의미하며, 이 두 가지 요소가 결합되어 사회의 구조와 기능을 지배합니다. 도시는 인구 밀도가 높고 경제 활동이 활발한 곳으로, 시빌리스와 시비스가 상호작용하는 공간으로서 그 규모를 정의합니다. 이러한 관계는 문명이 어떻게 발전하고 변화하는지를 보여주며, 각 요소가 서로에게 영향을 미치는 복잡한 네트워크를 형성합니다.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 521579300,
+    "load_duration": 4539400,
+    "prompt_eval_duration": 4752000,
+    "eval_duration": 493350000,
+    "eval_count": 185,
+    "prompt_eval_count": 160,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:26:36.9645569Z",
+    "message": {
+      "role": "assistant",
+      "content": "문명은 사회의 규모를 결정하는 중요한 요소로, 인간의 행동과 문화가 그 속도와 범위를 형성한다는 점을 강조합니다. 시빌리스는 시민들의 책임과 의식, 시비스는 도시의 중심지나 주요 지역을 의미하며, 이 두 가지 요소가 결합되어 사회의 구조와 기능을 지배합니다. 도시는 인구 밀도가 높고 경제 활동이 활발한 곳으로, 시빌리스와 시비스가 상호작용하는 공간으로서 그 규모를 정의합니다. 이러한 관계는 문명이 어떻게 발전하고 변화하는지를 보여주며, 각 요소가 서로에게 영향을 미치는 복잡한 네트워크를 형성합니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 521579300,
+    "load_duration": 4539400,
+    "prompt_eval_count": 160,
+    "prompt_eval_cached_count": 156,
+    "prompt_eval_duration": 4752000,
+    "eval_count": 185,
+    "eval_duration": 493350000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741996.38597,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741996.385979,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741996.399578,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.3515625,
+        "vms_mib": 65.90234375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12456742,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2296.125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.3515625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2249.26171875,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741996.4229872,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741996.9662127,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741996.9662209,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 76.931,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741996.9782546,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.3515625,
+        "vms_mib": 65.90234375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12457762,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2296.125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.3515625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2249.26171875,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741997.0020714,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741996.426275,
+      "response_received_unix": 1794741996.9660988,
+      "first_byte_unix": 1794741996.9659646,
+      "total_wall_ms": 539.8237705230713,
+      "queue_wait_ms": 539.6895408630371,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:26:36 GMT",
+        "Content-Length": "1039",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741997.0052752,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741996.426153
+    }
+  },
+  "wall_clock_unix": 1794741997.0052752
+}

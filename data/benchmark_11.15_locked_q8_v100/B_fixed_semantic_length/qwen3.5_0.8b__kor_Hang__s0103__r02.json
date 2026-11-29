@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "kor_Hang",
+  "sample_id": "s0103",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n지구의 강에서 바다로 쏟아져 들어가는 물의 20%는 아마존에서 흘러나온다.\n\n/no_think",
+    "source_text": "지구의 강에서 바다로 쏟아져 들어가는 물의 20%는 아마존에서 흘러나온다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "아마존 강에서 흘러나오는 물은 지구 전체 강수량의 약 20%를 차지하며, 이는 수직적인 강우 패턴과 함께 하천이 바다로 쏟아져 들어가는 주요 원동력이 됩니다. 이 물은 지구의 생태계와 기후 시스템에 필수적인 역할을 하며, 다양한 생물에게 필요한 영양분을 공급하고 대기 순환을 촉진합니다. 또한, 이 흐름은 해안 지역의 습지 형성이나 해양 산성화 현상을 유발하여 지구 환경의 균형을 유지하는 중요한 요소로 작용합니다. 따라서 아마존 강에서의 물 이동은 단순한 자연 현상 이상으로 생태계의 건강과 기후 변화에 직접적인 영향을 미치는 핵심 과정입니다.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1070481700,
+    "load_duration": 4695900,
+    "prompt_eval_duration": 23997000,
+    "eval_duration": 1036527000,
+    "eval_count": 143,
+    "prompt_eval_count": 92,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:22:57.7522449Z",
+    "message": {
+      "role": "assistant",
+      "content": "아마존 강에서 흘러나오는 물은 지구 전체 강수량의 약 20%를 차지하며, 이는 수직적인 강우 패턴과 함께 하천이 바다로 쏟아져 들어가는 주요 원동력이 됩니다. 이 물은 지구의 생태계와 기후 시스템에 필수적인 역할을 하며, 다양한 생물에게 필요한 영양분을 공급하고 대기 순환을 촉진합니다. 또한, 이 흐름은 해안 지역의 습지 형성이나 해양 산성화 현상을 유발하여 지구 환경의 균형을 유지하는 중요한 요소로 작용합니다. 따라서 아마존 강에서의 물 이동은 단순한 자연 현상 이상으로 생태계의 건강과 기후 변화에 직접적인 영향을 미치는 핵심 과정입니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1070481700,
+    "load_duration": 4695900,
+    "prompt_eval_count": 92,
+    "prompt_eval_cached_count": 88,
+    "prompt_eval_duration": 23997000,
+    "eval_count": 143,
+    "eval_duration": 1036527000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794763376.6225178,
+      "nvidia_smi": {
+        "timestamp_unix": 1794763376.6225262,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 29,
+            "mem_util_pct": 11,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794763376.6376672,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.35546875,
+        "vms_mib": 66.625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 30880041,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9016.06640625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.35546875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8968.1953125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794763376.6617236,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794763377.75322,
+      "nvidia_smi": {
+        "timestamp_unix": 1794763377.7532282,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 43,
+            "mem_util_pct": 17,
+            "power_w": 62.895,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794763377.774839,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.20703125,
+        "vms_mib": 66.4609375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 30880910,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9015.91796875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.20703125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8968.1953125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794763377.7994416,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794763376.6649644,
+      "response_received_unix": 1794763377.753102,
+      "first_byte_unix": 1794763377.7529633,
+      "total_wall_ms": 1088.1376266479492,
+      "queue_wait_ms": 1087.998867034912,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:22:57 GMT",
+        "Content-Length": "1073",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794763377.8026705,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794763376.6648407
+    }
+  },
+  "wall_clock_unix": 1794763377.8026705
+}

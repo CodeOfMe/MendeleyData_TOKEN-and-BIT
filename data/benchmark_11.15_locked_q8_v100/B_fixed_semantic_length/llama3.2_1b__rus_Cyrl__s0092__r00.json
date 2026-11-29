@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "rus_Cyrl",
+  "sample_id": "s0092",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Пожалуйста, напишите примерно 256 символов текста на русском языке по теме, подразумеваемой следующим предложением. Без приветствий и пояснений, только сам абзац:\n\nПляжи Норт-Шора (в районе Норт-Харбора) омываются Тихим океаном и тянутся от Лонг-Бэя на севере до Девонпорта на юге.\n\n/no_think",
+    "source_text": "Пляжи Норт-Шора (в районе Норт-Харбора) омываются Тихим океаном и тянутся от Лонг-Бэя на севере до Девонпорта на юге."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Пляжи Норт-Шора, расположенные в районе Норт-Харбора, омываются Тихим океаном, образуя длинные и уединенные beaches. Пляжи тянутся от Лонг-Бэя на севере, где они пересекаются с морским шоссе, а затем продолжают на юге, где они пересекаются с highway 1. Пляжи Норт-Шора известны своей yênливной и уединенной природой, а также ихbeautiful beaches и пешеходные трассы.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 443688900,
+    "load_duration": 5740800,
+    "prompt_eval_duration": 10559000,
+    "eval_duration": 405864000,
+    "eval_count": 129,
+    "prompt_eval_count": 137,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T09:18:41.0234715Z",
+    "message": {
+      "role": "assistant",
+      "content": "Пляжи Норт-Шора, расположенные в районе Норт-Харбора, омываются Тихим океаном, образуя длинные и уединенные beaches. Пляжи тянутся от Лонг-Бэя на севере, где они пересекаются с морским шоссе, а затем продолжают на юге, где они пересекаются с highway 1. Пляжи Норт-Шора известны своей yênливной и уединенной природой, а также ихbeautiful beaches и пешеходные трассы."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 443688900,
+    "load_duration": 5740800,
+    "prompt_eval_count": 137,
+    "prompt_eval_cached_count": 77,
+    "prompt_eval_duration": 10559000,
+    "eval_count": 129,
+    "eval_duration": 405864000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794820720.5110085,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820720.5110168,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 38,
+            "mem_util_pct": 29,
+            "power_w": 59.996,
+            "temp_c": 53,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820720.5384982,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.1875,
+        "vms_mib": 65.65234375,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5462616,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 7692.95703125,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.1875,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7646.60546875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820720.5587394,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794820721.0244956,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820721.024503,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 78.777,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820721.052046,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.4375,
+        "vms_mib": 65.90234375,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5463555,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 7698.2734375,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.4375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 7651.671875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820721.0725555,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794820720.5602155,
+      "response_received_unix": 1794820721.02438,
+      "first_byte_unix": 1794820721.0242417,
+      "total_wall_ms": 464.16449546813965,
+      "queue_wait_ms": 464.02621269226074,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 09:18:41 GMT",
+        "Content-Length": "956",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794820721.073938,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794820720.5600948
+    }
+  },
+  "wall_clock_unix": 1794820721.073938
+}

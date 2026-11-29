@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0057",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n今日、多くの古生物学者は、あるグループの恐竜が生き残り、現在も生きていると信じています。私たちはそれを鳥と呼んでいます。\n\n/no_think",
+    "source_text": "今日、多くの古生物学者は、あるグループの恐竜が生き残り、現在も生きていると信じています。私たちはそれを鳥と呼んでいます。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "恐竜は、世界の恐竜のグループの中で最も古い種です。恐竜は、古い生物学者が見つけたものから、約 150 million 年前から 65 million 年前まで生きていました。恐竜は、鳥や動物の両方に似ているかもしれませんが、鳥の体形や足の形状が異なります。\n\n恐竜は、世界の各地に生えましたが、現在はほとんど見られません。恐竜の生息地は、世界の各地にありますが、特に北米やアジアの森林で見られます。恐竜の足は、動物の足に似ているかもしれませんが、恐竜の体の形状が異なります。\n\n恐竜は、鳥と同じように、食料を食べることができます。恐竜は、鳥の種類や種類を知ることができますが、鳥の種類や種類を知ることができません。恐竜は、鳥の種類や種類を知ることができませんが、鳥の種類や種類を知ることができます。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 823482700,
+    "load_duration": 4871000,
+    "prompt_eval_duration": 4381000,
+    "eval_duration": 800300000,
+    "eval_count": 257,
+    "prompt_eval_count": 93,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:41:48.7667998Z",
+    "message": {
+      "role": "assistant",
+      "content": "恐竜は、世界の恐竜のグループの中で最も古い種です。恐竜は、古い生物学者が見つけたものから、約 150 million 年前から 65 million 年前まで生きていました。恐竜は、鳥や動物の両方に似ているかもしれませんが、鳥の体形や足の形状が異なります。\n\n恐竜は、世界の各地に生えましたが、現在はほとんど見られません。恐竜の生息地は、世界の各地にありますが、特に北米やアジアの森林で見られます。恐竜の足は、動物の足に似ているかもしれませんが、恐竜の体の形状が異なります。\n\n恐竜は、鳥と同じように、食料を食べることができます。恐竜は、鳥の種類や種類を知ることができますが、鳥の種類や種類を知ることができません。恐竜は、鳥の種類や種類を知ることができませんが、鳥の種類や種類を知ることができます。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 823482700,
+    "load_duration": 4871000,
+    "prompt_eval_count": 93,
+    "prompt_eval_cached_count": 92,
+    "prompt_eval_duration": 4381000,
+    "eval_count": 257,
+    "eval_duration": 800300000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794768107.8659682,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768107.865977,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 25,
+            "mem_util_pct": 19,
+            "power_w": 60.867,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768107.8839161,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.77734375,
+        "vms_mib": 66.9140625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34882296,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3296.234375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.77734375,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3247.9375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768107.9084504,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794768108.7677963,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768108.7678044,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 63,
+            "power_w": 89.802,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768108.7900155,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.77734375,
+        "vms_mib": 66.9140625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34883611,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3307.1484375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.77734375,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3258.8515625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768108.814382,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794768107.9119222,
+      "response_received_unix": 1794768108.767668,
+      "first_byte_unix": 1794768108.7675369,
+      "total_wall_ms": 855.745792388916,
+      "queue_wait_ms": 855.6146621704102,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:41:48 GMT",
+        "Content-Length": "1315",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794768108.817527,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794768107.911798
+    }
+  },
+  "wall_clock_unix": 1794768108.817527
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "zho_Hans",
+  "sample_id": "s0080",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n钙、钾等元素属于金属，银和金等元素当然也是金属。\n\n/no_think",
+    "source_text": "钙、钾等元素属于金属，银和金等元素当然也是金属。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "钙钾等元素属于金属族，银和金则属于贵金属族。它们的化学性质与金属相似，表现出较高的导电性和耐腐蚀性。钙钾在电解质中表现出优异的离子传输能力，而银和金则因其卓越的耐腐蚀性能而被广泛应用于电子器件和医疗设备中。金属的独特性体现在其强度、耐热性和导电特性上，这些特性使得钙钾在高温环境下表现出更好的稳定性，而银和金则因其优异的光学性能和抗氧化性而在光学材料和涂层中占据重要地位。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 453015800,
+    "load_duration": 4602000,
+    "prompt_eval_duration": 11292000,
+    "eval_duration": 428491000,
+    "eval_count": 165,
+    "prompt_eval_count": 87,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:06:18.0226877Z",
+    "message": {
+      "role": "assistant",
+      "content": "钙钾等元素属于金属族，银和金则属于贵金属族。它们的化学性质与金属相似，表现出较高的导电性和耐腐蚀性。钙钾在电解质中表现出优异的离子传输能力，而银和金则因其卓越的耐腐蚀性能而被广泛应用于电子器件和医疗设备中。金属的独特性体现在其强度、耐热性和导电特性上，这些特性使得钙钾在高温环境下表现出更好的稳定性，而银和金则因其优异的光学性能和抗氧化性而在光学材料和涂层中占据重要地位。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 453015800,
+    "load_duration": 4602000,
+    "prompt_eval_count": 87,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 11292000,
+    "eval_count": 165,
+    "eval_duration": 428491000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794740777.531749,
+      "nvidia_smi": {
+        "timestamp_unix": 1794740777.5317569,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 38,
+            "mem_util_pct": 15,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794740777.542498,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.65234375,
+        "vms_mib": 65.19921875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 10499504,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1011.77734375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.65234375,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 965.61328125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794740777.5658934,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794740778.0236804,
+      "nvidia_smi": {
+        "timestamp_unix": 1794740778.023689,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 52,
+            "mem_util_pct": 21,
+            "power_w": 70.424,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794740778.0403535,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.7265625,
+        "vms_mib": 65.27734375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 10500601,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1014.19140625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.7265625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 967.953125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794740778.0644145,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794740777.569219,
+      "response_received_unix": 1794740778.0235612,
+      "first_byte_unix": 1794740778.0234227,
+      "total_wall_ms": 454.3421268463135,
+      "queue_wait_ms": 454.20360565185547,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:06:18 GMT",
+        "Content-Length": "896",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794740778.0674703,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794740777.5690985
+    }
+  },
+  "wall_clock_unix": 1794740778.0674703
+}

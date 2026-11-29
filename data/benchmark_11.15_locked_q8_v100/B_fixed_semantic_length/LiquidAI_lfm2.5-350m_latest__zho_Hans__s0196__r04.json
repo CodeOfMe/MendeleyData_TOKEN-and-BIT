@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "zho_Hans",
+  "sample_id": "s0196",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n如果你想来点风味浓郁的小点心，可以试试果酱包，这种甜点在不同地区有不同的称呼，如 Berliner、Pfannkuchen、Krapfen。\n\n/no_think",
+    "source_text": "如果你想来点风味浓郁的小点心，可以试试果酱包，这种甜点在不同地区有不同的称呼，如 Berliner、Pfannkuchen、Krapfen。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "若你想去品尝风味浓郁的小点心，便可尝试果酱包。果酱包是一种甜点，常见于德国和法国等国家。其口感清爽，层次丰富，适合多种口味。\n\n如你在市中心找到一家果酱包店，便可以尝试品尝不同风味的果酱包。例如，柏林的果酱包以其浓郁的甜味著称，常用香草和巧克力调味。\n\n在法国，果酱包也是一种热门选择，尤其在城市中。许多人会在街头小店找到这些甜点，口感清爽，层次丰富。\n\n如果你喜欢甜点的口感，可以尝试制作自己的果酱包。你可以根据个人喜好选择香草、巧克力、柑橘或其他调味品，制作出独特的口味。\n\n果酱包不仅是一种美味的甜点，更是一种文化体验。无论是在城市还是乡村，都能找到适合自己的风味，享受一顿美食。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 725326600,
+    "load_duration": 4963000,
+    "prompt_eval_duration": 4700000,
+    "eval_duration": 702132000,
+    "eval_count": 269,
+    "prompt_eval_count": 112,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:12:53.8557478Z",
+    "message": {
+      "role": "assistant",
+      "content": "若你想去品尝风味浓郁的小点心，便可尝试果酱包。果酱包是一种甜点，常见于德国和法国等国家。其口感清爽，层次丰富，适合多种口味。\n\n如你在市中心找到一家果酱包店，便可以尝试品尝不同风味的果酱包。例如，柏林的果酱包以其浓郁的甜味著称，常用香草和巧克力调味。\n\n在法国，果酱包也是一种热门选择，尤其在城市中。许多人会在街头小店找到这些甜点，口感清爽，层次丰富。\n\n如果你喜欢甜点的口感，可以尝试制作自己的果酱包。你可以根据个人喜好选择香草、巧克力、柑橘或其他调味品，制作出独特的口味。\n\n果酱包不仅是一种美味的甜点，更是一种文化体验。无论是在城市还是乡村，都能找到适合自己的风味，享受一顿美食。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 725326600,
+    "load_duration": 4963000,
+    "prompt_eval_count": 112,
+    "prompt_eval_cached_count": 108,
+    "prompt_eval_duration": 4700000,
+    "eval_count": 269,
+    "eval_duration": 702132000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741173.085712,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741173.0857198,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 53,
+            "mem_util_pct": 22,
+            "power_w": 55.346,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741173.1031883,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.78515625,
+        "vms_mib": 66.35546875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11137130,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1410.03125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.78515625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1362.734375,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741173.126574,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741173.8566654,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741173.8566732,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 52,
+            "mem_util_pct": 21,
+            "power_w": 78.83,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741173.8682692,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.42578125,
+        "vms_mib": 65.96484375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11138544,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1409.671875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.42578125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1362.734375,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741173.8918874,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741173.130094,
+      "response_received_unix": 1794741173.85655,
+      "first_byte_unix": 1794741173.8564115,
+      "total_wall_ms": 726.4559268951416,
+      "queue_wait_ms": 726.3174057006836,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:12:53 GMT",
+        "Content-Length": "1211",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741173.8952584,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741173.1299734
+    }
+  },
+  "wall_clock_unix": 1794741173.8952584
+}

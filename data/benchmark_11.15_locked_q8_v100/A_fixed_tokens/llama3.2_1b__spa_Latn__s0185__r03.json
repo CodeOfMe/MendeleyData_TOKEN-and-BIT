@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "spa_Latn",
+  "sample_id": "s0185",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Continúe la siguiente oración en español, en un párrafo corto:\n\nLas proteínas presentes en las hojas y las legumbres hubiesen constituido la fuente de recursos vegetales de más sencillo acceso, pero no son fácilmente digeribles para primates como nosotros, excepto que se las cocine.\n\n/no_think",
+    "source_text": "Las proteínas presentes en las hojas y las legumbres hubiesen constituido la fuente de recursos vegetales de más sencillo acceso, pero no son fácilmente digeribles para primates como nosotros, excepto que se las cocine."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Parece que estás hablando sobre la importancia de las proteínas vegetales en la dieta humana y cómo algunas plantas pueden ser más fáciles de digerir para ciertos animales. En ese sentido, es cierto que las proteínas presentes en las hojas y las legumbres, como el quinoa, el frijol y el lentejo, pueden ser una fuente de nutrientes esenciales para la salud humana. Sin embargo, como mencionas, estas proteínas pueden no ser tan fáciles de digerir para primates como nosotros, lo que puede limitar su capacidad para obtener todos los nutrientes necesarios.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 481422800,
+    "load_duration": 5200900,
+    "prompt_eval_duration": 3857000,
+    "eval_duration": 448797000,
+    "eval_count": 147,
+    "prompt_eval_count": 108,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:11:02.7233264Z",
+    "message": {
+      "role": "assistant",
+      "content": "Parece que estás hablando sobre la importancia de las proteínas vegetales en la dieta humana y cómo algunas plantas pueden ser más fáciles de digerir para ciertos animales. En ese sentido, es cierto que las proteínas presentes en las hojas y las legumbres, como el quinoa, el frijol y el lentejo, pueden ser una fuente de nutrientes esenciales para la salud humana. Sin embargo, como mencionas, estas proteínas pueden no ser tan fáciles de digerir para primates como nosotros, lo que puede limitar su capacidad para obtener todos los nutrientes necesarios."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 481422800,
+    "load_duration": 5200900,
+    "prompt_eval_count": 108,
+    "prompt_eval_cached_count": 107,
+    "prompt_eval_duration": 3857000,
+    "eval_count": 147,
+    "eval_duration": 448797000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794769862.183462,
+      "nvidia_smi": {
+        "timestamp_unix": 1794769862.1834698,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 41,
+            "mem_util_pct": 31,
+            "power_w": 59.56,
+            "temp_c": 53,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794769862.1981215,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.05078125,
+        "vms_mib": 67.21484375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 37206626,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8681.73046875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.05078125,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8633.16015625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794769862.2221167,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794769862.7243056,
+      "nvidia_smi": {
+        "timestamp_unix": 1794769862.724313,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 83,
+            "mem_util_pct": 63,
+            "power_w": 95.946,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794769862.7418587,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 41.1796875,
+        "vms_mib": 67.36328125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 37207572,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8681.859375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 41.1796875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8633.16015625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794769862.7703028,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794769862.2254624,
+      "response_received_unix": 1794769862.7241933,
+      "first_byte_unix": 1794769862.7240508,
+      "total_wall_ms": 498.7308979034424,
+      "queue_wait_ms": 498.58832359313965,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:11:02 GMT",
+        "Content-Length": "888",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794769862.7736528,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794769862.2253444
+    }
+  },
+  "wall_clock_unix": 1794769862.7736528
+}

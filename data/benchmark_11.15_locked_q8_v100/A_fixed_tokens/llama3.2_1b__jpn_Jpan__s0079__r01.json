@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0079",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n米国体操連盟とUSOCは同じ目標を掲げています。アスリートが安全かつ前向きに力を発揮できる環境で夢を追いかけられるように、スポーツとしての体操やその他のスポーツをできるだけ安全なものにすることです。\n\n/no_think",
+    "source_text": "米国体操連盟とUSOCは同じ目標を掲げています。アスリートが安全かつ前向きに力を発揮できる環境で夢を追いかけられるように、スポーツとしての体操やその他のスポーツをできるだけ安全なものにすることです。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "体操は、世界のスポーツで最も安全で有名なものです。体操は、安全で前向きな環境で競技をして、夢を追いかけられるようにすることが重要です。\n\nアメリカ合衆国体操連盟と世界オリンピック委員会 (USOC) は、体操をできるだけ安全にすることを目指しています。体操は、安全で前向きな環境で競技をして、夢を追いかけられるようにすることが重要です。\n\n体操は、競技で負傷するリスクがあるスポーツです。体操の選手は、安全で前向きな環境で競技をして、負傷しないようにすることが重要です。体操の選手は、安全で前向きな環境で競技をして、夢を追いかけられるようにすることが重要です。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 605530200,
+    "load_duration": 4576300,
+    "prompt_eval_duration": 4370000,
+    "eval_duration": 581541000,
+    "eval_count": 186,
+    "prompt_eval_count": 119,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:43:08.8607503Z",
+    "message": {
+      "role": "assistant",
+      "content": "体操は、世界のスポーツで最も安全で有名なものです。体操は、安全で前向きな環境で競技をして、夢を追いかけられるようにすることが重要です。\n\nアメリカ合衆国体操連盟と世界オリンピック委員会 (USOC) は、体操をできるだけ安全にすることを目指しています。体操は、安全で前向きな環境で競技をして、夢を追いかけられるようにすることが重要です。\n\n体操は、競技で負傷するリスクがあるスポーツです。体操の選手は、安全で前向きな環境で競技をして、負傷しないようにすることが重要です。体操の選手は、安全で前向きな環境で競技をして、夢を追いかけられるようにすることが重要です。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 605530200,
+    "load_duration": 4576300,
+    "prompt_eval_count": 119,
+    "prompt_eval_cached_count": 118,
+    "prompt_eval_duration": 4370000,
+    "eval_count": 186,
+    "eval_duration": 581541000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794768188.176849,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768188.1768582,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 33,
+            "power_w": 60.432,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768188.2119415,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.69140625,
+        "vms_mib": 66.8203125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34991207,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3632.05078125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.69140625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3583.83984375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768188.2355943,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794768188.8617654,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768188.8617728,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 80,
+            "mem_util_pct": 61,
+            "power_w": 86.435,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768188.8847814,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.69140625,
+        "vms_mib": 66.8203125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34992252,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3640.1484375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.69140625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3591.9375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768188.9099567,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794768188.2389781,
+      "response_received_unix": 1794768188.8616536,
+      "first_byte_unix": 1794768188.861525,
+      "total_wall_ms": 622.6754188537598,
+      "queue_wait_ms": 622.546911239624,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:43:08 GMT",
+        "Content-Length": "1144",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794768188.9131355,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794768188.238859
+    }
+  },
+  "wall_clock_unix": 1794768188.9131355
+}

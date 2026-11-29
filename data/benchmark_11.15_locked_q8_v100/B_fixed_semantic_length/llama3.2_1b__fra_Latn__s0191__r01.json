@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "fra_Latn",
+  "sample_id": "s0191",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Veuillez écrire environ 256 caractères de texte en français sur le sujet suggéré par la phrase suivante. Pas de salutations ni d'explications, juste le paragraphe :\n\nOn trouve des spécialisations bipèdes dans les fossiles d’Australopithecus d’il y a 4,2 à 3,9 millions d’années, bien que le Sahelanthropus ait pu marcher sur deux jambes il y a déjà sept millions d’années.\n\n/no_think",
+    "source_text": "On trouve des spécialisations bipèdes dans les fossiles d’Australopithecus d’il y a 4,2 à 3,9 millions d’années, bien que le Sahelanthropus ait pu marcher sur deux jambes il y a déjà sept millions d’années."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Les bipèdes sont des espèces de mammifères qui ont développé des jambes plus longues et plus robustes que les autres espèces de mammifères. Les fossiles d'Australopithecus, tels que l' Australopithecus afarensis et l'Australopithecus africanus, montrent des spécimens bipèdes avec des jambes plus longues et plus robustes que les autres espèces de mammifères. Les bipèdes ont également développé des muscles dans les jambes et les pieds pour améliorer leur portance et leur stabilité. Les fossiles d'Australopithecus ont été trouvés dans le Sahel et le Kenya et sont considérés comme des exemples de l'évolution de la bipédie chez les mammifères.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 599062700,
+    "load_duration": 4696000,
+    "prompt_eval_duration": 4504000,
+    "eval_duration": 575778000,
+    "eval_count": 185,
+    "prompt_eval_count": 145,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T08:59:05.3779842Z",
+    "message": {
+      "role": "assistant",
+      "content": "Les bipèdes sont des espèces de mammifères qui ont développé des jambes plus longues et plus robustes que les autres espèces de mammifères. Les fossiles d'Australopithecus, tels que l' Australopithecus afarensis et l'Australopithecus africanus, montrent des spécimens bipèdes avec des jambes plus longues et plus robustes que les autres espèces de mammifères. Les bipèdes ont également développé des muscles dans les jambes et les pieds pour améliorer leur portance et leur stabilité. Les fossiles d'Australopithecus ont été trouvés dans le Sahel et le Kenya et sont considérés comme des exemples de l'évolution de la bipédie chez les mammifères."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 599062700,
+    "load_duration": 4696000,
+    "prompt_eval_count": 145,
+    "prompt_eval_cached_count": 144,
+    "prompt_eval_duration": 4504000,
+    "eval_count": 185,
+    "eval_duration": 575778000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794819544.7110534,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819544.7110624,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 49,
+            "mem_util_pct": 37,
+            "power_w": 59.52,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819544.7363453,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.2890625,
+        "vms_mib": 65.8125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3856862,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4054.9375,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.2890625,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4008.484375,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819544.7579281,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794819545.3790195,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819545.3790267,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 83.771,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819545.403126,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.30078125,
+        "vms_mib": 65.8125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3857912,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4064.109375,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.30078125,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4017.64453125,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819545.423787,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794819544.7594,
+      "response_received_unix": 1794819545.3789096,
+      "first_byte_unix": 1794819545.3787792,
+      "total_wall_ms": 619.5096969604492,
+      "queue_wait_ms": 619.3792819976807,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 08:59:05 GMT",
+        "Content-Length": "995",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794819545.4251068,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794819544.759278
+    }
+  },
+  "wall_clock_unix": 1794819545.4251068
+}

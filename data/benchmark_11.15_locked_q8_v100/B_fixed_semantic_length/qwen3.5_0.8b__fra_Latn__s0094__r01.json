@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "fra_Latn",
+  "sample_id": "s0094",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Veuillez écrire environ 256 caractères de texte en français sur le sujet suggéré par la phrase suivante. Pas de salutations ni d'explications, juste le paragraphe :\n\nDe l'acide cyanurique et de la mélamine ont été découverts dans les échantillons d'urine prélevés sur les animaux domestiques qui sont morts après avoir ingéré de la nourriture pour animaux contaminée.\n\n/no_think",
+    "source_text": "De l'acide cyanurique et de la mélamine ont été découverts dans les échantillons d'urine prélevés sur les animaux domestiques qui sont morts après avoir ingéré de la nourriture pour animaux contaminée."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "L'analyse des échantillons d'urine révèle une présence significative de l'acide cyanurique et de la mélamine, deux composés toxiques majeurs associés à la consommation de produits alimentaires contaminés par des agents pathogènes. Ces substances ont été identifiées dans les tissus digestifs des animaux domestiques décédés après ingestion d'une nourriture suspecte, indiquant une contamination alimentaire directe ou indirecte. La découverte de ces éléments dans le sang et les urines suggère un risque élevé pour la santé humaine, nécessitant une surveillance continue et des mesures immédiates de désinfection pour éviter l'accumulation toxique dans les systèmes digestifs.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1049884700,
+    "load_duration": 5074400,
+    "prompt_eval_duration": 22988000,
+    "eval_duration": 1009659000,
+    "eval_count": 140,
+    "prompt_eval_count": 116,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:56:15.3223442Z",
+    "message": {
+      "role": "assistant",
+      "content": "L'analyse des échantillons d'urine révèle une présence significative de l'acide cyanurique et de la mélamine, deux composés toxiques majeurs associés à la consommation de produits alimentaires contaminés par des agents pathogènes. Ces substances ont été identifiées dans les tissus digestifs des animaux domestiques décédés après ingestion d'une nourriture suspecte, indiquant une contamination alimentaire directe ou indirecte. La découverte de ces éléments dans le sang et les urines suggère un risque élevé pour la santé humaine, nécessitant une surveillance continue et des mesures immédiates de désinfection pour éviter l'accumulation toxique dans les systèmes digestifs."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1049884700,
+    "load_duration": 5074400,
+    "prompt_eval_count": 116,
+    "prompt_eval_cached_count": 112,
+    "prompt_eval_duration": 22988000,
+    "eval_count": 140,
+    "eval_duration": 1009659000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794765374.2029967,
+      "nvidia_smi": {
+        "timestamp_unix": 1794765374.2030048,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 17,
+            "power_w": 54.906,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794765374.2287252,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.1953125,
+        "vms_mib": 66.3984375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 32238967,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8963.71484375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.1953125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8916.00390625,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794765374.252683,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794765375.3233953,
+      "nvidia_smi": {
+        "timestamp_unix": 1794765375.3234036,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 18,
+            "power_w": 61.507,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794765375.346678,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.83203125,
+        "vms_mib": 66.0234375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 32239867,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9004.8828125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.83203125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8957.53515625,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794765375.3703566,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794765374.2558398,
+      "response_received_unix": 1794765375.3232796,
+      "first_byte_unix": 1794765375.3231397,
+      "total_wall_ms": 1067.4397945404053,
+      "queue_wait_ms": 1067.2998428344727,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:56:15 GMT",
+        "Content-Length": "1033",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794765375.3733952,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794765374.2557158
+    }
+  },
+  "wall_clock_unix": 1794765375.3733952
+}

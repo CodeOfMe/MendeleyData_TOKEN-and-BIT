@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0023",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n当該地域の約9400軒の家庭に水道がなく、約100軒の家庭には電気がないことが報告されています。\n\n/no_think",
+    "source_text": "当該地域の約9400軒の家庭に水道がなく、約100軒の家庭には電気がないことが報告されています。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "日本の北東部の青森県で、約9400軒の家庭に水道がなく、約100軒の家庭には電気がないことが報告されています。\n\nこの地域では、水道がなくて電気がないことが原因で、家が壊れています。電気の交換や水道の修理など、家が壊れても電気が流れません。\n\n青森県の住民は、電気や水道の問題を解決するために、政府や企業に連絡しています。政府は、電気や水道の問題を解決するために、約1000円の補助金を提供しています。\n\nこの地域では、電気や水道の問題を解決するために、政府や企業が協力しています。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 538021800,
+    "load_duration": 4605200,
+    "prompt_eval_duration": 3800000,
+    "eval_duration": 518796000,
+    "eval_count": 168,
+    "prompt_eval_count": 85,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:38:02.3565604Z",
+    "message": {
+      "role": "assistant",
+      "content": "日本の北東部の青森県で、約9400軒の家庭に水道がなく、約100軒の家庭には電気がないことが報告されています。\n\nこの地域では、水道がなくて電気がないことが原因で、家が壊れています。電気の交換や水道の修理など、家が壊れても電気が流れません。\n\n青森県の住民は、電気や水道の問題を解決するために、政府や企業に連絡しています。政府は、電気や水道の問題を解決するために、約1000円の補助金を提供しています。\n\nこの地域では、電気や水道の問題を解決するために、政府や企業が協力しています。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 538021800,
+    "load_duration": 4605200,
+    "prompt_eval_count": 85,
+    "prompt_eval_cached_count": 84,
+    "prompt_eval_duration": 3800000,
+    "eval_count": 168,
+    "eval_duration": 518796000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794767881.724714,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767881.7247221,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 74,
+            "mem_util_pct": 56,
+            "power_w": 60.391,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767881.7597744,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.29296875,
+        "vms_mib": 66.4453125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34558543,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2403.91015625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.29296875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2356.09765625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767881.7847714,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794767882.3575873,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767882.3575952,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 79.091,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767882.3849587,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.30078125,
+        "vms_mib": 66.4453125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34559416,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2403.91796875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.30078125,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2356.09765625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767882.4092402,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794767881.7880576,
+      "response_received_unix": 1794767882.3574755,
+      "first_byte_unix": 1794767882.3573422,
+      "total_wall_ms": 569.4179534912109,
+      "queue_wait_ms": 569.2846775054932,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:38:02 GMT",
+        "Content-Length": "1017",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794767882.4125152,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794767881.7879405
+    }
+  },
+  "wall_clock_unix": 1794767882.4125152
+}

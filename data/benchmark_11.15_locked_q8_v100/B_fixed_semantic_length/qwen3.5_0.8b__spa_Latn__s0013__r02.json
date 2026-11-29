@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "spa_Latn",
+  "sample_id": "s0013",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Escriba aproximadamente 256 caracteres de texto en español sobre el tema implícito de la siguiente oración. No agregue saludos ni explicaciones, solo el párrafo:\n\nEl gran Río Amazonas tiene una extensión de 6387 km (3980 millas) y recibe agua de miles de ríos de menor tamaño.\n\n/no_think",
+    "source_text": "El gran Río Amazonas tiene una extensión de 6387 km (3980 millas) y recibe agua de miles de ríos de menor tamaño."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "La oración revela un implícito profundo sobre la naturaleza del río, donde su enorme extensión física se conecta con una fuente de recursos inmensa que proviene de múltiples fuentes menores. Esta relación sugiere que el Amazonas no es solo un cuerpo de agua aislado, sino un sistema integrado donde sus dimensiones globales son el resultado de la convergencia y acumulación de ríos pequeños, destacando así su importancia como un nodo central en la cadena hidrográfica más vasta del mundo.",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 748325300,
+    "load_duration": 4509400,
+    "prompt_eval_duration": 24029000,
+    "eval_duration": 715847000,
+    "eval_count": 99,
+    "prompt_eval_count": 104,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T17:38:22.815676Z",
+    "message": {
+      "role": "assistant",
+      "content": "La oración revela un implícito profundo sobre la naturaleza del río, donde su enorme extensión física se conecta con una fuente de recursos inmensa que proviene de múltiples fuentes menores. Esta relación sugiere que el Amazonas no es solo un cuerpo de agua aislado, sino un sistema integrado donde sus dimensiones globales son el resultado de la convergencia y acumulación de ríos pequeños, destacando así su importancia como un nodo central en la cadena hidrográfica más vasta del mundo."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 748325300,
+    "load_duration": 4509400,
+    "prompt_eval_count": 104,
+    "prompt_eval_cached_count": 100,
+    "prompt_eval_duration": 24029000,
+    "eval_count": 99,
+    "eval_duration": 715847000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794764302.0156174,
+      "nvidia_smi": {
+        "timestamp_unix": 1794764302.0156257,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 34,
+            "mem_util_pct": 13,
+            "power_w": 54.428,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794764302.0394797,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.76953125,
+        "vms_mib": 66.97265625,
+        "num_threads": 29,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31500148,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8992.625,
+        "tree_threads": 73,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.76953125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8944.33984375,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794764302.0633044,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794764302.8166492,
+      "nvidia_smi": {
+        "timestamp_unix": 1794764302.8166568,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1803.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 17,
+            "power_w": 62.419,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794764302.8377671,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.76953125,
+        "vms_mib": 66.97265625,
+        "num_threads": 29,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 31500738,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8992.625,
+        "tree_threads": 73,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.76953125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8944.33984375,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794764302.8620675,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794764302.066728,
+      "response_received_unix": 1794764302.8165424,
+      "first_byte_unix": 1794764302.8164048,
+      "total_wall_ms": 749.8142719268799,
+      "queue_wait_ms": 749.6767044067383,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 17:38:22 GMT",
+        "Content-Length": "826",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794764302.8652728,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794764302.066605
+    }
+  },
+  "wall_clock_unix": 1794764302.8652728
+}

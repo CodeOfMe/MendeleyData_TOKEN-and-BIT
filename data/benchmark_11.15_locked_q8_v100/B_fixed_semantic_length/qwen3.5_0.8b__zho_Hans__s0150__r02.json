@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "zho_Hans",
+  "sample_id": "s0150",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n还有许多社会和政治影响，例如度量单位的使用、从专制到共和制的转变、民族主义、相信国家不属于唯一的统治者而是属于人民。\n\n/no_think",
+    "source_text": "还有许多社会和政治影响，例如度量单位的使用、从专制到共和制的转变、民族主义、相信国家不属于唯一的统治者而是属于人民。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "许多社会与政治层面的深远影响悄然浮现，如度量衡的标准化变迁、从君主专制走向民主共和的历史转折、民族意识的觉醒以及民众对主权归属的认知重构。这些变革不仅重塑了国家的行政架构，更深刻影响了经济体系的运作方式与社会结构的演进路径。在度量单位的使用上，古代繁重的计量体系逐渐被现代精确的数字系统取代，促进了资源分配的公平性与效率的提升；从专制到共和制的转变，标志着权力中心从单一君主手中转移至代议制政府之下，体现了人民主权理念的深入人心；民族主义作为一种集体认同的兴起，促使不同族群重新审视自身在共同体中的位置，从而推动了国家凝聚力的增强；而相信国家不属于唯一的统治者而是属于人民的观念，则从根本上改变了政治权力的分配逻辑，使得公民权利成为衡量国家合法性的核心标准。这些影响交织在一起，共同构成了现代文明进程中不可或缺的历史图景。",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1410721300,
+    "load_duration": 5221600,
+    "prompt_eval_duration": 24737000,
+    "eval_duration": 1375880000,
+    "eval_count": 185,
+    "prompt_eval_count": 88,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T15:59:18.8371658Z",
+    "message": {
+      "role": "assistant",
+      "content": "许多社会与政治层面的深远影响悄然浮现，如度量衡的标准化变迁、从君主专制走向民主共和的历史转折、民族意识的觉醒以及民众对主权归属的认知重构。这些变革不仅重塑了国家的行政架构，更深刻影响了经济体系的运作方式与社会结构的演进路径。在度量单位的使用上，古代繁重的计量体系逐渐被现代精确的数字系统取代，促进了资源分配的公平性与效率的提升；从专制到共和制的转变，标志着权力中心从单一君主手中转移至代议制政府之下，体现了人民主权理念的深入人心；民族主义作为一种集体认同的兴起，促使不同族群重新审视自身在共同体中的位置，从而推动了国家凝聚力的增强；而相信国家不属于唯一的统治者而是属于人民的观念，则从根本上改变了政治权力的分配逻辑，使得公民权利成为衡量国家合法性的核心标准。这些影响交织在一起，共同构成了现代文明进程中不可或缺的历史图景。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1410721300,
+    "load_duration": 5221600,
+    "prompt_eval_count": 88,
+    "prompt_eval_cached_count": 84,
+    "prompt_eval_duration": 24737000,
+    "eval_count": 185,
+    "eval_duration": 1375880000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794758357.3569214,
+      "nvidia_smi": {
+        "timestamp_unix": 1794758357.3569303,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1799.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 21,
+            "mem_util_pct": 9,
+            "power_w": 54.869,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794758357.3838906,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.90234375,
+        "vms_mib": 66.15234375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 27450111,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9014.66015625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.90234375,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8967.2421875,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794758357.4087925,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794758358.8382955,
+      "nvidia_smi": {
+        "timestamp_unix": 1794758358.8383038,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1799.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 43,
+            "mem_util_pct": 17,
+            "power_w": 68.091,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794758358.8529031,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.0234375,
+        "vms_mib": 66.27734375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 27451265,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9014.78125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.0234375,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8967.2421875,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794758358.8776565,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794758357.4122646,
+      "response_received_unix": 1794758358.8381822,
+      "first_byte_unix": 1794758358.8380432,
+      "total_wall_ms": 1425.917625427246,
+      "queue_wait_ms": 1425.7786273956299,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 15:59:18 GMT",
+        "Content-Length": "1409",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794758358.8809042,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794758357.412143
+    }
+  },
+  "wall_clock_unix": 1794758358.8809042
+}

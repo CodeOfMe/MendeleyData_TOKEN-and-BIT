@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0119",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\n撮影者はロナルド・レーガンUCLAメディカルセンターに搬送され、その後死亡しました。\n\n/no_think",
+    "source_text": "撮影者はロナルド・レーガンUCLAメディカルセンターに搬送され、その後死亡しました。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "ロナルド・レーガン氏は、1970年代後半から1990年代初頭にかけて活躍したアメリカの政治家であり、特に「レーガン・プラン」として知られる経済政策を推進しました。この政策は、税制改革や規制緩和を通じて経済成長を促し、世界的な金融危機の影響を最小限に抑えることを目指しました。しかし、その結果、インフレが急増し、2001年の大統領選挙での勝利につながりました。レーガンは、冷戦終結後のアメリカの国際関係を再構築し、自由市場の原則を強調する政策を展開しました。彼の死は、米国の政治的風景に深い影響を与え、後続のリーダーたちに大きな影響を与えました。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 489901600,
+    "load_duration": 4746100,
+    "prompt_eval_duration": 4703000,
+    "eval_duration": 465832000,
+    "eval_count": 178,
+    "prompt_eval_count": 91,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:18:40.0754635Z",
+    "message": {
+      "role": "assistant",
+      "content": "ロナルド・レーガン氏は、1970年代後半から1990年代初頭にかけて活躍したアメリカの政治家であり、特に「レーガン・プラン」として知られる経済政策を推進しました。この政策は、税制改革や規制緩和を通じて経済成長を促し、世界的な金融危機の影響を最小限に抑えることを目指しました。しかし、その結果、インフレが急増し、2001年の大統領選挙での勝利につながりました。レーガンは、冷戦終結後のアメリカの国際関係を再構築し、自由市場の原則を強調する政策を展開しました。彼の死は、米国の政治的風景に深い影響を与え、後続のリーダーたちに大きな影響を与えました。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 489901600,
+    "load_duration": 4746100,
+    "prompt_eval_count": 91,
+    "prompt_eval_cached_count": 87,
+    "prompt_eval_duration": 4703000,
+    "eval_count": 178,
+    "eval_duration": 465832000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741519.5242436,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741519.5242515,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 45,
+            "mem_util_pct": 19,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741519.5371082,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.16015625,
+        "vms_mib": 65.69921875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11688615,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1795.734375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.16015625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1749.0625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741519.5606954,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741520.0763626,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741520.0763705,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 62.938,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741520.1015577,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.4765625,
+        "vms_mib": 66.04296875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11689736,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1796.05078125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.4765625,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1749.0625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741520.1258981,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741519.5638669,
+      "response_received_unix": 1794741520.0762439,
+      "first_byte_unix": 1794741520.076105,
+      "total_wall_ms": 512.3770236968994,
+      "queue_wait_ms": 512.2382640838623,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:18:40 GMT",
+        "Content-Length": "1130",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741520.1289504,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741519.5637481
+    }
+  },
+  "wall_clock_unix": 1794741520.1289504
+}

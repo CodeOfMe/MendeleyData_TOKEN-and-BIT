@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0006",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n哲学家亚里士多德提出一种理论，即任何事物都是由土、水、空气和火四种元素中的一种或多种组成的。\n\n/no_think",
+    "source_text": "哲学家亚里士多德提出一种理论，即任何事物都是由土、水、空气和火四种元素中的一种或多种组成的。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "亚里士多德的理论认为，任何事物都是由土、水、空气和火四种元素中的一种或多种组成的。这种理论被称为元素论。根据这个理论，事物的性质和特性可以由这些元素组成的方式决定。例如，木头是由木质、水和火组成的。石头是由石质、水和火组成的。植物是由土、水和空气组成的。火是由火 element组成的。因此，事物的性质和特性可以通过这些元素的组合来决定。\n\n元素论的主要特点是，事物的性质和特性是由元素组成的，而不是由其他事物的性质和特性决定的。这种理论也被称为元素论的原理。它是哲学家亚里士多德的重要思想之一，后来被应用于各种领域，包括物理学、化学和生物学。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 689716900,
+    "load_duration": 4980600,
+    "prompt_eval_duration": 4395000,
+    "eval_duration": 675850000,
+    "eval_count": 219,
+    "prompt_eval_count": 110,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:36:28.007808Z",
+    "message": {
+      "role": "assistant",
+      "content": "亚里士多德的理论认为，任何事物都是由土、水、空气和火四种元素中的一种或多种组成的。这种理论被称为元素论。根据这个理论，事物的性质和特性可以由这些元素组成的方式决定。例如，木头是由木质、水和火组成的。石头是由石质、水和火组成的。植物是由土、水和空气组成的。火是由火 element组成的。因此，事物的性质和特性可以通过这些元素的组合来决定。\n\n元素论的主要特点是，事物的性质和特性是由元素组成的，而不是由其他事物的性质和特性决定的。这种理论也被称为元素论的原理。它是哲学家亚里士多德的重要思想之一，后来被应用于各种领域，包括物理学、化学和生物学。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 689716900,
+    "load_duration": 4980600,
+    "prompt_eval_count": 110,
+    "prompt_eval_cached_count": 109,
+    "prompt_eval_duration": 4395000,
+    "eval_count": 219,
+    "eval_duration": 675850000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771387.2716746,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771387.2716837,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 83,
+            "mem_util_pct": 63,
+            "power_w": 59.956,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771387.290448,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.33203125,
+        "vms_mib": 66.63671875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38974531,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1494.3984375,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.33203125,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1446.5078125,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.55859375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771387.3141007,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771388.0088215,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771388.0088296,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 83,
+            "mem_util_pct": 63,
+            "power_w": 101.48,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771388.0262167,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.37109375,
+        "vms_mib": 66.67578125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38975813,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1494.4375,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.37109375,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1446.5078125,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.55859375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771388.0508177,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771387.3174636,
+      "response_received_unix": 1794771388.0087051,
+      "first_byte_unix": 1794771388.008569,
+      "total_wall_ms": 691.2415027618408,
+      "queue_wait_ms": 691.1053657531738,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:36:28 GMT",
+        "Content-Length": "1121",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771388.0540802,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771387.3173456
+    }
+  },
+  "wall_clock_unix": 1794771388.0540802
+}

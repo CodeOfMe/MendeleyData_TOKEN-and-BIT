@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "fra_Latn",
+  "sample_id": "s0175",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Veuillez écrire environ 256 caractères de texte en français sur le sujet suggéré par la phrase suivante. Pas de salutations ni d'explications, juste le paragraphe :\n\nLa règle des tiers, fort maltraitée et souvent tournée en ridicule, est une simple directive suscitant le dynamisme tout en offrant une protection à l’image.\n\n/no_think",
+    "source_text": "La règle des tiers, fort maltraitée et souvent tournée en ridicule, est une simple directive suscitant le dynamisme tout en offrant une protection à l’image."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "La règle des tiers est un concept fondamental en droit pénal, qui vise à garantir la protection des individus contre les abus de pouvoir. Elle est souvent mal comprise ou mal traitée, ce qui peut entraîner des situations où les personnes sont maltraitées ou exploitées en raison de leur statut de tiers. Cette règle est essentielle pour prévenir les abus de pouvoir et promouvoir la justice, car elle permet de protéger les personnes qui ne sont pas en mesure de se défendre en raison de leur statut.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 395726600,
+    "load_duration": 4477000,
+    "prompt_eval_duration": 3769000,
+    "eval_duration": 383448000,
+    "eval_count": 123,
+    "prompt_eval_count": 114,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T08:58:22.1239015Z",
+    "message": {
+      "role": "assistant",
+      "content": "La règle des tiers est un concept fondamental en droit pénal, qui vise à garantir la protection des individus contre les abus de pouvoir. Elle est souvent mal comprise ou mal traitée, ce qui peut entraîner des situations où les personnes sont maltraitées ou exploitées en raison de leur statut de tiers. Cette règle est essentielle pour prévenir les abus de pouvoir et promouvoir la justice, car elle permet de protéger les personnes qui ne sont pas en mesure de se défendre en raison de leur statut."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 395726600,
+    "load_duration": 4477000,
+    "prompt_eval_count": 114,
+    "prompt_eval_cached_count": 113,
+    "prompt_eval_duration": 3769000,
+    "eval_count": 123,
+    "eval_duration": 383448000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794819501.669795,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819501.6698039,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 58,
+            "mem_util_pct": 44,
+            "power_w": 59.044,
+            "temp_c": 53,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819501.6864295,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.87890625,
+        "vms_mib": 65.4140625,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3802773,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3960.16015625,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.87890625,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3914.1171875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819501.7064798,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794819502.124935,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819502.124942,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 78.671,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819502.1513302,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.87890625,
+        "vms_mib": 65.4140625,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3803491,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3960.16015625,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.87890625,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3914.1171875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819502.1718788,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794819501.7079408,
+      "response_received_unix": 1794819502.1248267,
+      "first_byte_unix": 1794819502.124692,
+      "total_wall_ms": 416.8858528137207,
+      "queue_wait_ms": 416.7511463165283,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 08:58:22 GMT",
+        "Content-Length": "836",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794819502.1732445,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794819501.70782
+    }
+  },
+  "wall_clock_unix": 1794819502.1732445
+}

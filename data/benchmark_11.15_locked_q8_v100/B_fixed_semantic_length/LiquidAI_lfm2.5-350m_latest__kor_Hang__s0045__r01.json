@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "kor_Hang",
+  "sample_id": "s0045",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n1980년대에 그는 택시, 치어스, 더 트레이시 울먼 쇼와 같은 프로그램에서 일했습니다.\n\n/no_think",
+    "source_text": "1980년대에 그는 택시, 치어스, 더 트레이시 울먼 쇼와 같은 프로그램에서 일했습니다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "1980년대의 사회적 변화는 이러한 오락을 통해 사람들의 삶에 큰 영향을 미쳤습니다. 택시와 치어스 같은 프로그램은 대중문화의 중심이었으며, 시청자들에게 흥미로운 이야기와 모험을 제공했습니다. 더 트레이시 울먼 쇼는 여성의 삶과 사회적 역할에 대한 깊은 관찰을 담고 있었고, 이는 당시 여성의 사회적 지위와 역할에 대한 논의를 촉발시켰습니다. 이러한 프로그램들은 단순한 오락뿐만 아니라, 사회 구조와 인간관계에 대한 통찰력을 제공했으며, 1980년대의 문화적 흐름을 이해하는 데 중요한 역할을 했습니다.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 517066800,
+    "load_duration": 4582200,
+    "prompt_eval_duration": 4666000,
+    "eval_duration": 487399000,
+    "eval_count": 186,
+    "prompt_eval_count": 109,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:25:16.4429944Z",
+    "message": {
+      "role": "assistant",
+      "content": "1980년대의 사회적 변화는 이러한 오락을 통해 사람들의 삶에 큰 영향을 미쳤습니다. 택시와 치어스 같은 프로그램은 대중문화의 중심이었으며, 시청자들에게 흥미로운 이야기와 모험을 제공했습니다. 더 트레이시 울먼 쇼는 여성의 삶과 사회적 역할에 대한 깊은 관찰을 담고 있었고, 이는 당시 여성의 사회적 지위와 역할에 대한 논의를 촉발시켰습니다. 이러한 프로그램들은 단순한 오락뿐만 아니라, 사회 구조와 인간관계에 대한 통찰력을 제공했으며, 1980년대의 문화적 흐름을 이해하는 데 중요한 역할을 했습니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 517066800,
+    "load_duration": 4582200,
+    "prompt_eval_count": 109,
+    "prompt_eval_cached_count": 105,
+    "prompt_eval_duration": 4666000,
+    "eval_count": 186,
+    "eval_duration": 487399000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741915.884696,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741915.8847034,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 35,
+            "mem_util_pct": 15,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741915.8994052,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.1328125,
+        "vms_mib": 65.66015625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12325382,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2211.1171875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.1328125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2164.47265625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741915.9222875,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741916.4449954,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741916.445003,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 59.6,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741916.477811,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.1328125,
+        "vms_mib": 65.66015625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12326348,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2214.64453125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.1328125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2168.0,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741916.501799,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741915.9253244,
+      "response_received_unix": 1794741916.4448833,
+      "first_byte_unix": 1794741916.4447384,
+      "total_wall_ms": 519.5589065551758,
+      "queue_wait_ms": 519.413948059082,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:25:16 GMT",
+        "Content-Length": "1027",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741916.5047605,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741915.9252074
+    }
+  },
+  "wall_clock_unix": 1794741916.5047605
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0033",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\nファーストクラスやビジネスクラスに乗るには、当然ながら待遇の分だけ高額を支払うことになります（出張であれば勤め先の会社に交渉してみてください）。\n\n/no_think",
+    "source_text": "ファーストクラスやビジネスクラスに乗るには、当然ながら待遇の分だけ高額を支払うことになります（出張であれば勤め先の会社に交渉してみてください）。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "こんにちは。ご質問ありがとうございます。日本では、ビジネスシーンでの待遇差が顕著であり、特に海外からの就業を希望される際には、交渉が不可欠です。例えば、勤め先の企業が高給や福利厚生に満足している場合、待遇の差額は数百万円から数千万円にまで膨らむことがあります。日本企業のグローバル化が進む中、海外でのキャリアアップを狙うなら、まず現地の労働条件を調査し、交渉のタイミングを慎重に選ぶことが重要です。また、給与だけでなく、健康保険や年金、教育支援制度なども考慮に入れると、よりバランスの取れた待遇が実現します。日本企業は長年培ってきた人材育成のノウハウも豊富で、適切な待遇設定は企業の競争力を高める鍵となります。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 586859700,
+    "load_duration": 4698700,
+    "prompt_eval_duration": 4628000,
+    "eval_duration": 563619000,
+    "eval_count": 212,
+    "prompt_eval_count": 109,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:14:42.560999Z",
+    "message": {
+      "role": "assistant",
+      "content": "こんにちは。ご質問ありがとうございます。日本では、ビジネスシーンでの待遇差が顕著であり、特に海外からの就業を希望される際には、交渉が不可欠です。例えば、勤め先の企業が高給や福利厚生に満足している場合、待遇の差額は数百万円から数千万円にまで膨らむことがあります。日本企業のグローバル化が進む中、海外でのキャリアアップを狙うなら、まず現地の労働条件を調査し、交渉のタイミングを慎重に選ぶことが重要です。また、給与だけでなく、健康保険や年金、教育支援制度なども考慮に入れると、よりバランスの取れた待遇が実現します。日本企業は長年培ってきた人材育成のノウハウも豊富で、適切な待遇設定は企業の競争力を高める鍵となります。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 586859700,
+    "load_duration": 4698700,
+    "prompt_eval_count": 109,
+    "prompt_eval_cached_count": 105,
+    "prompt_eval_duration": 4628000,
+    "eval_count": 212,
+    "eval_duration": 563619000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741281.9027536,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741281.9027612,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 21,
+            "power_w": 55.346,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741281.9153068,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.55859375,
+        "vms_mib": 66.12109375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11311863,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1530.1015625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.55859375,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1483.03125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741281.9391968,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741282.5618784,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741282.5618863,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 21,
+            "power_w": 63.372,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741282.5870337,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.55859375,
+        "vms_mib": 66.12109375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11312993,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1530.1015625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.55859375,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1483.03125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741282.6114514,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741281.9427042,
+      "response_received_unix": 1794741282.5617647,
+      "first_byte_unix": 1794741282.5616307,
+      "total_wall_ms": 619.0605163574219,
+      "queue_wait_ms": 618.9265251159668,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:14:42 GMT",
+        "Content-Length": "1254",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741282.6147513,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741281.942581
+    }
+  },
+  "wall_clock_unix": 1794741282.6147513
+}

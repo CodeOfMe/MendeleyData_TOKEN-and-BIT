@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "zho_Hans",
+  "sample_id": "s0015",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n赫尔希和蔡斯利用噬菌体或病毒，将他们自己的 DNA 植入到细菌之中。\n\n/no_think",
+    "source_text": "赫尔希和蔡斯利用噬菌体或病毒，将他们自己的 DNA 植入到细菌之中。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "赫尔希和蔡斯的研究团队在实验室里进行了一项极具开创性的实验，他们试图揭开生命起源的奥秘。科学家们发现，虽然噬菌体是一种专门感染细菌的病毒，但其遗传物质却是DNA，而非蛋白质外壳。这一发现对于理解生物进化过程至关重要。研究人员将某种特定的噬菌体注入到大肠杆菌细胞中，观察到了明显的差异。当含有放射性标记的 DNA 进入细菌体内后，这些标记能够准确地追踪到细菌内部的核糖体上。这表明病毒携带的是遗传信息，而不是结构性的蛋白质外壳。实验结果有力地证明了DNA是生物体的遗传物质这一核心科学发现。科学家们随后通过进一步的实验验证了这一结论，并推动了现代生物学的发展进程。这项研究不仅改变了人们对生命本质的认知，也为后续的研究提供了重要的理论基础。",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1238934400,
+    "load_duration": 4553900,
+    "prompt_eval_duration": 30807000,
+    "eval_duration": 1199206000,
+    "eval_count": 164,
+    "prompt_eval_count": 80,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T14:50:16.5128048Z",
+    "message": {
+      "role": "assistant",
+      "content": "赫尔希和蔡斯的研究团队在实验室里进行了一项极具开创性的实验，他们试图揭开生命起源的奥秘。科学家们发现，虽然噬菌体是一种专门感染细菌的病毒，但其遗传物质却是DNA，而非蛋白质外壳。这一发现对于理解生物进化过程至关重要。研究人员将某种特定的噬菌体注入到大肠杆菌细胞中，观察到了明显的差异。当含有放射性标记的 DNA 进入细菌体内后，这些标记能够准确地追踪到细菌内部的核糖体上。这表明病毒携带的是遗传信息，而不是结构性的蛋白质外壳。实验结果有力地证明了DNA是生物体的遗传物质这一核心科学发现。科学家们随后通过进一步的实验验证了这一结论，并推动了现代生物学的发展进程。这项研究不仅改变了人们对生命本质的认知，也为后续的研究提供了重要的理论基础。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1238934400,
+    "load_duration": 4553900,
+    "prompt_eval_count": 80,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 30807000,
+    "eval_count": 164,
+    "eval_duration": 1199206000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794754215.2331572,
+      "nvidia_smi": {
+        "timestamp_unix": 1794754215.2331676,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1799.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 29,
+            "mem_util_pct": 11,
+            "power_w": 55.346,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794754215.2450209,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.51953125,
+        "vms_mib": 65.76171875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 24644399,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6849.18359375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.51953125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6802.1484375,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794754215.2701356,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794754216.5138192,
+      "nvidia_smi": {
+        "timestamp_unix": 1794754216.513827,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1799.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 43,
+            "mem_util_pct": 17,
+            "power_w": 73.755,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794754216.5248454,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.51953125,
+        "vms_mib": 65.76171875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 24645374,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6849.18359375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.51953125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6802.1484375,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794754216.5491886,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794754215.2733653,
+      "response_received_unix": 1794754216.5136988,
+      "first_byte_unix": 1794754216.5135639,
+      "total_wall_ms": 1240.3335571289062,
+      "queue_wait_ms": 1240.1986122131348,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 14:50:16 GMT",
+        "Content-Length": "1260",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794754216.5523517,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794754215.2732406
+    }
+  },
+  "wall_clock_unix": 1794754216.5523517
+}

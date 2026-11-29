@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "kor_Hang",
+  "sample_id": "s0009",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n공시된 속도 제한은 이전 및 이후 구간보다 눈에 띄게 낮으며 - 보통 35-40 mph(56-64 km/h) - 해당 구간 내에선 속도 준수 엄수가 다른 구간보다 훨씬 중요합니다\n\n/no_think",
+    "source_text": "공시된 속도 제한은 이전 및 이후 구간보다 눈에 띄게 낮으며 - 보통 35-40 mph(56-64 km/h) - 해당 구간 내에선 속도 준수 엄수가 다른 구간보다 훨씬 중요합니다"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "공시된 속도 제한은 이전 및 이후 구간보다 눈에 띄게 낮으며, 이는 차량의 안전성과 효율성을 보장하기 위한 필수 조치입니다. 속도 제한은 단순히 법적 기준이 아니라, 운전자의 신체적 부담을 줄이고 사고 위험을 최소화하는 데 중요한 역할을 합니다. 특히 주행 거리나 도로 유형에 따라 속도가 달라질 수 있으므로, 이제는 더 느린 속도로 운전하는 것이 더 안전합니다. 또한, 속도 제한은 단순히 법규를 준수하는 것뿐만 아니라, 차량의 성능과 편안함을 균형 있게 유지하는 데도 기여합니다. 경사진 도로나 고속도로에서는 속도 제한이 더 중요해지며, 이는 운전자의 체력 소모를 줄이고 탑승감을 향상시킵니다. 따라서 공시된 속도 제한을 잘 이해하고 준수하는 것은 안전한 교통 환경을 유지하는 데 필수적입니다.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 695829300,
+    "load_duration": 4637800,
+    "prompt_eval_duration": 4768000,
+    "eval_duration": 672062000,
+    "eval_count": 256,
+    "prompt_eval_count": 142,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:23:04.4674412Z",
+    "message": {
+      "role": "assistant",
+      "content": "공시된 속도 제한은 이전 및 이후 구간보다 눈에 띄게 낮으며, 이는 차량의 안전성과 효율성을 보장하기 위한 필수 조치입니다. 속도 제한은 단순히 법적 기준이 아니라, 운전자의 신체적 부담을 줄이고 사고 위험을 최소화하는 데 중요한 역할을 합니다. 특히 주행 거리나 도로 유형에 따라 속도가 달라질 수 있으므로, 이제는 더 느린 속도로 운전하는 것이 더 안전합니다. 또한, 속도 제한은 단순히 법규를 준수하는 것뿐만 아니라, 차량의 성능과 편안함을 균형 있게 유지하는 데도 기여합니다. 경사진 도로나 고속도로에서는 속도 제한이 더 중요해지며, 이는 운전자의 체력 소모를 줄이고 탑승감을 향상시킵니다. 따라서 공시된 속도 제한을 잘 이해하고 준수하는 것은 안전한 교통 환경을 유지하는 데 필수적입니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 695829300,
+    "load_duration": 4637800,
+    "prompt_eval_count": 142,
+    "prompt_eval_cached_count": 138,
+    "prompt_eval_duration": 4768000,
+    "eval_count": 256,
+    "eval_duration": 672062000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741783.7279434,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741783.727951,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 27,
+            "mem_util_pct": 11,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741783.744852,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.73828125,
+        "vms_mib": 66.27734375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12111888,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2071.10546875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.73828125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2023.85546875,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741783.7680988,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741784.468369,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741784.4683766,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 64.325,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741784.4925432,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.73828125,
+        "vms_mib": 66.27734375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12113224,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2071.10546875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.73828125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2023.85546875,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741784.516185,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741783.7711995,
+      "response_received_unix": 1794741784.468252,
+      "first_byte_unix": 1794741784.4681141,
+      "total_wall_ms": 697.0524787902832,
+      "queue_wait_ms": 696.9146728515625,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:23:04 GMT",
+        "Content-Length": "1294",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741784.5203593,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741783.7710814
+    }
+  },
+  "wall_clock_unix": 1794741784.5203593
+}

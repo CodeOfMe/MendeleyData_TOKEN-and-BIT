@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "fra_Latn",
+  "sample_id": "s0103",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Veuillez écrire environ 256 caractères de texte en français sur le sujet suggéré par la phrase suivante. Pas de salutations ni d'explications, juste le paragraphe :\n\nPas moins de 20 % de l'eau qui se jette des rivières de la planète dans les océans provient de l'Amazone.\n\n/no_think",
+    "source_text": "Pas moins de 20 % de l'eau qui se jette des rivières de la planète dans les océans provient de l'Amazone."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "L'Amazone est l'une des plus grandes vallées du monde, avec des cours d'eau qui coulent à travers des pays et des régions diverses. Mais la quantité d'eau qui y pénètre est impressionnante. Selon les estimations, environ 20 % de l'eau qui se jette des rivières de la planète dans les océans provient de l'Amazone. Cela signifie que l'eau de l'Amazone est responsable de la grande partie de l'eau qui se trouve dans les océans.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 411604000,
+    "load_duration": 4572000,
+    "prompt_eval_duration": 9351000,
+    "eval_duration": 383901000,
+    "eval_count": 124,
+    "prompt_eval_count": 112,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T08:54:57.098691Z",
+    "message": {
+      "role": "assistant",
+      "content": "L'Amazone est l'une des plus grandes vallées du monde, avec des cours d'eau qui coulent à travers des pays et des régions diverses. Mais la quantité d'eau qui y pénètre est impressionnante. Selon les estimations, environ 20 % de l'eau qui se jette des rivières de la planète dans les océans provient de l'Amazone. Cela signifie que l'eau de l'Amazone est responsable de la grande partie de l'eau qui se trouve dans les océans."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 411604000,
+    "load_duration": 4572000,
+    "prompt_eval_count": 112,
+    "prompt_eval_cached_count": 68,
+    "prompt_eval_duration": 9351000,
+    "eval_count": 124,
+    "eval_duration": 383901000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794819296.6507332,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819296.650742,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 61,
+            "mem_util_pct": 46,
+            "power_w": 60.867,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819296.6644235,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.015625,
+        "vms_mib": 65.578125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3542293,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3451.1015625,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.015625,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3404.921875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819296.6849763,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794819297.0996768,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819297.099685,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 80.092,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819297.1273973,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.12890625,
+        "vms_mib": 65.703125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3543044,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3456.03125,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.12890625,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3409.73828125,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819297.1479616,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794819296.6864076,
+      "response_received_unix": 1794819297.0995622,
+      "first_byte_unix": 1794819297.099424,
+      "total_wall_ms": 413.15460205078125,
+      "queue_wait_ms": 413.01631927490234,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 08:54:57 GMT",
+        "Content-Length": "758",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794819297.1493213,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794819296.6862912
+    }
+  },
+  "wall_clock_unix": 1794819297.1493213
+}

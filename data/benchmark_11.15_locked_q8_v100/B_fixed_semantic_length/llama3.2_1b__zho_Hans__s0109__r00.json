@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0109",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n支架式教学可以线上或线下进行，换句话说，老师是支架式教学的一种形式，就像 Microsoft Office 里的回形针小助手一样。\n\n/no_think",
+    "source_text": "支架式教学可以线上或线下进行，换句话说，老师是支架式教学的一种形式，就像 Microsoft Office 里的回形针小助手一样。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "支架式教学的形式多种多样，包括线上和线下教学。线上教学可以通过网络连接进行，例如通过视频会议或在线课堂。这种形式让老师可以提供实时的指导和支持，帮助学生更好地理解复杂的概念。线上教学的好处在于可以更快地提供资源和支持，例如通过视频教材和在线资源，学生可以更容易地获取必要的信息。线上教学还可以减少老师的 commuting时间和工作负担，提高教学质量。线上教学的缺点在于可能存在学生之间的差异，导致教学效果不一致。线下教学则需要老师和学生在同一地点进行教学，需要更多的时间和精力。线下教学的好处在于可以更好地建立学生之间的关系，提高教学效果。线下教学的缺点在于可能存在 teacher 和 student 的差异，导致教学效果不一致。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 680810000,
+    "load_duration": 4632000,
+    "prompt_eval_duration": 9366000,
+    "eval_duration": 655433000,
+    "eval_count": 210,
+    "prompt_eval_count": 111,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:44:40.6401367Z",
+    "message": {
+      "role": "assistant",
+      "content": "支架式教学的形式多种多样，包括线上和线下教学。线上教学可以通过网络连接进行，例如通过视频会议或在线课堂。这种形式让老师可以提供实时的指导和支持，帮助学生更好地理解复杂的概念。线上教学的好处在于可以更快地提供资源和支持，例如通过视频教材和在线资源，学生可以更容易地获取必要的信息。线上教学还可以减少老师的 commuting时间和工作负担，提高教学质量。线上教学的缺点在于可能存在学生之间的差异，导致教学效果不一致。线下教学则需要老师和学生在同一地点进行教学，需要更多的时间和精力。线下教学的好处在于可以更好地建立学生之间的关系，提高教学效果。线下教学的缺点在于可能存在 teacher 和 student 的差异，导致教学效果不一致。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 680810000,
+    "load_duration": 4632000,
+    "prompt_eval_count": 111,
+    "prompt_eval_cached_count": 64,
+    "prompt_eval_duration": 9366000,
+    "eval_count": 210,
+    "eval_duration": 655433000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771879.8954208,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771879.8954296,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 40,
+            "mem_util_pct": 30,
+            "power_w": 60.867,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771879.9153328,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.13671875,
+        "vms_mib": 66.42578125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39647186,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3288.1015625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.13671875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3240.44140625,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771879.9404771,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771880.6411986,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771880.6412065,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 80,
+            "mem_util_pct": 61,
+            "power_w": 84.66,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771880.6656888,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.13671875,
+        "vms_mib": 66.42578125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39648344,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3288.1015625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.13671875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3240.44140625,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771880.6896482,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771879.9436846,
+      "response_received_unix": 1794771880.6410844,
+      "first_byte_unix": 1794771880.64094,
+      "total_wall_ms": 697.3998546600342,
+      "queue_wait_ms": 697.2553730010986,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:44:40 GMT",
+        "Content-Length": "1218",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771880.6928215,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771879.9435658
+    }
+  },
+  "wall_clock_unix": 1794771880.6928215
+}

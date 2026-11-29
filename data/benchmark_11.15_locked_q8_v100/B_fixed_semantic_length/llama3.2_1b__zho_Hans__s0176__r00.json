@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0176",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n摩尔多瓦的首都是基希讷乌。当地语言是罗马尼亚语，但俄语也被广泛使用。\n\n/no_think",
+    "source_text": "摩尔多瓦的首都是基希讷乌。当地语言是罗马尼亚语，但俄语也被广泛使用。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "摩尔多瓦的首都基希讷乌是罗马尼亚语的中心，但俄语也被广泛使用。该国的历史和文化有着丰富的多样性，包括基辅的历史遗迹和亚历山大大帝的遗迹。摩尔多瓦的自然资源丰富，包括石油、天然气、矿物和水。该国的经济主要依靠石油和天然气的出口。摩尔多瓦是欧洲最大的非俄罗斯国家，拥有着丰富的自然资源和历史文化遗产。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 417202700,
+    "load_duration": 4571000,
+    "prompt_eval_duration": 8687000,
+    "eval_duration": 394445000,
+    "eval_count": 128,
+    "prompt_eval_count": 101,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:50:52.1100229Z",
+    "message": {
+      "role": "assistant",
+      "content": "摩尔多瓦的首都基希讷乌是罗马尼亚语的中心，但俄语也被广泛使用。该国的历史和文化有着丰富的多样性，包括基辅的历史遗迹和亚历山大大帝的遗迹。摩尔多瓦的自然资源丰富，包括石油、天然气、矿物和水。该国的经济主要依靠石油和天然气的出口。摩尔多瓦是欧洲最大的非俄罗斯国家，拥有着丰富的自然资源和历史文化遗产。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 417202700,
+    "load_duration": 4571000,
+    "prompt_eval_count": 101,
+    "prompt_eval_cached_count": 65,
+    "prompt_eval_duration": 8687000,
+    "eval_count": 128,
+    "eval_duration": 394445000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794772251.6443942,
+      "nvidia_smi": {
+        "timestamp_unix": 1794772251.6444027,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 49,
+            "mem_util_pct": 38,
+            "power_w": 61.776,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794772251.664975,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.03125,
+        "vms_mib": 66.31640625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 40161847,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4603.2421875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.03125,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4555.6875,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794772251.6888304,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794772252.1109893,
+      "nvidia_smi": {
+        "timestamp_unix": 1794772252.1109977,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 85.548,
+            "temp_c": 59,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794772252.1349194,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.03125,
+        "vms_mib": 66.31640625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 40162553,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4596.30078125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.03125,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4548.74609375,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794772252.158977,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794772251.6921525,
+      "response_received_unix": 1794772252.1108797,
+      "first_byte_unix": 1794772252.1107404,
+      "total_wall_ms": 418.72715950012207,
+      "queue_wait_ms": 418.58792304992676,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:50:52 GMT",
+        "Content-Length": "767",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794772252.1622207,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794772251.692038
+    }
+  },
+  "wall_clock_unix": 1794772252.1622207
+}

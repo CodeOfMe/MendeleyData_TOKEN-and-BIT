@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0096",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n誰が書いたのかは不明ですが、この大きな羊皮紙（29.75インチ×24.5インチと測定）はその実用初期に巻かれた状態で保管されてしたことがわかっています。\n\n/no_think",
+    "source_text": "誰が書いたのかは不明ですが、この大きな羊皮紙（29.75インチ×24.5インチと測定）はその実用初期に巻かれた状態で保管されてしたことがわかっています。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "この大きな羊皮紙は、1945年から1950年代にかけて、米国で作られたものです。日本では、1945年から1950年代にかけて、米国で作られた大きな羊皮紙を、実用初期に巻かれた状態で保管してきたことがわかっています。\n\nこの羊皮紙は、1945年から1950年代にかけて、米国で作られたもので、30インチ×24インチの大きさです。日本では、1945年から1950年代にかけて、米国で作られた大きな羊皮紙を、実用初期に巻かれた状態で保管してきたことがわかっています。\n\nこの羊皮紙は、1945年から1950年代にかけて、米国で作られたもので、30インチ×24インチの大きさです。日本では、1945年から1950年代にかけて、米国で作られた大きな羊皮紙を、実用初期に巻かれた状態で保管してきたことがわかっています。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 735309800,
+    "load_duration": 4427100,
+    "prompt_eval_duration": 4389000,
+    "eval_duration": 715392000,
+    "eval_count": 231,
+    "prompt_eval_count": 104,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:45:31.8330441Z",
+    "message": {
+      "role": "assistant",
+      "content": "この大きな羊皮紙は、1945年から1950年代にかけて、米国で作られたものです。日本では、1945年から1950年代にかけて、米国で作られた大きな羊皮紙を、実用初期に巻かれた状態で保管してきたことがわかっています。\n\nこの羊皮紙は、1945年から1950年代にかけて、米国で作られたもので、30インチ×24インチの大きさです。日本では、1945年から1950年代にかけて、米国で作られた大きな羊皮紙を、実用初期に巻かれた状態で保管してきたことがわかっています。\n\nこの羊皮紙は、1945年から1950年代にかけて、米国で作られたもので、30インチ×24インチの大きさです。日本では、1945年から1950年代にかけて、米国で作られた大きな羊皮紙を、実用初期に巻かれた状態で保管してきたことがわかっています。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 735309800,
+    "load_duration": 4427100,
+    "prompt_eval_count": 104,
+    "prompt_eval_cached_count": 103,
+    "prompt_eval_duration": 4389000,
+    "eval_count": 231,
+    "eval_duration": 715392000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794768331.0517507,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768331.051762,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 58,
+            "mem_util_pct": 44,
+            "power_w": 60.867,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768331.0697982,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.671875,
+        "vms_mib": 66.8125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35199122,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4140.4765625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.671875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4092.28515625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768331.0937812,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794768331.834104,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768331.834112,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 63,
+            "power_w": 97.572,
+            "temp_c": 59,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768331.8531516,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.671875,
+        "vms_mib": 66.8125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35200388,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4140.4765625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.671875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4092.28515625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768331.8773396,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794768331.0970194,
+      "response_received_unix": 1794768331.8339925,
+      "first_byte_unix": 1794768331.833855,
+      "total_wall_ms": 736.9730472564697,
+      "queue_wait_ms": 736.8354797363281,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:45:31 GMT",
+        "Content-Length": "1265",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794768331.8804693,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794768331.0969017
+    }
+  },
+  "wall_clock_unix": 1794768331.8804693
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "jpn_Jpan",
+  "sample_id": "s0089",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章が示すテーマについて、日本后語で約256文字の本文を書いてください。挨拶や説明は不要です。本文の段落のみを書いてください：\n\nイギリスでは、16世紀にはすでに貨車道が敷設されていました。\n\n/no_think",
+    "source_text": "イギリスでは、16世紀にはすでに貨車道が敷設されていました。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "イギリスにおける16世紀の貨車道の発展は、商業活動の拡大と国家統治の効率化を支える重要な要素でした。特に、ロンドンからマンチェスターへの通過路や、ロンドンからイングランドの他の港へ向かう船舶の航行に貨車が不可欠であり、これにより陸上輸送の速度とコストが劇的に低下しました。この時期の貨車道は、道路網の整備と同時に、海上輸送との連携を強化し、商業の国際化を促進する基盤となりました。特に、16世紀末から17世紀初頭にかけての「貨車法」などの法律が制定され、貨車の安全基準や運行ルートが明確化されたことで、物流の信頼性が飛躍的に向上しました。この時代の貨車道は、単なる交通インフラではなく、経済成長を支える「鉄道の前駆体」として、日本の近代化に大きく寄与したのです。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 638873800,
+    "load_duration": 4582900,
+    "prompt_eval_duration": 4701000,
+    "eval_duration": 617436000,
+    "eval_count": 235,
+    "prompt_eval_count": 86,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:17:18.1917604Z",
+    "message": {
+      "role": "assistant",
+      "content": "イギリスにおける16世紀の貨車道の発展は、商業活動の拡大と国家統治の効率化を支える重要な要素でした。特に、ロンドンからマンチェスターへの通過路や、ロンドンからイングランドの他の港へ向かう船舶の航行に貨車が不可欠であり、これにより陸上輸送の速度とコストが劇的に低下しました。この時期の貨車道は、道路網の整備と同時に、海上輸送との連携を強化し、商業の国際化を促進する基盤となりました。特に、16世紀末から17世紀初頭にかけての「貨車法」などの法律が制定され、貨車の安全基準や運行ルートが明確化されたことで、物流の信頼性が飛躍的に向上しました。この時代の貨車道は、単なる交通インフラではなく、経済成長を支える「鉄道の前駆体」として、日本の近代化に大きく寄与したのです。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 638873800,
+    "load_duration": 4582900,
+    "prompt_eval_count": 86,
+    "prompt_eval_cached_count": 82,
+    "prompt_eval_duration": 4701000,
+    "eval_count": 235,
+    "eval_duration": 617436000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741437.477243,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741437.4772508,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 46,
+            "mem_util_pct": 19,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741437.4945776,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.8203125,
+        "vms_mib": 65.34765625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11558740,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1704.32421875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.8203125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1657.9921875,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741437.517856,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741438.192655,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741438.192663,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 66.618,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741438.212801,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.8203125,
+        "vms_mib": 65.34765625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 11560002,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1704.32421875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.8203125,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1657.9921875,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741438.2369287,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741437.5213356,
+      "response_received_unix": 1794741438.1925378,
+      "first_byte_unix": 1794741438.1924007,
+      "total_wall_ms": 671.2021827697754,
+      "queue_wait_ms": 671.065092086792,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:17:18 GMT",
+        "Content-Length": "1319",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741438.241305,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741437.5212083
+    }
+  },
+  "wall_clock_unix": 1794741438.241305
+}

@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "rus_Cyrl",
+  "sample_id": "s0176",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Пожалуйста, напишите примерно 256 символов текста на русском языке по теме, подразумеваемой следующим предложением. Без приветствий и пояснений, только сам абзац:\n\nСтолицей Молдовы является Кишинёв. Местный язык — румынский, но русский также широко распространён.\n\n/no_think",
+    "source_text": "Столицей Молдовы является Кишинёв. Местный язык — румынский, но русский также широко распространён."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Молдавия - это страна, расположенная в юго-западной части Европы, на границе с Румынией и Украиной. Кишинёв, как столица, является центром правительства и культуры страны. Молдавский язык - это родный язык большинства молдаван, но также widely spoken в стране, поскольку русский является вторым языком.",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 334040400,
+    "load_duration": 4730700,
+    "prompt_eval_duration": 9462000,
+    "eval_duration": 296737000,
+    "eval_count": 95,
+    "prompt_eval_count": 118,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T09:22:00.9562988Z",
+    "message": {
+      "role": "assistant",
+      "content": "Молдавия - это страна, расположенная в юго-западной части Европы, на границе с Румынией и Украиной. Кишинёв, как столица, является центром правительства и культуры страны. Молдавский язык - это родный язык большинства молдаван, но также widely spoken в стране, поскольку русский является вторым языком."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 334040400,
+    "load_duration": 4730700,
+    "prompt_eval_count": 118,
+    "prompt_eval_cached_count": 76,
+    "prompt_eval_duration": 9462000,
+    "eval_count": 95,
+    "eval_duration": 296737000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794820920.560746,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820920.5607545,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 76,
+            "mem_util_pct": 58,
+            "power_w": 61.383,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820920.5804777,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.8828125,
+        "vms_mib": 65.3203125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5708435,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8128.06640625,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.8828125,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8082.01953125,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820920.6017816,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794820920.9573505,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820920.9573586,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 75,
+            "mem_util_pct": 56,
+            "power_w": 106.383,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820920.9733002,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.08203125,
+        "vms_mib": 65.5546875,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 5709040,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8136.17578125,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.08203125,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8089.9296875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820920.9938643,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794820920.6032283,
+      "response_received_unix": 1794820920.9572377,
+      "first_byte_unix": 1794820920.9571044,
+      "total_wall_ms": 354.00938987731934,
+      "queue_wait_ms": 353.87611389160156,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 09:22:00 GMT",
+        "Content-Length": "860",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794820920.9952643,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794820920.6031091
+    }
+  },
+  "wall_clock_unix": 1794820920.9952643
+}

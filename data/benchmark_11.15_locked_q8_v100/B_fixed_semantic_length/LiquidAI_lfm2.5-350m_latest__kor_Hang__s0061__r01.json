@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "kor_Hang",
+  "sample_id": "s0061",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n다양한 범위의 미기후, 각기 다른 토양과 다양한 높이의 고도로 인해 넓은 범위의 다양한 식물 군이 존재합니다.\n\n/no_think",
+    "source_text": "다양한 범위의 미기후, 각기 다른 토양과 다양한 높이의 고도로 인해 넓은 범위의 다양한 식물 군이 존재합니다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "다양한 환경 조건에서 서로 다른 생태계가 발달하는 이유는 물리적 요인과 생태적 요인이 복합적으로 작용하기 때문입니다. 예를 들어, 고지대에서는 강한 바람과 낮은 온도가 토양의 영양분을 고갈시키고, 산악 지역에서는 습한 기후와 높은 고도로 인해 식물이 적응해야 합니다. 이러한 조건들은 각 식물군이 특정한 서식지에만 적응하게 만드는 주요 요인입니다. 또한, 식물의 성장 속도와 생존 가능성은 고도와 토양의 미기후 변화에 따라 크게 달라질 수 있습니다. 이러한 변화는 지역의 생태계 구조를 형성하고, 다양한 종이 서로 다른 환경에서 번성할 수 있는 기회를 제공합니다.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 563010700,
+    "load_duration": 4629400,
+    "prompt_eval_duration": 4551000,
+    "eval_duration": 525722000,
+    "eval_count": 199,
+    "prompt_eval_count": 118,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:26:22.1001157Z",
+    "message": {
+      "role": "assistant",
+      "content": "다양한 환경 조건에서 서로 다른 생태계가 발달하는 이유는 물리적 요인과 생태적 요인이 복합적으로 작용하기 때문입니다. 예를 들어, 고지대에서는 강한 바람과 낮은 온도가 토양의 영양분을 고갈시키고, 산악 지역에서는 습한 기후와 높은 고도로 인해 식물이 적응해야 합니다. 이러한 조건들은 각 식물군이 특정한 서식지에만 적응하게 만드는 주요 요인입니다. 또한, 식물의 성장 속도와 생존 가능성은 고도와 토양의 미기후 변화에 따라 크게 달라질 수 있습니다. 이러한 변화는 지역의 생태계 구조를 형성하고, 다양한 종이 서로 다른 환경에서 번성할 수 있는 기회를 제공합니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 563010700,
+    "load_duration": 4629400,
+    "prompt_eval_count": 118,
+    "prompt_eval_cached_count": 114,
+    "prompt_eval_duration": 4551000,
+    "eval_count": 199,
+    "eval_duration": 525722000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741981.4639208,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741981.4639285,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 21,
+            "power_w": 55.346,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741981.4934952,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.84375,
+        "vms_mib": 65.37109375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12432444,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2279.60546875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.84375,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2233.25,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741981.516885,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741982.1012146,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741982.1012235,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 21,
+            "power_w": 69.948,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741982.1189601,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.94921875,
+        "vms_mib": 65.48828125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12433732,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2283.5,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.94921875,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2237.0390625,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741982.142867,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741981.5203967,
+      "response_received_unix": 1794741982.1010947,
+      "first_byte_unix": 1794741982.1009521,
+      "total_wall_ms": 580.6980133056641,
+      "queue_wait_ms": 580.5554389953613,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:26:22 GMT",
+        "Content-Length": "1117",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741982.1462333,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741981.5202727
+    }
+  },
+  "wall_clock_unix": 1794741982.1462333
+}

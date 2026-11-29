@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "qwen3.5:0.8b",
+  "language": "zho_Hans",
+  "sample_id": "s0187",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n咖喱饭菜是一道以香草和香料为主的菜肴，并配以肉类或蔬菜。\n\n/no_think",
+    "source_text": "咖喱饭菜是一道以香草和香料为主的菜肴，并配以肉类或蔬菜。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "这道菜的核心灵魂在于那抹独特的香气，它源自于精心调配的香草与香料混合物，这些天然植物赋予了食物一种温暖而诱人的气息。厨师们会选用各种新鲜的花叶蔬菜作为基底，如胡萝卜、洋葱和西兰花等，它们不仅提供了丰富的口感层次，还能为菜肴增添清新的风味。肉类部分则扮演着重要的角色，可以是肥美的猪肉或是鲜嫩的牛肉，它们通过炖煮的方式吸收了香料的味道，使得整道菜更加浓郁鲜美。此外，还会加入适量的奶油或黄油来增加顺滑的口感，同时保持食材的原汁原味。最后，撒上一些黑胡椒和盐作为提味点缀，让每一口都充满层次感。这种组合不仅满足了味蕾的享受，更传递出一种家庭烹饪的温暖与爱意。",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 1203215400,
+    "load_duration": 5614700,
+    "prompt_eval_duration": 22316000,
+    "eval_duration": 1160902000,
+    "eval_count": 158,
+    "prompt_eval_count": 75,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T16:14:09.5079814Z",
+    "message": {
+      "role": "assistant",
+      "content": "这道菜的核心灵魂在于那抹独特的香气，它源自于精心调配的香草与香料混合物，这些天然植物赋予了食物一种温暖而诱人的气息。厨师们会选用各种新鲜的花叶蔬菜作为基底，如胡萝卜、洋葱和西兰花等，它们不仅提供了丰富的口感层次，还能为菜肴增添清新的风味。肉类部分则扮演着重要的角色，可以是肥美的猪肉或是鲜嫩的牛肉，它们通过炖煮的方式吸收了香料的味道，使得整道菜更加浓郁鲜美。此外，还会加入适量的奶油或黄油来增加顺滑的口感，同时保持食材的原汁原味。最后，撒上一些黑胡椒和盐作为提味点缀，让每一口都充满层次感。这种组合不仅满足了味蕾的享受，更传递出一种家庭烹饪的温暖与爱意。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1203215400,
+    "load_duration": 5614700,
+    "prompt_eval_count": 75,
+    "prompt_eval_cached_count": 71,
+    "prompt_eval_duration": 22316000,
+    "eval_count": 158,
+    "eval_duration": 1160902000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794759248.2634442,
+      "nvidia_smi": {
+        "timestamp_unix": 1794759248.2634525,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1799.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 17,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794759248.2757542,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.9453125,
+        "vms_mib": 66.16796875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 28056086,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9017.8671875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.9453125,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8970.40625,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794759248.301064,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794759249.5090003,
+      "nvidia_smi": {
+        "timestamp_unix": 1794759249.5090084,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1799.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 44,
+            "mem_util_pct": 17,
+            "power_w": 64.325,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794759249.5294907,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.98046875,
+        "vms_mib": 66.25390625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 28057139,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9016.57421875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.98046875,
+            "status": "running"
+          },
+          {
+            "pid": 17080,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 49351 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8969.078125,
+            "status": "running"
+          },
+          {
+            "pid": 17740,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794759249.553941,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794759248.3041632,
+      "response_received_unix": 1794759249.508893,
+      "first_byte_unix": 1794759249.5087488,
+      "total_wall_ms": 1204.7297954559326,
+      "queue_wait_ms": 1204.5855522155762,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 16:14:09 GMT",
+        "Content-Length": "1157",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794759249.556864,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794759248.3040383
+    }
+  },
+  "wall_clock_unix": 1794759249.556864
+}

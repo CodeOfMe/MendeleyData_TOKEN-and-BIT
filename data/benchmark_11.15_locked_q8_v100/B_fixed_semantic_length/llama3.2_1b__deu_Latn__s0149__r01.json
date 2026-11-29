@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "deu_Latn",
+  "sample_id": "s0149",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Bitte schreiben Sie ungefähr 256 Zeichen Text auf Deutsch über das Thema des folgenden Satzes. Keine Begrüßung, keine Erklärungen, nur den Absatz selbst:\n\nDie Schlagmänner der mittleren Reihe, Sachin Tendulkar und Rahul Dravid, zeigten gute Leistungen und erzielten eine Partnerschaft mit 100 Runs.\n\n/no_think",
+    "source_text": "Die Schlagmänner der mittleren Reihe, Sachin Tendulkar und Rahul Dravid, zeigten gute Leistungen und erzielten eine Partnerschaft mit 100 Runs."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Die Sonne bricht über die Felder, die Bälle rollen schnell\nSachin Tendulkar und Rahul Dravid, zwei Schlagmänner stark\nIhre Körper sind wie Stahl, ihre Hände sind wie Eisen\nSie treffen die Bälle mit einem einzigen Schlag, so stark wie ein Donner\nIhre Partnerschaft ist wie ein Feuer, sie brennt für immer\n100 Runs, das ist ihre Ziele, das ist ihre Leidenschaft\nSie spielen für Indien, sie spielen für ihre Nation\nIhre Leidenschaft ist unerschütterlich, ihre Haltung ist unbesiegbar\nSie sind die Schlagmänner der mittleren Reihe, ihre Namen werden in die Geschichte eingehen\nSachin Tendulkar und Rahul Dravid, zwei Legenden, die ihre Leidenschaft für den Sport teilen",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 616488900,
+    "load_duration": 4370500,
+    "prompt_eval_duration": 3736000,
+    "eval_duration": 604172000,
+    "eval_count": 193,
+    "prompt_eval_count": 118,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T09:10:59.0442769Z",
+    "message": {
+      "role": "assistant",
+      "content": "Die Sonne bricht über die Felder, die Bälle rollen schnell\nSachin Tendulkar und Rahul Dravid, zwei Schlagmänner stark\nIhre Körper sind wie Stahl, ihre Hände sind wie Eisen\nSie treffen die Bälle mit einem einzigen Schlag, so stark wie ein Donner\nIhre Partnerschaft ist wie ein Feuer, sie brennt für immer\n100 Runs, das ist ihre Ziele, das ist ihre Leidenschaft\nSie spielen für Indien, sie spielen für ihre Nation\nIhre Leidenschaft ist unerschütterlich, ihre Haltung ist unbesiegbar\nSie sind die Schlagmänner der mittleren Reihe, ihre Namen werden in die Geschichte eingehen\nSachin Tendulkar und Rahul Dravid, zwei Legenden, die ihre Leidenschaft für den Sport teilen"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 616488900,
+    "load_duration": 4370500,
+    "prompt_eval_count": 118,
+    "prompt_eval_cached_count": 117,
+    "prompt_eval_duration": 3736000,
+    "eval_count": 193,
+    "eval_duration": 604172000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794820258.3679368,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820258.3679447,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 62.293,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820258.3861866,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.53515625,
+        "vms_mib": 65.0390625,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 4848977,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6339.2109375,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.53515625,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6293.51171875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820258.4064932,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794820259.0453103,
+      "nvidia_smi": {
+        "timestamp_unix": 1794820259.0453174,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 80.458,
+            "temp_c": 60,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794820259.0726962,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.5390625,
+        "vms_mib": 65.0390625,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 4850038,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 6339.21484375,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.5390625,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 6293.51171875,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794820259.0932348,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794820258.4079318,
+      "response_received_unix": 1794820259.0451972,
+      "first_byte_unix": 1794820259.0450585,
+      "total_wall_ms": 637.2654438018799,
+      "queue_wait_ms": 637.1266841888428,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 09:10:59 GMT",
+        "Content-Length": "1010",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794820259.09568,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794820258.407814
+    }
+  },
+  "wall_clock_unix": 1794820259.09568
+}

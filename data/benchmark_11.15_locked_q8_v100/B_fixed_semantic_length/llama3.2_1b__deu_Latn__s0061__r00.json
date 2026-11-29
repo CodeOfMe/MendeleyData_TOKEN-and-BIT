@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "deu_Latn",
+  "sample_id": "s0061",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Bitte schreiben Sie ungefähr 256 Zeichen Text auf Deutsch über das Thema des folgenden Satzes. Keine Begrüßung, keine Erklärungen, nur den Absatz selbst:\n\nEr verfügt dank seiner zahlreichen Mikroklimas, verschiedener Böden und abwechselnder Höhenlagen über eine bemerkenswert große Vielfalt an Pflanzengesellschaften.\n\n/no_think",
+    "source_text": "Er verfügt dank seiner zahlreichen Mikroklimas, verschiedener Böden und abwechselnder Höhenlagen über eine bemerkenswert große Vielfalt an Pflanzengesellschaften."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "In den tiefen Tälern und Hängen der Berge entstehen eine Vielzahl von Pflanzenarten, von den feuchten Farnen bis hin zu den trockenen Kräutern, die sich in den unterschiedlichen Bedingungen des Mikroklimas bewegen.\n\n/no_think\n\nIn den höheren Lagen, wo die Sonne weniger hell ist, entwickeln sich Pflanzen, die sich an die schwierigen Bedingungen anpassen, wie z.B. die Büsche, die sich in den Schatten bewegen, um die Sonne zu sparen.\n\n/no_think\n\nIn den steilen und felsigen Höhenlagen entstehen Pflanzen, die sich an die extremen Bedingungen anpassen, wie z.B. die Alpenrosen, die sich an den hohen Temperaturen und den niedrigen Luftdrücken anpassen.\n\n/no_think\n\nIn den Wäldern und Gärten entstehen Pflanzen, die sich an die vielfältigen Bedingungen anpassen, wie z.B. die Blumen, die sich an den verschiedenen Lichtverhältnissen und den verschiedenen Bodenbedingungen anpassen.\n\n/no_think",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 870471500,
+    "load_duration": 5348600,
+    "prompt_eval_duration": 10351000,
+    "eval_duration": 845696000,
+    "eval_count": 272,
+    "prompt_eval_count": 122,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-16T09:04:14.535081Z",
+    "message": {
+      "role": "assistant",
+      "content": "In den tiefen Tälern und Hängen der Berge entstehen eine Vielzahl von Pflanzenarten, von den feuchten Farnen bis hin zu den trockenen Kräutern, die sich in den unterschiedlichen Bedingungen des Mikroklimas bewegen.\n\n/no_think\n\nIn den höheren Lagen, wo die Sonne weniger hell ist, entwickeln sich Pflanzen, die sich an die schwierigen Bedingungen anpassen, wie z.B. die Büsche, die sich in den Schatten bewegen, um die Sonne zu sparen.\n\n/no_think\n\nIn den steilen und felsigen Höhenlagen entstehen Pflanzen, die sich an die extremen Bedingungen anpassen, wie z.B. die Alpenrosen, die sich an den hohen Temperaturen und den niedrigen Luftdrücken anpassen.\n\n/no_think\n\nIn den Wäldern und Gärten entstehen Pflanzen, die sich an die vielfältigen Bedingungen anpassen, wie z.B. die Blumen, die sich an den verschiedenen Lichtverhältnissen und den verschiedenen Bodenbedingungen anpassen.\n\n/no_think"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 870471500,
+    "load_duration": 5348600,
+    "prompt_eval_count": 122,
+    "prompt_eval_cached_count": 69,
+    "prompt_eval_duration": 10351000,
+    "eval_count": 272,
+    "eval_duration": 845696000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794819853.5981157,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819853.5981233,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 4,
+            "mem_util_pct": 3,
+            "power_w": 59.956,
+            "temp_c": 54,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819853.622729,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.33984375,
+        "vms_mib": 64.828125,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 4285198,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4988.78515625,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.33984375,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4943.28125,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819853.6428545,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794819854.5361543,
+      "nvidia_smi": {
+        "timestamp_unix": 1794819854.5361624,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 107.324,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794819854.5524528,
+        "ollama_pid": 1604,
+        "pid": 1604,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.51171875,
+        "vms_mib": 65.0,
+        "num_threads": 26,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 4286818,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4983.953125,
+        "tree_threads": 70,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 1604,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.51171875,
+            "status": "running"
+          },
+          {
+            "pid": 17252,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 55878 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4938.27734375,
+            "status": "running"
+          },
+          {
+            "pid": 4940,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.1640625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794819854.5726266,
+        "ollama_pid": 1604,
+        "error": "/proc/1604 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794819853.6443164,
+      "response_received_unix": 1794819854.5360444,
+      "first_byte_unix": 1794819854.535901,
+      "total_wall_ms": 891.7279243469238,
+      "queue_wait_ms": 891.5846347808838,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Mon, 16 Nov 2026 09:04:14 GMT",
+        "Content-Length": "1239",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794819854.5739613,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794819853.6441967
+    }
+  },
+  "wall_clock_unix": 1794819854.5739613
+}

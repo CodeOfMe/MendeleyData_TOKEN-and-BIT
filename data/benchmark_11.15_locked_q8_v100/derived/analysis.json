@@ -1,0 +1,751 @@
+{
+  "diagnostics": {
+    "empty_response_counts": {
+      "granite4:350m-h": 30,
+      "LiquidAI/lfm2.5-350m:latest": 35
+    },
+    "n_empty_total": 65,
+    "n_total": 80000,
+    "note": "Runs with empty response_text are kept in the raw JSON for auditability but are excluded from mean-per-cell statistics below because their Bit/s = 0 would be misleading."
+  },
+  "RQ1_ranking_consistency": {
+    "overall": {
+      "spearman_r": 0.7674871073605251,
+      "spearman_p": 1.0093638380533958e-16,
+      "kendall_tau": 0.5550632911392405,
+      "kendall_p": 3.1628014304727177e-13
+    },
+    "by_language": {
+      "deu_Latn": {
+        "spearman_r": 0.8545454545454544,
+        "spearman_p": 0.0016368033159867143,
+        "kendall_tau": 0.7333333333333333,
+        "kendall_p": 0.002212852733686067
+      },
+      "eng_Latn": {
+        "spearman_r": 0.7939393939393938,
+        "spearman_p": 0.0060999233136969115,
+        "kendall_tau": 0.6888888888888888,
+        "kendall_p": 0.00468694885361552
+      },
+      "fra_Latn": {
+        "spearman_r": 0.9636363636363635,
+        "spearman_p": 7.320974809529922e-06,
+        "kendall_tau": 0.8666666666666666,
+        "kendall_p": 0.00011518959435626102
+      },
+      "jpn_Jpan": {
+        "spearman_r": 0.8909090909090909,
+        "spearman_p": 0.0005421442248338665,
+        "kendall_tau": 0.7777777777777777,
+        "kendall_p": 0.0009463183421516755
+      },
+      "kor_Hang": {
+        "spearman_r": 0.8545454545454544,
+        "spearman_p": 0.0016368033159867143,
+        "kendall_tau": 0.7333333333333333,
+        "kendall_p": 0.002212852733686067
+      },
+      "rus_Cyrl": {
+        "spearman_r": 0.9636363636363635,
+        "spearman_p": 7.320974809529922e-06,
+        "kendall_tau": 0.8666666666666666,
+        "kendall_p": 0.00011518959435626102
+      },
+      "spa_Latn": {
+        "spearman_r": 0.9636363636363635,
+        "spearman_p": 7.320974809529922e-06,
+        "kendall_tau": 0.8666666666666666,
+        "kendall_p": 0.00011518959435626102
+      },
+      "zho_Hans": {
+        "spearman_r": 0.6121212121212121,
+        "spearman_p": 0.05997214247725524,
+        "kendall_tau": 0.4222222222222222,
+        "kendall_p": 0.10831349206349207
+      }
+    }
+  },
+  "RQ2_language_changes_mapping": {
+    "deu_Latn": {
+      "spearman_r": 0.8545454545454544,
+      "spearman_p": 0.0016368033159867143,
+      "kendall_tau": 0.7333333333333333,
+      "kendall_p": 0.002212852733686067
+    },
+    "eng_Latn": {
+      "spearman_r": 0.7939393939393938,
+      "spearman_p": 0.0060999233136969115,
+      "kendall_tau": 0.6888888888888888,
+      "kendall_p": 0.00468694885361552
+    },
+    "fra_Latn": {
+      "spearman_r": 0.9636363636363635,
+      "spearman_p": 7.320974809529922e-06,
+      "kendall_tau": 0.8666666666666666,
+      "kendall_p": 0.00011518959435626102
+    },
+    "jpn_Jpan": {
+      "spearman_r": 0.8909090909090909,
+      "spearman_p": 0.0005421442248338665,
+      "kendall_tau": 0.7777777777777777,
+      "kendall_p": 0.0009463183421516755
+    },
+    "kor_Hang": {
+      "spearman_r": 0.8545454545454544,
+      "spearman_p": 0.0016368033159867143,
+      "kendall_tau": 0.7333333333333333,
+      "kendall_p": 0.002212852733686067
+    },
+    "rus_Cyrl": {
+      "spearman_r": 0.9636363636363635,
+      "spearman_p": 7.320974809529922e-06,
+      "kendall_tau": 0.8666666666666666,
+      "kendall_p": 0.00011518959435626102
+    },
+    "spa_Latn": {
+      "spearman_r": 0.9636363636363635,
+      "spearman_p": 7.320974809529922e-06,
+      "kendall_tau": 0.8666666666666666,
+      "kendall_p": 0.00011518959435626102
+    },
+    "zho_Hans": {
+      "spearman_r": 0.6121212121212121,
+      "spearman_p": 0.05997214247725524,
+      "kendall_tau": 0.4222222222222222,
+      "kendall_p": 0.10831349206349207
+    }
+  },
+  "RQ3_tokenizer_explains_gap": {
+    "linear_regression_Bit_per_s_on_Token_per_s": {
+      "slope": 27.609624801245072,
+      "intercept": 1713.4187631672512,
+      "r": 0.7723263469745411,
+      "r2": 0.5964879862310392,
+      "p": 4.914761368344579e-17,
+      "se": 2.571227993842809,
+      "note": "If R² ≈ 1, Token/s alone is enough. If R² < 1, Bytes/Token explains the residual — Bit/s carries extra information."
+    },
+    "spearman_BytesPerToken_vs_BitsPerToken": {
+      "spearman_r": 1.0,
+      "spearman_p": 0.0,
+      "kendall_tau": 0.9999999999999999,
+      "kendall_p": 2.79448815534141e-119
+    }
+  },
+  "RQ4_ranking_flips": {
+    "significant_flips": [
+      {
+        "experiment": "A_fixed_tokens",
+        "model": "granite4:350m-h",
+        "language": "deu_Latn",
+        "token_rank": 7,
+        "bit_rank": 3,
+        "rank_diff": -4
+      },
+      {
+        "experiment": "B_fixed_semantic_length",
+        "model": "qwen3:0.6b-q8",
+        "language": "deu_Latn",
+        "token_rank": 5,
+        "bit_rank": 7,
+        "rank_diff": 2
+      },
+      {
+        "experiment": "A_fixed_tokens",
+        "model": "qwen3:0.6b-q8",
+        "language": "eng_Latn",
+        "token_rank": 6,
+        "bit_rank": 4,
+        "rank_diff": -2
+      },
+      {
+        "experiment": "A_fixed_tokens",
+        "model": "llama3.2:1b",
+        "language": "eng_Latn",
+        "token_rank": 3,
+        "bit_rank": 8,
+        "rank_diff": 5
+      },
+      {
+        "experiment": "A_fixed_tokens",
+        "model": "qwen3:0.6b-q8",
+        "language": "jpn_Jpan",
+        "token_rank": 6,
+        "bit_rank": 3,
+        "rank_diff": -3
+      },
+      {
+        "experiment": "B_fixed_semantic_length",
+        "model": "llama3.2:1b",
+        "language": "jpn_Jpan",
+        "token_rank": 3,
+        "bit_rank": 6,
+        "rank_diff": 3
+      },
+      {
+        "experiment": "A_fixed_tokens",
+        "model": "granite4:350m-h",
+        "language": "kor_Hang",
+        "token_rank": 7,
+        "bit_rank": 3,
+        "rank_diff": -4
+      },
+      {
+        "experiment": "A_fixed_tokens",
+        "model": "LiquidAI/lfm2.5-350m:latest",
+        "language": "zho_Hans",
+        "token_rank": 1,
+        "bit_rank": 4,
+        "rank_diff": 3
+      },
+      {
+        "experiment": "A_fixed_tokens",
+        "model": "qwen3:0.6b-q8",
+        "language": "zho_Hans",
+        "token_rank": 6,
+        "bit_rank": 1,
+        "rank_diff": -5
+      },
+      {
+        "experiment": "A_fixed_tokens",
+        "model": "llama3.2:1b",
+        "language": "zho_Hans",
+        "token_rank": 3,
+        "bit_rank": 5,
+        "rank_diff": 2
+      },
+      {
+        "experiment": "B_fixed_semantic_length",
+        "model": "qwen3:0.6b-q8",
+        "language": "zho_Hans",
+        "token_rank": 5,
+        "bit_rank": 2,
+        "rank_diff": -3
+      },
+      {
+        "experiment": "B_fixed_semantic_length",
+        "model": "qwen3.5:0.8b",
+        "language": "zho_Hans",
+        "token_rank": 10,
+        "bit_rank": 7,
+        "rank_diff": -3
+      },
+      {
+        "experiment": "B_fixed_semantic_length",
+        "model": "llama3.2:1b",
+        "language": "zho_Hans",
+        "token_rank": 4,
+        "bit_rank": 6,
+        "rank_diff": 2
+      }
+    ],
+    "n_significant": 13,
+    "n_cells_compared": 80
+  },
+  "RQ5_model_size_effect": {
+    "large_>8B": {
+      "n": 32000,
+      "models": [
+        "LiquidAI/lfm2.5-350m:latest",
+        "granite4:350m-h"
+      ],
+      "token_per_second_mean": 2379.364591023365,
+      "bit_per_second_mean": 11057.851365242732,
+      "bytes_per_token_mean": 3.9281255946557385
+    },
+    "tiny_<2B": {
+      "n": 48000,
+      "models": [
+        "llama3.2:1b",
+        "qwen3.5:0.8b",
+        "qwen3:0.6b-q8"
+      ],
+      "token_per_second_mean": 261.3209081266266,
+      "bit_per_second_mean": 9106.494709137094,
+      "bytes_per_token_mean": 4.5358673559942515
+    }
+  },
+  "RQ6_language_systematic_effect": {
+    "n_per_language": {
+      "deu_Latn": 9970,
+      "eng_Latn": 10000,
+      "fra_Latn": 10000,
+      "jpn_Jpan": 10000,
+      "kor_Hang": 10000,
+      "rus_Cyrl": 9995,
+      "spa_Latn": 10000,
+      "zho_Hans": 9970
+    },
+    "means": {
+      "deu_Latn": 3.9502676905784635,
+      "eng_Latn": 4.914095189030961,
+      "fra_Latn": 4.037815595262245,
+      "jpn_Jpan": 4.07882630125036,
+      "kor_Hang": 3.9263557927061363,
+      "rus_Cyrl": 5.65409450629813,
+      "spa_Latn": 4.05256741821564,
+      "zho_Hans": 3.754082817105036
+    },
+    "one_way_anova_F": 4923.091713945413,
+    "one_way_anova_p": 0.0,
+    "pairwise": [
+      {
+        "lang_a": "deu_Latn",
+        "lang_b": "eng_Latn",
+        "mean_a": 3.9502676905784635,
+        "mean_b": 4.914095189030961,
+        "cohens_d": -1.3237254601321768,
+        "welch_t": -93.56793197098021,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "deu_Latn",
+        "lang_b": "fra_Latn",
+        "mean_a": 3.9502676905784635,
+        "mean_b": 4.037815595262245,
+        "cohens_d": -0.14388884957538944,
+        "welch_t": -10.165959300517835,
+        "welch_p": 3.224282705690911e-24
+      },
+      {
+        "lang_a": "deu_Latn",
+        "lang_b": "jpn_Jpan",
+        "mean_a": 3.9502676905784635,
+        "mean_b": 4.07882630125036,
+        "cohens_d": -0.16209987735741574,
+        "welch_t": -11.460074450104221,
+        "welch_p": 2.6845448043537856e-30
+      },
+      {
+        "lang_a": "deu_Latn",
+        "lang_b": "kor_Hang",
+        "mean_a": 3.9502676905784635,
+        "mean_b": 3.9263557927061363,
+        "cohens_d": 0.02970098172479757,
+        "welch_t": 2.099846610676402,
+        "welch_p": 0.035756784008115994
+      },
+      {
+        "lang_a": "deu_Latn",
+        "lang_b": "rus_Cyrl",
+        "mean_a": 3.9502676905784635,
+        "mean_b": 5.65409450629813,
+        "cohens_d": -1.516128869331999,
+        "welch_t": -107.20513538968576,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "deu_Latn",
+        "lang_b": "spa_Latn",
+        "mean_a": 3.9502676905784635,
+        "mean_b": 4.05256741821564,
+        "cohens_d": -0.1700271348604794,
+        "welch_t": -12.012236346382057,
+        "welch_p": 3.9937554818695216e-33
+      },
+      {
+        "lang_a": "deu_Latn",
+        "lang_b": "zho_Hans",
+        "mean_a": 3.9502676905784635,
+        "mean_b": 3.754082817105036,
+        "cohens_d": 0.22006138427230593,
+        "welch_t": 15.537331142976186,
+        "welch_p": 4.8520918912712356e-54
+      },
+      {
+        "lang_a": "eng_Latn",
+        "lang_b": "fra_Latn",
+        "mean_a": 4.914095189030961,
+        "mean_b": 4.037815595262245,
+        "cohens_d": 1.2285198935023236,
+        "welch_t": 86.86947475180689,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "eng_Latn",
+        "lang_b": "jpn_Jpan",
+        "mean_a": 4.914095189030961,
+        "mean_b": 4.07882630125036,
+        "cohens_d": 0.9536370743181761,
+        "welch_t": 67.43232420412834,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "eng_Latn",
+        "lang_b": "kor_Hang",
+        "mean_a": 4.914095189030961,
+        "mean_b": 3.9263557927061363,
+        "cohens_d": 1.11389239654426,
+        "welch_t": 78.76408671085822,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "eng_Latn",
+        "lang_b": "rus_Cyrl",
+        "mean_a": 4.914095189030961,
+        "mean_b": 5.65409450629813,
+        "cohens_d": -0.6253706822970753,
+        "welch_t": -44.20907728056545,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "eng_Latn",
+        "lang_b": "spa_Latn",
+        "mean_a": 4.914095189030961,
+        "mean_b": 4.05256741821564,
+        "cohens_d": 1.2176729890058162,
+        "welch_t": 86.10248277937066,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "eng_Latn",
+        "lang_b": "zho_Hans",
+        "mean_a": 4.914095189030961,
+        "mean_b": 3.754082817105036,
+        "cohens_d": 1.2009976697387699,
+        "welch_t": 84.823380777323,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "fra_Latn",
+        "lang_b": "jpn_Jpan",
+        "mean_a": 4.037815595262245,
+        "mean_b": 4.07882630125036,
+        "cohens_d": -0.05261907872937015,
+        "welch_t": -3.720730738932565,
+        "welch_p": 0.00019928927079434917
+      },
+      {
+        "lang_a": "fra_Latn",
+        "lang_b": "kor_Hang",
+        "mean_a": 4.037815595262245,
+        "mean_b": 3.9263557927061363,
+        "cohens_d": 0.14080618744382564,
+        "welch_t": 9.956500997455361,
+        "welch_p": 2.7427401644250413e-23
+      },
+      {
+        "lang_a": "fra_Latn",
+        "lang_b": "rus_Cyrl",
+        "mean_a": 4.037815595262245,
+        "mean_b": 5.65409450629813,
+        "cohens_d": -1.4512051222281177,
+        "welch_t": -102.5844294489212,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "fra_Latn",
+        "lang_b": "spa_Latn",
+        "mean_a": 4.037815595262245,
+        "mean_b": 4.05256741821564,
+        "cohens_d": -0.02526686001393618,
+        "welch_t": -1.7866368055144424,
+        "welch_p": 0.07401136064975598
+      },
+      {
+        "lang_a": "fra_Latn",
+        "lang_b": "zho_Hans",
+        "mean_a": 4.037815595262245,
+        "mean_b": 3.754082817105036,
+        "cohens_d": 0.3227241599471914,
+        "welch_t": 22.784104647024932,
+        "welch_p": 4.952118796505933e-113
+      },
+      {
+        "lang_a": "jpn_Jpan",
+        "lang_b": "kor_Hang",
+        "mean_a": 4.07882630125036,
+        "mean_b": 3.9263557927061363,
+        "cohens_d": 0.16207476723653266,
+        "welch_t": 11.460416697218319,
+        "welch_p": 2.5931909522337936e-30
+      },
+      {
+        "lang_a": "jpn_Jpan",
+        "lang_b": "rus_Cyrl",
+        "mean_a": 4.07882630125036,
+        "mean_b": 5.65409450629813,
+        "cohens_d": -1.2866756523993896,
+        "welch_t": -90.9607225651428,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "jpn_Jpan",
+        "lang_b": "spa_Latn",
+        "mean_a": 4.07882630125036,
+        "mean_b": 4.05256741821564,
+        "cohens_d": 0.03392095903358728,
+        "welch_t": 2.3985740157000643,
+        "welch_p": 0.016469952475385033
+      },
+      {
+        "lang_a": "jpn_Jpan",
+        "lang_b": "zho_Hans",
+        "mean_a": 4.07882630125036,
+        "mean_b": 3.754082817105036,
+        "cohens_d": 0.3197096733715639,
+        "welch_t": 22.584437527012643,
+        "welch_p": 1.671727818601527e-111
+      },
+      {
+        "lang_a": "kor_Hang",
+        "lang_b": "rus_Cyrl",
+        "mean_a": 3.9263557927061363,
+        "mean_b": 5.65409450629813,
+        "cohens_d": -1.4022781887773548,
+        "welch_t": -99.13361581683445,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "kor_Hang",
+        "lang_b": "spa_Latn",
+        "mean_a": 3.9263557927061363,
+        "mean_b": 4.05256741821564,
+        "cohens_d": -0.16049372213390023,
+        "welch_t": -11.348619925874996,
+        "welch_p": 9.714905026706119e-30
+      },
+      {
+        "lang_a": "kor_Hang",
+        "lang_b": "zho_Hans",
+        "mean_a": 3.9263557927061363,
+        "mean_b": 3.754082817105036,
+        "cohens_d": 0.16804728841913272,
+        "welch_t": 11.87131466616516,
+        "welch_p": 2.15516965390596e-32
+      },
+      {
+        "lang_a": "rus_Cyrl",
+        "lang_b": "spa_Latn",
+        "mean_a": 5.65409450629813,
+        "mean_b": 4.05256741821564,
+        "cohens_d": 1.4427289928824707,
+        "welch_t": 101.98496812786533,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "rus_Cyrl",
+        "lang_b": "zho_Hans",
+        "mean_a": 5.65409450629813,
+        "mean_b": 3.754082817105036,
+        "cohens_d": 1.4721314128216856,
+        "welch_t": 104.04074231503007,
+        "welch_p": 0.0
+      },
+      {
+        "lang_a": "spa_Latn",
+        "lang_b": "zho_Hans",
+        "mean_a": 4.05256741821564,
+        "mean_b": 3.754082817105036,
+        "cohens_d": 0.34131793103567015,
+        "welch_t": 24.096212575937294,
+        "welch_p": 6.45071368339497e-126
+      }
+    ]
+  },
+  "ANOVA_by_experiment": {
+    "A_fixed_tokens": {
+      "token_per_second": {
+        "metric": "token_per_second",
+        "n_observations": 39950,
+        "df_model": 4,
+        "df_language": 7,
+        "df_interaction": 28,
+        "df_within": 39910,
+        "F_model": 2149205.0514616114,
+        "p_model": 0.0,
+        "F_language": 342.95970688590177,
+        "p_language": 0.0,
+        "F_interaction": 568.2058195665705,
+        "p_interaction": 0.0,
+        "eta2_model": 0.9932732285146566,
+        "eta2_language": 0.00027737800838748775,
+        "eta2_interaction": 0.001838207759350455,
+        "partial_eta2_model": 0.995379038241465,
+        "partial_eta2_language": 0.0567401846298231,
+        "partial_eta2_interaction": 0.2850202528219942,
+        "ss_total": 275926476.8592691,
+        "ss_within": 1272348.229202616
+      },
+      "bit_per_second": {
+        "metric": "bit_per_second",
+        "n_observations": 39950,
+        "df_model": 4,
+        "df_language": 7,
+        "df_interaction": 28,
+        "df_within": 39910,
+        "F_model": 30788.00113025628,
+        "p_model": 0.0,
+        "F_language": 5553.203086388976,
+        "p_language": 0.0,
+        "F_interaction": 870.0765487649514,
+        "p_interaction": 0.0,
+        "eta2_model": 0.5442062369656573,
+        "eta2_language": 0.17177645110630013,
+        "eta2_interaction": 0.10765582271175174,
+        "partial_eta2_model": 0.7552464774535872,
+        "partial_eta2_language": 0.49341491176494273,
+        "partial_eta2_interaction": 0.37904669254466766,
+        "ss_total": 431556752686.6121,
+        "ss_within": 76109991585.15746
+      },
+      "bytes_per_token": {
+        "metric": "bytes_per_token",
+        "n_observations": 39950,
+        "df_model": 4,
+        "df_language": 7,
+        "df_interaction": 28,
+        "df_within": 39910,
+        "F_model": 6373.676774085125,
+        "p_model": 0.0,
+        "F_language": 5835.272491107609,
+        "p_language": 0.0,
+        "F_interaction": 901.9916577348686,
+        "p_interaction": 0.0,
+        "eta2_model": 0.19386521815002805,
+        "eta2_language": 0.31060543630684434,
+        "eta2_interaction": 0.19204828074288885,
+        "partial_eta2_model": 0.38979927023886896,
+        "partial_eta2_language": 0.505800788238922,
+        "partial_eta2_interaction": 0.3875618719056754,
+        "ss_total": 47502.384567303234,
+        "ss_within": 14416.074249035617
+      }
+    },
+    "B_fixed_semantic_length": {
+      "token_per_second": {
+        "metric": "token_per_second",
+        "n_observations": 39985,
+        "df_model": 4,
+        "df_language": 7,
+        "df_interaction": 28,
+        "df_within": 39945,
+        "F_model": 2279902.0705114775,
+        "p_model": 0.0,
+        "F_language": 412.6797428496523,
+        "p_language": 0.0,
+        "F_interaction": 205.8691632451843,
+        "p_interaction": 0.0,
+        "eta2_model": 0.9946992800147144,
+        "eta2_language": 0.0003150843339709556,
+        "eta2_interaction": 0.0006287311098756682,
+        "partial_eta2_model": 0.9956389794600247,
+        "partial_eta2_language": 0.06744115672649761,
+        "partial_eta2_interaction": 0.12610851531236864,
+        "ss_total": 276216008.2614056,
+        "ss_within": 1203446.7808121862
+      },
+      "bit_per_second": {
+        "metric": "bit_per_second",
+        "n_observations": 39985,
+        "df_model": 4,
+        "df_language": 7,
+        "df_interaction": 28,
+        "df_within": 39945,
+        "F_model": 30398.245019662303,
+        "p_model": 0.0,
+        "F_language": 6412.738707144805,
+        "p_language": 0.0,
+        "F_interaction": 558.9846455599875,
+        "p_interaction": 0.0,
+        "eta2_model": 0.5475219754238382,
+        "eta2_language": 0.20213179689972505,
+        "eta2_interaction": 0.07047757659017609,
+        "partial_eta2_model": 0.7527206915639797,
+        "partial_eta2_language": 0.5291402090375048,
+        "partial_eta2_interaction": 0.28152042570925295,
+        "ss_total": 422689760560.3739,
+        "ss_within": 76028637059.96902
+      },
+      "bytes_per_token": {
+        "metric": "bytes_per_token",
+        "n_observations": 39985,
+        "df_model": 4,
+        "df_language": 7,
+        "df_interaction": 28,
+        "df_within": 39945,
+        "F_model": 11394.819159401057,
+        "p_model": 0.0,
+        "F_language": 6144.214187577784,
+        "p_language": 0.0,
+        "F_interaction": 550.5863347884508,
+        "p_interaction": 0.0,
+        "eta2_model": 0.31663227109939135,
+        "eta2_language": 0.2987804206419016,
+        "eta2_interaction": 0.1070954961435863,
+        "partial_eta2_model": 0.5329396333948464,
+        "partial_eta2_language": 0.5184709650375926,
+        "partial_eta2_interaction": 0.27846861777233817,
+        "ss_total": 50331.885347057236,
+        "ss_within": 13966.686072125409
+      }
+    }
+  },
+  "ANOVA_token_per_second": {
+    "metric": "token_per_second",
+    "n_observations": 39950,
+    "df_model": 4,
+    "df_language": 7,
+    "df_interaction": 28,
+    "df_within": 39910,
+    "F_model": 2149205.0514616114,
+    "p_model": 0.0,
+    "F_language": 342.95970688590177,
+    "p_language": 0.0,
+    "F_interaction": 568.2058195665705,
+    "p_interaction": 0.0,
+    "eta2_model": 0.9932732285146566,
+    "eta2_language": 0.00027737800838748775,
+    "eta2_interaction": 0.001838207759350455,
+    "partial_eta2_model": 0.995379038241465,
+    "partial_eta2_language": 0.0567401846298231,
+    "partial_eta2_interaction": 0.2850202528219942,
+    "ss_total": 275926476.8592691,
+    "ss_within": 1272348.229202616
+  },
+  "ANOVA_bit_per_second": {
+    "metric": "bit_per_second",
+    "n_observations": 39950,
+    "df_model": 4,
+    "df_language": 7,
+    "df_interaction": 28,
+    "df_within": 39910,
+    "F_model": 30788.00113025628,
+    "p_model": 0.0,
+    "F_language": 5553.203086388976,
+    "p_language": 0.0,
+    "F_interaction": 870.0765487649514,
+    "p_interaction": 0.0,
+    "eta2_model": 0.5442062369656573,
+    "eta2_language": 0.17177645110630013,
+    "eta2_interaction": 0.10765582271175174,
+    "partial_eta2_model": 0.7552464774535872,
+    "partial_eta2_language": 0.49341491176494273,
+    "partial_eta2_interaction": 0.37904669254466766,
+    "ss_total": 431556752686.6121,
+    "ss_within": 76109991585.15746
+  },
+  "ANOVA_bytes_per_token": {
+    "metric": "bytes_per_token",
+    "n_observations": 39950,
+    "df_model": 4,
+    "df_language": 7,
+    "df_interaction": 28,
+    "df_within": 39910,
+    "F_model": 6373.676774085125,
+    "p_model": 0.0,
+    "F_language": 5835.272491107609,
+    "p_language": 0.0,
+    "F_interaction": 901.9916577348686,
+    "p_interaction": 0.0,
+    "eta2_model": 0.19386521815002805,
+    "eta2_language": 0.31060543630684434,
+    "eta2_interaction": 0.19204828074288885,
+    "partial_eta2_model": 0.38979927023886896,
+    "partial_eta2_language": 0.505800788238922,
+    "partial_eta2_interaction": 0.3875618719056754,
+    "ss_total": 47502.384567303234,
+    "ss_within": 14416.074249035617
+  }
+}

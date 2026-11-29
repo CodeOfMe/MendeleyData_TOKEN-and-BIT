@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3:0.6b-q8",
+  "language": "spa_Latn",
+  "sample_id": "s0002",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Continúe la siguiente oración en español, en un párrafo corto:\n\nMontevideo se ubica en los subtrópicos, con frecuentes temperaturas superiores a +30° C durante el verano.\n\n/no_think",
+    "source_text": "Montevideo se ubica en los subtrópicos, con frecuentes temperaturas superiores a +30° C durante el verano."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Montevideo se ubica en los subtrópicos, con frecuentes temperaturas superiores a +30° C durante el verano, lo que hace que sea un lugar con una alta temperatura y una baja humedad. En el invierno, las temperaturas pueden bajar, pero el clima es característico de un lugar con una alta temperatura y una baja humedad.",
+  "ollama": {
+    "model": "qwen3:0.6b-q8",
+    "total_duration": 289877800,
+    "load_duration": 4057100,
+    "prompt_eval_duration": 3892000,
+    "eval_duration": 261081000,
+    "eval_count": 83,
+    "prompt_eval_count": 77,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3:0.6b-q8",
+    "created_at": "2026-11-15T12:17:19.1562347Z",
+    "message": {
+      "role": "assistant",
+      "content": "Montevideo se ubica en los subtrópicos, con frecuentes temperaturas superiores a +30° C durante el verano, lo que hace que sea un lugar con una alta temperatura y una baja humedad. En el invierno, las temperaturas pueden bajar, pero el clima es característico de un lugar con una alta temperatura y una baja humedad."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 289877800,
+    "load_duration": 4057100,
+    "prompt_eval_count": 77,
+    "prompt_eval_cached_count": 76,
+    "prompt_eval_duration": 3892000,
+    "eval_count": 83,
+    "eval_duration": 261081000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794745038.8119543,
+      "nvidia_smi": {
+        "timestamp_unix": 1794745038.811963,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 53,
+            "mem_util_pct": 20,
+            "power_w": 58.209,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794745038.8224504,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.93359375,
+        "vms_mib": 66.39453125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16481792,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8842.31640625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.93359375,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8794.87109375,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794745038.8467765,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794745039.1571357,
+      "nvidia_smi": {
+        "timestamp_unix": 1794745039.157143,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 31,
+            "power_w": 71.755,
+            "temp_c": 50,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794745039.1808274,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.1328125,
+        "vms_mib": 66.58984375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16482497,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8842.515625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.1328125,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8794.87109375,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794745039.2049413,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794745038.8500848,
+      "response_received_unix": 1794745039.1570334,
+      "first_byte_unix": 1794745039.156894,
+      "total_wall_ms": 306.9486618041992,
+      "queue_wait_ms": 306.8091869354248,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 12:17:19 GMT",
+        "Content-Length": "642",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794745039.2080178,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794745038.8499684
+    }
+  },
+  "wall_clock_unix": 1794745039.2080178
+}

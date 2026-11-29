@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3.5:0.8b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0129",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\nバルト海クルーズのほとんどは、サンクトペテルブルク（ロシア）での長期滞在を特徴としています。\n\n/no_think",
+    "source_text": "バルト海クルーズのほとんどは、サンクトペテルブルク（ロシア）での長期滞在を特徴としています。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 4096
+  },
+  "response_text": "バルト海クルーズの大半は、サンクトペテルブルク（ロシア）での長期滞在を特徴としています。この都市は歴史的な重要性が高く、多くの船会社にとって重要な拠点です。また、その地域には美しい自然と歴史が並ぶため、旅人にとって魅力的な場所となっています。",
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "total_duration": 489412700,
+    "load_duration": 5035700,
+    "prompt_eval_duration": 24493000,
+    "eval_duration": 455531000,
+    "eval_count": 65,
+    "prompt_eval_count": 66,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3.5:0.8b",
+    "created_at": "2026-11-15T13:48:34.3717595Z",
+    "message": {
+      "role": "assistant",
+      "content": "バルト海クルーズの大半は、サンクトペテルブルク（ロシア）での長期滞在を特徴としています。この都市は歴史的な重要性が高く、多くの船会社にとって重要な拠点です。また、その地域には美しい自然と歴史が並ぶため、旅人にとって魅力的な場所となっています。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 489412700,
+    "load_duration": 5035700,
+    "prompt_eval_count": 66,
+    "prompt_eval_cached_count": 62,
+    "prompt_eval_duration": 24493000,
+    "eval_count": 65,
+    "eval_duration": 455531000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794750513.8426545,
+      "nvidia_smi": {
+        "timestamp_unix": 1794750513.8426623,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 19,
+            "mem_util_pct": 8,
+            "power_w": 54.428,
+            "temp_c": 47,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794750513.8537953,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.9453125,
+        "vms_mib": 67.3046875,
+        "num_threads": 29,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 21988878,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9004.01171875,
+        "tree_threads": 73,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.9453125,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8955.54296875,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794750513.8782518,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794750514.3727577,
+      "nvidia_smi": {
+        "timestamp_unix": 1794750514.3727653,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1809.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 45,
+            "mem_util_pct": 18,
+            "power_w": 69.473,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794750514.3849397,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.5078125,
+        "vms_mib": 66.8515625,
+        "num_threads": 29,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 21989459,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 9003.57421875,
+        "tree_threads": 73,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.5078125,
+            "status": "running"
+          },
+          {
+            "pid": 19144,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --port 65004 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj <OLLAMA_MODELS>\\blobs\\sha256-afb707b6b8fac6e475acc42bc8380fc0b8d2e0e4190be5a969fbf62fcc897db5 --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8955.54296875,
+            "status": "running"
+          },
+          {
+            "pid": 4008,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794750514.409571,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794750513.881662,
+      "response_received_unix": 1794750514.3726416,
+      "first_byte_unix": 1794750514.3725142,
+      "total_wall_ms": 490.9796714782715,
+      "queue_wait_ms": 490.85235595703125,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 13:48:34 GMT",
+        "Content-Length": "686",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794750514.4126437,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794750513.8815355
+    }
+  },
+  "wall_clock_unix": 1794750514.4126437
+}

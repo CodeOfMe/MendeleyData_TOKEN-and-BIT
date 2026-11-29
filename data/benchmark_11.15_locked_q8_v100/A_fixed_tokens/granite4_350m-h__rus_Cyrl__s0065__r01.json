@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "granite4:350m-h",
+  "language": "rus_Cyrl",
+  "sample_id": "s0065",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Пожалуйста, продолжите следующее предложение на русском языке, одним коротким абзацем:\n\nСлово \"цивилизация\" происходит от латинского civilis, что означает \"гражданский\" и является родственником латинских слов civis, означающего \"гражданин\", и civitas, означающего \"город\" или \"город-государство\", и оно также определенным образом выражает размер общества.\n\n/no_think",
+    "source_text": "Слово \"цивилизация\" происходит от латинского civilis, что означает \"гражданский\" и является родственником латинских слов civis, означающего \"гражданин\", и civitas, означающего \"город\" или \"город-государство\", и оно также определенным образом выражает размер общества."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Слово \"цивилизация\" происходит от латинского civilis, что означает \"гражданский\" и является родственником латинских слов civis, означающего \"гражданин\", и civitas, означающего \"город\" или \"город-государство\", и оно также определенным образом выражает размер общества.",
+  "ollama": {
+    "model": "granite4:350m-h",
+    "total_duration": 431932300,
+    "load_duration": 5324400,
+    "prompt_eval_duration": 25184000,
+    "eval_duration": 396647000,
+    "eval_count": 125,
+    "prompt_eval_count": 186,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "granite4:350m-h",
+    "created_at": "2026-11-15T09:36:24.4594976Z",
+    "message": {
+      "role": "assistant",
+      "content": "Слово \"цивилизация\" происходит от латинского civilis, что означает \"гражданский\" и является родственником латинских слов civis, означающего \"гражданин\", и civitas, означающего \"город\" или \"город-государство\", и оно также определенным образом выражает размер общества."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 431932300,
+    "load_duration": 5324400,
+    "prompt_eval_count": 186,
+    "prompt_eval_cached_count": 182,
+    "prompt_eval_duration": 25184000,
+    "eval_count": 125,
+    "eval_duration": 396647000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794735383.9662113,
+      "nvidia_smi": {
+        "timestamp_unix": 1794735383.9662204,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 951.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 49,
+            "mem_util_pct": 12,
+            "power_w": 55.383,
+            "temp_c": 45,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794735383.9844332,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 37.94140625,
+        "vms_mib": 64.8125,
+        "num_threads": 27,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3244007,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8718.9296875,
+        "tree_threads": 71,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 37.94140625,
+            "status": "running"
+          },
+          {
+            "pid": 18872,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 64592 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8673.47265625,
+            "status": "running"
+          },
+          {
+            "pid": 8420,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794735384.0095687,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794735384.4605262,
+      "nvidia_smi": {
+        "timestamp_unix": 1794735384.460534,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 951.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 19,
+            "power_w": 64.368,
+            "temp_c": 46,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794735384.4809477,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 37.94140625,
+        "vms_mib": 64.8125,
+        "num_threads": 27,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 3244684,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8718.9296875,
+        "tree_threads": 71,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 37.94140625,
+            "status": "running"
+          },
+          {
+            "pid": 18872,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-c7d9873640dc303b6773dcc44e72e5bdf533e1c95ca8421e6191fbff5c94c942 --port 64592 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8673.47265625,
+            "status": "running"
+          },
+          {
+            "pid": 8420,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794735384.5055614,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794735384.0132194,
+      "response_received_unix": 1794735384.4604087,
+      "first_byte_unix": 1794735384.460257,
+      "total_wall_ms": 447.1893310546875,
+      "queue_wait_ms": 447.0376968383789,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 09:36:24 GMT",
+        "Content-Length": "807",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794735384.508935,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794735384.013088
+    }
+  },
+  "wall_clock_unix": 1794735384.508935
+}

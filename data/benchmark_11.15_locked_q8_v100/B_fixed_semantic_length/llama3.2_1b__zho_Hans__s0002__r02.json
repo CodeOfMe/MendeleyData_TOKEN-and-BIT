@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0002",
+  "repeat": 2,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n蒙得维的亚位于亚热带地区；在夏季月份，气温常常超过 30°C 。\n\n/no_think",
+    "source_text": "蒙得维的亚位于亚热带地区；在夏季月份，气温常常超过 30°C 。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "蒙得维的亚位于亚热带地区，位于中美洲的南部。夏季月份，气温常常超过 30°C，达到极高的温度。这种高温导致了许多地区的生态系统受到严重影响，包括植物和动物的生长和繁殖。蒙得维的亚的气候特征使得它成为一个热带地区的重要生态系统中心。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 293464100,
+    "load_duration": 4768400,
+    "prompt_eval_duration": 3657000,
+    "eval_duration": 281252000,
+    "eval_count": 92,
+    "prompt_eval_count": 99,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:36:13.7370651Z",
+    "message": {
+      "role": "assistant",
+      "content": "蒙得维的亚位于亚热带地区，位于中美洲的南部。夏季月份，气温常常超过 30°C，达到极高的温度。这种高温导致了许多地区的生态系统受到严重影响，包括植物和动物的生长和繁殖。蒙得维的亚的气候特征使得它成为一个热带地区的重要生态系统中心。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 293464100,
+    "load_duration": 4768400,
+    "prompt_eval_count": 99,
+    "prompt_eval_cached_count": 98,
+    "prompt_eval_duration": 3657000,
+    "eval_count": 92,
+    "eval_duration": 281252000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771373.3896973,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771373.3897054,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 59.56,
+            "temp_c": 53,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771373.4156039,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.16015625,
+        "vms_mib": 66.45703125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38956170,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1430.0625,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.16015625,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1382.34375,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.55859375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771373.439443,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771373.7381375,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771373.7381456,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 73,
+            "mem_util_pct": 55,
+            "power_w": 85.133,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771373.7608466,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.16015625,
+        "vms_mib": 66.45703125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 38956704,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1430.0625,
+        "tree_threads": 76,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.16015625,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1382.34375,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.55859375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771373.7853978,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771373.44291,
+      "response_received_unix": 1794771373.7380188,
+      "first_byte_unix": 1794771373.7378745,
+      "total_wall_ms": 295.1087951660156,
+      "queue_wait_ms": 294.9645519256592,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:36:13 GMT",
+        "Content-Length": "657",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771373.7887797,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771373.4427934
+    }
+  },
+  "wall_clock_unix": 1794771373.7887797
+}

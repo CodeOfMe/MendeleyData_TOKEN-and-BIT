@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "qwen3:0.6b-q8",
+  "language": "spa_Latn",
+  "sample_id": "s0148",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "Continúe la siguiente oración en español, en un párrafo corto:\n\nTodo en el Universo está hecho de materia, compuesta por partículas pequeñas denominadas átomos.\n\n/no_think",
+    "source_text": "Todo en el Universo está hecho de materia, compuesta por partículas pequeñas denominadas átomos."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "Todo en el Universo está hecho de materia, compuesta por partículas pequeñas denominadas átomos, y cada átomo está formado por protones y neutrones, que son partículas fundamentales. La materia se distribuye en diferentes estados de energía, y la energía se produce mediante la interacción entre las partículas. Estas partículas, en cambio, se organizan en estructuras más complejas, como moléculas y complejos, que luego se convierten en sustancias físicas o químicas. En resumen, el universo está compuesto por materia y energía, y cada partícula es fundamental para la existencia y la estructura del cosmos.",
+  "ollama": {
+    "model": "qwen3:0.6b-q8",
+    "total_duration": 500598000,
+    "load_duration": 4408300,
+    "prompt_eval_duration": 4046000,
+    "eval_duration": 477805000,
+    "eval_count": 150,
+    "prompt_eval_count": 69,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "qwen3:0.6b-q8",
+    "created_at": "2026-11-15T12:22:27.0233921Z",
+    "message": {
+      "role": "assistant",
+      "content": "Todo en el Universo está hecho de materia, compuesta por partículas pequeñas denominadas átomos, y cada átomo está formado por protones y neutrones, que son partículas fundamentales. La materia se distribuye en diferentes estados de energía, y la energía se produce mediante la interacción entre las partículas. Estas partículas, en cambio, se organizan en estructuras más complejas, como moléculas y complejos, que luego se convierten en sustancias físicas o químicas. En resumen, el universo está compuesto por materia y energía, y cada partícula es fundamental para la existencia y la estructura del cosmos."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 500598000,
+    "load_duration": 4408300,
+    "prompt_eval_count": 69,
+    "prompt_eval_cached_count": 68,
+    "prompt_eval_duration": 4046000,
+    "eval_count": 150,
+    "eval_duration": 477805000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794745346.4797359,
+      "nvidia_smi": {
+        "timestamp_unix": 1794745346.4797447,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 30,
+            "power_w": 58.646,
+            "temp_c": 51,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794745346.4941616,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.5859375,
+        "vms_mib": 66.04296875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16869625,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8808.96484375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.5859375,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8761.8671875,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794745346.5187879,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794745347.024405,
+      "nvidia_smi": {
+        "timestamp_unix": 1794745347.0244124,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 1629.6875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 71,
+            "mem_util_pct": 27,
+            "power_w": 64.671,
+            "temp_c": 52,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794745347.05734,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.5859375,
+        "vms_mib": 66.04296875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 16870432,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 8808.96484375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.5859375,
+            "status": "running"
+          },
+          {
+            "pid": 7076,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031 --port 63464 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 8761.8671875,
+            "status": "running"
+          },
+          {
+            "pid": 9392,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794745347.0831277,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794745346.5221646,
+      "response_received_unix": 1794745347.0242977,
+      "first_byte_unix": 1794745347.0241652,
+      "total_wall_ms": 502.1331310272217,
+      "queue_wait_ms": 502.0005702972412,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 12:22:27 GMT",
+        "Content-Length": "953",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794745347.0866358,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794745346.5220459
+    }
+  },
+  "wall_clock_unix": 1794745347.0866358
+}

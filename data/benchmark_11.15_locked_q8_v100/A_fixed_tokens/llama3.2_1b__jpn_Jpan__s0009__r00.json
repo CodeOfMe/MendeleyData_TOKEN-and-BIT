@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0009",
+  "repeat": 0,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n提示されている制限速度は前後の区間に比べて明らかに低く、一般的には時速35～40マイル（56～64キロ）とされ、その制限速度に厳密に従うことが他の区間よりも重要とされます。\n\n/no_think",
+    "source_text": "提示されている制限速度は前後の区間に比べて明らかに低く、一般的には時速35～40マイル（56～64キロ）とされ、その制限速度に厳密に従うことが他の区間よりも重要とされます。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "日本では、車の速度を制限する法律があります。車の速度を制限するのは、特に危険な道路で、安全を確保するために必要です。 \n\n一般的に、車の速度を制限するのは、前後の区間に比べて明らかに低い速度です。時速35～40マイルとされます。 \n\nこの速度に厳密に従うことが他の区間よりも重要です。車が速く走ると、事故が起こる可能性が高くなります。 \n\nまた、車の速度を制限するのは、特に危険な道路で、安全を確保するために必要です。道路の状況や、車の種類など、状況に応じて制限速度を決めます。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 543976800,
+    "load_duration": 5238800,
+    "prompt_eval_duration": 14781000,
+    "eval_duration": 515825000,
+    "eval_count": 168,
+    "prompt_eval_count": 111,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:36:38.9396785Z",
+    "message": {
+      "role": "assistant",
+      "content": "日本では、車の速度を制限する法律があります。車の速度を制限するのは、特に危険な道路で、安全を確保するために必要です。 \n\n一般的に、車の速度を制限するのは、前後の区間に比べて明らかに低い速度です。時速35～40マイルとされます。 \n\nこの速度に厳密に従うことが他の区間よりも重要です。車が速く走ると、事故が起こる可能性が高くなります。 \n\nまた、車の速度を制限するのは、特に危険な道路で、安全を確保するために必要です。道路の状況や、車の種類など、状況に応じて制限速度を決めます。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 543976800,
+    "load_duration": 5238800,
+    "prompt_eval_count": 111,
+    "prompt_eval_cached_count": 45,
+    "prompt_eval_duration": 14781000,
+    "eval_count": 168,
+    "eval_duration": 515825000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794767798.3337955,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767798.3338034,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 66,
+            "mem_util_pct": 50,
+            "power_w": 59.48,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767798.3527296,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.22265625,
+        "vms_mib": 66.3515625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34441685,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2109.56640625,
+        "tree_threads": 75,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.22265625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2061.80859375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.53515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767798.3763163,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794767798.9407668,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767798.940774,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 82,
+            "mem_util_pct": 62,
+            "power_w": 93.456,
+            "temp_c": 57,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767798.9598033,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.36328125,
+        "vms_mib": 66.4921875,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34442835,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2109.70703125,
+        "tree_threads": 75,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.36328125,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2061.80859375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.53515625,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767798.9839709,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794767798.379539,
+      "response_received_unix": 1794767798.9406438,
+      "first_byte_unix": 1794767798.940507,
+      "total_wall_ms": 561.1047744750977,
+      "queue_wait_ms": 560.9679222106934,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:36:38 GMT",
+        "Content-Length": "1021",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794767798.9871733,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794767798.3794217
+    }
+  },
+  "wall_clock_unix": 1794767798.9871733
+}

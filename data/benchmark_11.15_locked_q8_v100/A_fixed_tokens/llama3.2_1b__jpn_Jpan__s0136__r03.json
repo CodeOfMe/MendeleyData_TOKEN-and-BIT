@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0136",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\nこの紛争により、1994年にモルドバ東部のトランスニストリア共和国が誕生し、共和国には独自政府と通貨がありますが、どの国連加盟国にも認められていません。\n\n/no_think",
+    "source_text": "この紛争により、1994年にモルドバ東部のトランスニストリア共和国が誕生し、共和国には独自政府と通貨がありますが、どの国連加盟国にも認められていません。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "モルドバの東部は、1992年にトランスニストリア共和国が独立しました。1994年、共和国はモルドバの東部に分離しました。共和国にはモルドバの独自の政府と通貨がありますが、世界連合の加盟国には認められていません。\n\n共和国の首都はモルドバの首都です。共和国の国民は、共和国の政府と通貨を使用できます。共和国の国民は、モルドバの国民と同じ権利を持ちますが、共和国の政府はモルドバの政府と同じ権限を持ちません。\n\n共和国は、モルドバの国民と同じように、国境を通ることができますが、共和国の国民は、モルドバの国民と同じように、国境を通ることができません。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 599860700,
+    "load_duration": 4649500,
+    "prompt_eval_duration": 4407000,
+    "eval_duration": 575720000,
+    "eval_count": 184,
+    "prompt_eval_count": 106,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:49:13.1219941Z",
+    "message": {
+      "role": "assistant",
+      "content": "モルドバの東部は、1992年にトランスニストリア共和国が独立しました。1994年、共和国はモルドバの東部に分離しました。共和国にはモルドバの独自の政府と通貨がありますが、世界連合の加盟国には認められていません。\n\n共和国の首都はモルドバの首都です。共和国の国民は、共和国の政府と通貨を使用できます。共和国の国民は、モルドバの国民と同じ権利を持ちますが、共和国の政府はモルドバの政府と同じ権限を持ちません。\n\n共和国は、モルドバの国民と同じように、国境を通ることができますが、共和国の国民は、モルドバの国民と同じように、国境を通ることができません。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 599860700,
+    "load_duration": 4649500,
+    "prompt_eval_count": 106,
+    "prompt_eval_cached_count": 105,
+    "prompt_eval_duration": 4407000,
+    "eval_count": 184,
+    "eval_duration": 575720000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794768552.461856,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768552.461865,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 66,
+            "mem_util_pct": 50,
+            "power_w": 60.432,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768552.4789498,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.86328125,
+        "vms_mib": 67.0078125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35514173,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4936.84375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.86328125,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4888.4609375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768552.5042777,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794768553.122962,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768553.1229703,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 125.255,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768553.1340222,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.89453125,
+        "vms_mib": 67.0390625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 35515130,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 4936.875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.89453125,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 4888.4609375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768553.158548,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794768552.5077853,
+      "response_received_unix": 1794768553.122835,
+      "first_byte_unix": 1794768553.122705,
+      "total_wall_ms": 615.0496006011963,
+      "queue_wait_ms": 614.9196624755859,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:49:13 GMT",
+        "Content-Length": "1123",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794768553.161885,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794768552.5076642
+    }
+  },
+  "wall_clock_unix": 1794768553.161885
+}

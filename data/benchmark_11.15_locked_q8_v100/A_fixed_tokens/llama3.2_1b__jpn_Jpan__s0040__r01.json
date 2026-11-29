@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0040",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n1624年、オランダの東インド会社が台湾南西部に拠点を置き、原住民の穀物生産方法を変革し、中国人労働者を雇って米や砂糖のプランテーションに従事させました。\n\n/no_think",
+    "source_text": "1624年、オランダの東インド会社が台湾南西部に拠点を置き、原住民の穀物生産方法を変革し、中国人労働者を雇って米や砂糖のプランテーションに従事させました。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "台湾南西部で発生した台風のため、台湾に住む人々が多く避難しました。台湾の政府は、台風の影響を受けた人々を助けたいと考えて、台湾に住む人々を助けたいと考えています。\n\n台湾の政府は、台風の影響を受けた人々を助けるために、台湾の医療機関に、台風の影響を受けた人々の医療を提供することを決めました。台湾の医療機関は、台風の影響を受けた人々の医療を提供するために、医療機関に、台風の影響を受けた人々の医療を提供することを決めました。\n\n台湾の政府は、台風の影響を受けた人々の生活を助けるために、台湾の食料品を輸出することを決めました。台湾の食料品を輸出するために、台湾の船舶は、中国の港湾に到着しました。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 741479700,
+    "load_duration": 4664000,
+    "prompt_eval_duration": 4545000,
+    "eval_duration": 709922000,
+    "eval_count": 229,
+    "prompt_eval_count": 122,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:39:58.7012781Z",
+    "message": {
+      "role": "assistant",
+      "content": "台湾南西部で発生した台風のため、台湾に住む人々が多く避難しました。台湾の政府は、台風の影響を受けた人々を助けたいと考えて、台湾に住む人々を助けたいと考えています。\n\n台湾の政府は、台風の影響を受けた人々を助けるために、台湾の医療機関に、台風の影響を受けた人々の医療を提供することを決めました。台湾の医療機関は、台風の影響を受けた人々の医療を提供するために、医療機関に、台風の影響を受けた人々の医療を提供することを決めました。\n\n台湾の政府は、台風の影響を受けた人々の生活を助けるために、台湾の食料品を輸出することを決めました。台湾の食料品を輸出するために、台湾の船舶は、中国の港湾に到着しました。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 741479700,
+    "load_duration": 4664000,
+    "prompt_eval_count": 122,
+    "prompt_eval_cached_count": 121,
+    "prompt_eval_duration": 4545000,
+    "eval_count": 229,
+    "eval_duration": 709922000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794767997.898436,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767997.8984447,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 31,
+            "mem_util_pct": 23,
+            "power_w": 60.867,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767997.9162807,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.6953125,
+        "vms_mib": 66.8359375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34726548,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2793.30859375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.6953125,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2745.09375,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767997.9403343,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794767998.7022896,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767998.7022974,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 62,
+            "power_w": 84.603,
+            "temp_c": 59,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767998.7268,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.84375,
+        "vms_mib": 67.015625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34727942,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2829.25390625,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.84375,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2780.890625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767998.751165,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794767997.9435582,
+      "response_received_unix": 1794767998.702175,
+      "first_byte_unix": 1794767998.7020445,
+      "total_wall_ms": 758.6166858673096,
+      "queue_wait_ms": 758.486270904541,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:39:58 GMT",
+        "Content-Length": "1214",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794767998.7543454,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794767997.9434392
+    }
+  },
+  "wall_clock_unix": 1794767998.7543454
+}

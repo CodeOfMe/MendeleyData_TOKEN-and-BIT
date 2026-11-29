@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "kor_Hang",
+  "sample_id": "s0038",
+  "repeat": 4,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "다음 문장이 암시하는 주제에 대해 한국어로 대략 256자 분량의 본문을 작성해 주세요. 인사말이나 설명 없이 본문 단락만 작성해 주세요:\n\n대기업은 일부 항로에서 자사 소속 항공기를 사용합니다만 그밖에 다른 항로이거나 소기업이라면 문제가 있습니다.\n\n/no_think",
+    "source_text": "대기업은 일부 항로에서 자사 소속 항공기를 사용합니다만 그밖에 다른 항로이거나 소기업이라면 문제가 있습니다."
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "대기업은 효율적인 공급망을 유지하기 위해 항공편의 일부 항로에서 자사 소속 항공기를 사용하는 경우가 많습니다. 이는 비용 절감과 운영 효율성을 높이는 데 기여합니다. 그러나 다른 항로나 소기업이라면, 그들의 특정한 요구사항에 맞춘 차별화된 서비스를 제공해야 합니다. 예를 들어, 특정 지역의 날씨 조건이나 교통 체증을 고려한 운항 계획이 필요할 수 있습니다. 또한, 소기업은 자원이 제한적일 수 있으므로, 대기업이 제공하는 대용량 항공편에 대한 접근성이 중요합니다. 이러한 차이점을 이해하고 맞춤형 솔루션을 제공하는 것이 성공적인 협업의 핵심입니다.",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 527214900,
+    "load_duration": 5194700,
+    "prompt_eval_duration": 4715000,
+    "eval_duration": 498109000,
+    "eval_count": 188,
+    "prompt_eval_count": 111,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:24:54.2052847Z",
+    "message": {
+      "role": "assistant",
+      "content": "대기업은 효율적인 공급망을 유지하기 위해 항공편의 일부 항로에서 자사 소속 항공기를 사용하는 경우가 많습니다. 이는 비용 절감과 운영 효율성을 높이는 데 기여합니다. 그러나 다른 항로나 소기업이라면, 그들의 특정한 요구사항에 맞춘 차별화된 서비스를 제공해야 합니다. 예를 들어, 특정 지역의 날씨 조건이나 교통 체증을 고려한 운항 계획이 필요할 수 있습니다. 또한, 소기업은 자원이 제한적일 수 있으므로, 대기업이 제공하는 대용량 항공편에 대한 접근성이 중요합니다. 이러한 차이점을 이해하고 맞춤형 솔루션을 제공하는 것이 성공적인 협업의 핵심입니다."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 527214900,
+    "load_duration": 5194700,
+    "prompt_eval_count": 111,
+    "prompt_eval_cached_count": 107,
+    "prompt_eval_duration": 4715000,
+    "eval_count": 188,
+    "eval_duration": 498109000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794741893.6183474,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741893.6183558,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 30,
+            "mem_util_pct": 13,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741893.6332202,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 39.48046875,
+        "vms_mib": 66.05859375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12289628,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2187.32421875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 39.48046875,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2140.33203125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741893.6564023,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794741894.206389,
+      "nvidia_smi": {
+        "timestamp_unix": 1794741894.2063973,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 50,
+            "mem_util_pct": 21,
+            "power_w": 65.234,
+            "temp_c": 49,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794741894.2287555,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.98046875,
+        "vms_mib": 65.52734375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 12290798,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2186.82421875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.98046875,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 2140.33203125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51171875,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794741894.2530887,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794741893.6595871,
+      "response_received_unix": 1794741894.2062626,
+      "first_byte_unix": 1794741894.2061243,
+      "total_wall_ms": 546.675443649292,
+      "queue_wait_ms": 546.5371608734131,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:24:54 GMT",
+        "Content-Length": "1101",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794741894.256062,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794741893.6594605
+    }
+  },
+  "wall_clock_unix": 1794741894.256062
+}

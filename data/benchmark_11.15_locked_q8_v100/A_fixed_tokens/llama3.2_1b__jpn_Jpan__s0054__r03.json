@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "jpn_Jpan",
+  "sample_id": "s0054",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "次の文章を日本語で続けて、短い段落で書いてください。\n\n女性は文化の違いはハラスメントと呼ばれる行為にながりうることを女性は認識しておくべきであり、尾行されたり、腕を掴まれたりするのは珍しくありません。\n\n/no_think",
+    "source_text": "女性は文化の違いはハラスメントと呼ばれる行為にながりうることを女性は認識しておくべきであり、尾行されたり、腕を掴まれたりするのは珍しくありません。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "文化の違いは、女性は認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。\n\n女性は文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。\n\n女性は文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。\n\n女性は文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 678027100,
+    "load_duration": 4583100,
+    "prompt_eval_duration": 4399000,
+    "eval_duration": 656581000,
+    "eval_count": 210,
+    "prompt_eval_count": 101,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:41:26.9658352Z",
+    "message": {
+      "role": "assistant",
+      "content": "文化の違いは、女性は認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。\n\n女性は文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。\n\n女性は文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。\n\n女性は文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。文化が異なる女性は、文化の違いを認識しておくべきです。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 678027100,
+    "load_duration": 4583100,
+    "prompt_eval_count": 101,
+    "prompt_eval_cached_count": 100,
+    "prompt_eval_duration": 4399000,
+    "eval_count": 210,
+    "eval_duration": 656581000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794768086.2256129,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768086.225621,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 80,
+            "mem_util_pct": 61,
+            "power_w": 60.826,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768086.2436905,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.7890625,
+        "vms_mib": 66.9140625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34851287,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3227.609375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.7890625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3179.30078125,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768086.2676785,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794768086.9668276,
+      "nvidia_smi": {
+        "timestamp_unix": 1794768086.9668353,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 61,
+            "power_w": 123.679,
+            "temp_c": 58,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794768086.9782553,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.48046875,
+        "vms_mib": 66.6015625,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34852547,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 3227.30078125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.48046875,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 3179.30078125,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794768087.0026824,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794768086.271118,
+      "response_received_unix": 1794768086.9667156,
+      "first_byte_unix": 1794768086.9665794,
+      "total_wall_ms": 695.5976486206055,
+      "queue_wait_ms": 695.4615116119385,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:41:26 GMT",
+        "Content-Length": "1227",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794768087.005839,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794768086.2709968
+    }
+  },
+  "wall_clock_unix": 1794768087.005839
+}

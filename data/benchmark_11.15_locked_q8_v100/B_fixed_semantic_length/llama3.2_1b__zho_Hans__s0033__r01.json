@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0033",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n乘坐头等舱或商务舱最明显的方式是花一大笔钱来享受这种特权（或者，更好的方式是让你的公司给你出钱乘坐）。\n\n/no_think",
+    "source_text": "乘坐头等舱或商务舱最明显的方式是花一大笔钱来享受这种特权（或者，更好的方式是让你的公司给你出钱乘坐）。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "在商业航班上，乘坐头等舱或商务舱的优点在于可以享受更好的服务和舒适度。头等舱的乘客可以享受更大的座位，提供的服务也更加丰富，包括更好的食物和饮料选择。商务舱的乘客可以享受更好的环境，提供的服务也更加专业，包括更好的客服服务和更好的卫生条件。然而，为了享受这些优点，乘客需要花费一定的钱，甚至需要给公司出钱。这种方式可能不适合所有乘客，尤其是那些对优惠价的乘客。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 480661600,
+    "load_duration": 4705900,
+    "prompt_eval_duration": 4339000,
+    "eval_duration": 464118000,
+    "eval_count": 148,
+    "prompt_eval_count": 116,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T19:38:58.2999424Z",
+    "message": {
+      "role": "assistant",
+      "content": "在商业航班上，乘坐头等舱或商务舱的优点在于可以享受更好的服务和舒适度。头等舱的乘客可以享受更大的座位，提供的服务也更加丰富，包括更好的食物和饮料选择。商务舱的乘客可以享受更好的环境，提供的服务也更加专业，包括更好的客服服务和更好的卫生条件。然而，为了享受这些优点，乘客需要花费一定的钱，甚至需要给公司出钱。这种方式可能不适合所有乘客，尤其是那些对优惠价的乘客。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 480661600,
+    "load_duration": 4705900,
+    "prompt_eval_count": 116,
+    "prompt_eval_cached_count": 115,
+    "prompt_eval_duration": 4339000,
+    "eval_count": 148,
+    "eval_duration": 464118000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794771537.7728896,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771537.7728975,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 35,
+            "mem_util_pct": 27,
+            "power_w": 60.432,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771537.7842143,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.48046875,
+        "vms_mib": 66.77734375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39185327,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2003.5859375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.48046875,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1955.58203125,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771537.807452,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794771538.300933,
+      "nvidia_smi": {
+        "timestamp_unix": 1794771538.3009403,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 81,
+            "mem_util_pct": 62,
+            "power_w": 68.811,
+            "temp_c": 56,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794771538.338255,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.6484375,
+        "vms_mib": 66.99609375,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 39186289,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 2012.0703125,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.6484375,
+            "status": "running"
+          },
+          {
+            "pid": 6652,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 49816 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1963.8984375,
+            "status": "running"
+          },
+          {
+            "pid": 8616,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.5234375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794771538.36227,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794771537.8109658,
+      "response_received_unix": 1794771538.3008137,
+      "first_byte_unix": 1794771538.3006716,
+      "total_wall_ms": 489.84789848327637,
+      "queue_wait_ms": 489.70580101013184,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 19:38:58 GMT",
+        "Content-Length": "864",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794771538.3656676,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794771537.810847
+    }
+  },
+  "wall_clock_unix": 1794771538.3656676
+}

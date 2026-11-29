@@ -1,0 +1,204 @@
+{
+  "experiment": "A_fixed_tokens",
+  "model": "llama3.2:1b",
+  "language": "zho_Hans",
+  "sample_id": "s0167",
+  "repeat": 1,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请用中文继续下面这句话，写成一段简短的文字：\n\n如果骑手从马上被甩下来，但有一只脚卡在马镫上，那么马在奔跑时可能会拖着他走。为了将这种风险降至最低，可以采取一些预防措施。\n\n/no_think",
+    "source_text": "如果骑手从马上被甩下来，但有一只脚卡在马镫上，那么马在奔跑时可能会拖着他走。为了将这种风险降至最低，可以采取一些预防措施。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "如果骑手从马上被甩下来，但有一只脚卡在马镫上，马可能会因为无法控制自己的速度而被迫奔跑。为了减少这种风险，可以采取一些预防措施，例如：\n\n1.  使用安全的马镫，避免卡在马头上的情况。\n2.  Regularly检查马的马镫和马头，以确保它们没有损伤或脱落。\n3.  teaching骑手如何正确地控制马，避免让马失去控制。\n4.  使用安全的马鞭子，避免让马受伤。\n5.  在骑行前和后进行检查，确保马的安全状况良好。",
+  "ollama": {
+    "model": "llama3.2:1b",
+    "total_duration": 490911200,
+    "load_duration": 4651700,
+    "prompt_eval_duration": 4412000,
+    "eval_duration": 473244000,
+    "eval_count": 154,
+    "prompt_eval_count": 103,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "llama3.2:1b",
+    "created_at": "2026-11-15T18:34:47.9527252Z",
+    "message": {
+      "role": "assistant",
+      "content": "如果骑手从马上被甩下来，但有一只脚卡在马镫上，马可能会因为无法控制自己的速度而被迫奔跑。为了减少这种风险，可以采取一些预防措施，例如：\n\n1.  使用安全的马镫，避免卡在马头上的情况。\n2.  Regularly检查马的马镫和马头，以确保它们没有损伤或脱落。\n3.  teaching骑手如何正确地控制马，避免让马失去控制。\n4.  使用安全的马鞭子，避免让马受伤。\n5.  在骑行前和后进行检查，确保马的安全状况良好。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 490911200,
+    "load_duration": 4651700,
+    "prompt_eval_count": 103,
+    "prompt_eval_cached_count": 102,
+    "prompt_eval_duration": 4412000,
+    "eval_count": 154,
+    "eval_duration": 473244000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794767687.3974082,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767687.3974228,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 47,
+            "mem_util_pct": 35,
+            "power_w": 59.56,
+            "temp_c": 52,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767687.4166265,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.37890625,
+        "vms_mib": 66.5,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34302791,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1776.8046875,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.37890625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1728.90625,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767687.4401305,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794767687.9537134,
+      "nvidia_smi": {
+        "timestamp_unix": 1794767687.9537208,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 2009.875,
+            "vram_total_mib": 16384.0,
+            "util_pct": 83,
+            "mem_util_pct": 63,
+            "power_w": 83.41,
+            "temp_c": 55,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794767687.9778564,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 40.37890625,
+        "vms_mib": 66.5,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 34303649,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1787.59375,
+        "tree_threads": 72,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 40.37890625,
+            "status": "running"
+          },
+          {
+            "pid": 18952,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45 --port 64332 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1739.6953125,
+            "status": "running"
+          },
+          {
+            "pid": 15232,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.51953125,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794767688.0020323,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794767687.4435604,
+      "response_received_unix": 1794767687.9535995,
+      "first_byte_unix": 1794767687.9534588,
+      "total_wall_ms": 510.0390911102295,
+      "queue_wait_ms": 509.89842414855957,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 18:34:47 GMT",
+        "Content-Length": "874",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794767688.0050018,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794767687.4434385
+    }
+  },
+  "wall_clock_unix": 1794767688.0050018
+}

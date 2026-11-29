@@ -1,0 +1,204 @@
+{
+  "experiment": "B_fixed_semantic_length",
+  "model": "LiquidAI/lfm2.5-350m:latest",
+  "language": "zho_Hans",
+  "sample_id": "s0117",
+  "repeat": 3,
+  "prompt": {
+    "system": "You are a helpful assistant.",
+    "user": "请根据下面这句话的隐含主题，用中文写出大约256个汉字的正文。不要问候、不要解释，只写正文段落：\n\n寄养体系应该提供一切其原生家庭所缺乏的必需品。\n\n/no_think",
+    "source_text": "寄养体系应该提供一切其原生家庭所缺乏的必需品。"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "response_text": "寄养体系应为家庭提供全方位的帮助，确保每个家庭成员都能获得基本生活必需品。\n\n/无思考\n\n家庭的福祉取决于对这些基本需求的关注与支持。\n\n/家庭需要更多的资源来满足心理和情感上的需求。\n\n/寄养体系应注重个体差异，提供个性化的服务方案。\n\n/家庭成员之间的互动与支持是寄养过程中的关键环节。\n\n/寄养机构应具备专业知识和经验，以更好地理解家庭的特殊情况。\n\n/家庭的经济状况可能影响寄养的可行性，需要提供适当的财务援助。\n\n/寄养过程中，家庭的情感需求也不容忽视，需要建立信任与沟通的基础。\n\n/家庭应通过定期检查和反馈，及时调整服务内容与方式。\n\n/寄养体系的成功离不开家庭成员的共同努力与支持。",
+  "ollama": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "total_duration": 593372800,
+    "load_duration": 4181400,
+    "prompt_eval_duration": 4772000,
+    "eval_duration": 576374000,
+    "eval_count": 221,
+    "prompt_eval_count": 85,
+    "done_reason": "stop"
+  },
+  "raw_response": {
+    "model": "LiquidAI/lfm2.5-350m:latest",
+    "created_at": "2026-11-15T11:08:21.0667984Z",
+    "message": {
+      "role": "assistant",
+      "content": "寄养体系应为家庭提供全方位的帮助，确保每个家庭成员都能获得基本生活必需品。\n\n/无思考\n\n家庭的福祉取决于对这些基本需求的关注与支持。\n\n/家庭需要更多的资源来满足心理和情感上的需求。\n\n/寄养体系应注重个体差异，提供个性化的服务方案。\n\n/家庭成员之间的互动与支持是寄养过程中的关键环节。\n\n/寄养机构应具备专业知识和经验，以更好地理解家庭的特殊情况。\n\n/家庭的经济状况可能影响寄养的可行性，需要提供适当的财务援助。\n\n/寄养过程中，家庭的情感需求也不容忽视，需要建立信任与沟通的基础。\n\n/家庭应通过定期检查和反馈，及时调整服务内容与方式。\n\n/寄养体系的成功离不开家庭成员的共同努力与支持。"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 593372800,
+    "load_duration": 4181400,
+    "prompt_eval_count": 85,
+    "prompt_eval_cached_count": 81,
+    "prompt_eval_duration": 4772000,
+    "eval_count": 221,
+    "eval_duration": 576374000
+  },
+  "host": {
+    "pre_call": {
+      "timestamp_unix": 1794740900.4126022,
+      "nvidia_smi": {
+        "timestamp_unix": 1794740900.41261,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 47,
+            "mem_util_pct": 19,
+            "power_w": 55.383,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794740900.4306583,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.734375,
+        "vms_mib": 65.26953125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 10698868,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1139.08203125,
+        "tree_threads": 75,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.734375,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1092.8203125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.52734375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794740900.453942,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "post_call": {
+      "timestamp_unix": 1794740901.0677106,
+      "nvidia_smi": {
+        "timestamp_unix": 1794740901.067719,
+        "gpus": [
+          {
+            "index": 1,
+            "name": "Tesla V100-SXM2-16GB",
+            "vram_used_mib": 983.5,
+            "vram_total_mib": 16384.0,
+            "util_pct": 51,
+            "mem_util_pct": 21,
+            "power_w": 68.091,
+            "temp_c": 48,
+            "sm_clock_mhz": 1530,
+            "mem_clock_mhz": 877
+          }
+        ],
+        "method": "pynvml",
+        "gpu_filter": "1"
+      },
+      "psutil": {
+        "timestamp_unix": 1794740901.087573,
+        "ollama_pid": 3528,
+        "pid": 3528,
+        "cpu_pct": 0.0,
+        "rss_mib": 38.734375,
+        "vms_mib": 65.26953125,
+        "num_threads": 28,
+        "status": "running",
+        "nice": 32,
+        "ctx_switches": 10699999,
+        "tree_cpu_pct": 0.0,
+        "tree_rss_mib": 1139.08203125,
+        "tree_threads": 75,
+        "tree_process_count": 3,
+        "children": [
+          {
+            "pid": 3528,
+            "name": "ollama.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\ollama.exe serve",
+            "rss_mib": 38.734375,
+            "status": "running"
+          },
+          {
+            "pid": 5404,
+            "name": "llama-server.exe",
+            "cmdline": "<WINDOWS_USER_PROFILE>\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model <OLLAMA_MODELS>\\blobs\\sha256-be036a757295e550098b85e13f6af2735d0fa73b41e1156a40c7d8e8e32a5766 --port 54839 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4",
+            "rss_mib": 1092.8203125,
+            "status": "running"
+          },
+          {
+            "pid": 6580,
+            "name": "conhost.exe",
+            "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+            "rss_mib": 7.52734375,
+            "status": "running"
+          }
+        ]
+      },
+      "proc": {
+        "timestamp_unix": 1794740901.1116195,
+        "ollama_pid": 3528,
+        "error": "/proc/3528 does not exist"
+      }
+    },
+    "client": {
+      "request_sent_unix": 1794740900.4572108,
+      "response_received_unix": 1794740901.0675807,
+      "first_byte_unix": 1794740901.067443,
+      "total_wall_ms": 610.3699207305908,
+      "queue_wait_ms": 610.2321147918701,
+      "http_status": 200,
+      "response_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Sun, 15 Nov 2026 11:08:21 GMT",
+        "Content-Length": "1197",
+        "Connection": "close"
+      },
+      "payload_received_unix": 1794740901.1149373,
+      "vram_delta_mib": 0.0
+    },
+    "retry": {
+      "attempt": 1,
+      "max_attempts": 3,
+      "wall_clock_request_unix": 1794740900.4570885
+    }
+  },
+  "wall_clock_unix": 1794740901.1149373
+}
